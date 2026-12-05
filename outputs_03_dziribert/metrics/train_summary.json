@@ -1,0 +1,14 @@
+{
+  "train_metrics": {
+    "train_runtime": 16952.9007,
+    "train_samples_per_second": 1.649,
+    "train_steps_per_second": 0.103,
+    "total_flos": 562271408637000.0,
+    "train_loss": 2.2021795581449024,
+    "epoch": 3.0
+  },
+  "wall_clock_seconds_this_session": 16954.085365772247,
+  "best_checkpoint": "d:\\5th year\\Gen-Ai\\algerian-dardja-sentiment-analysis\\Algerian_Darja_Sentiment_Analysis\\outputs_03_dziribert\\checkpoints\\checkpoint-1166",
+  "best_validation_macro_f1": 0.8517460787215152,
+  "global_step": 1749
+}

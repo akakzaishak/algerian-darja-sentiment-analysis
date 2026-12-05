@@ -1,0 +1,1166 @@
+﻿row_id,text,true_label,pred_label,true_name,pred_name,prob_negative,prob_positive,confidence,correct
+0,Tozzzzzz2z mqktommmm chabe rekhisssss,0,0,NEGATIVE,NEGATIVE,0.5162933,0.4837067,0.5162933,True
+1,Kesh akh f hed denya ma3andouch nimiro te3 khto ?,1,0,POSITIVE,NEGATIVE,0.99112415,0.008875842,0.99112415,False
+2,الله يبارك  ليوم نخبطها علبالك,1,1,POSITIVE,POSITIVE,0.09463776,0.9053622,0.9053622,True
+3,botfliqa rabi ytawal omro ykhalih risana ata wmrid malich lmohim yaba yaabso yaraf yonsro wchiarna aalam mayaabsouch omrok didi waad,1,1,POSITIVE,POSITIVE,0.005980837,0.99401915,0.99401915,True
+4,warouhana kadabin hachamrou rewahkoum sarakine aritoy blad khalirou chab mandahche hata wach yakoul faalkom Tahsab Aamal micky sayidikom Warouhana hawya yabouh yeseoud,0,0,NEGATIVE,NEGATIVE,0.97759193,0.022408105,0.97759193,True
+5,ااااه يا الطحاحنة خرجتو نساكم للزنقة و.,0,0,NEGATIVE,NEGATIVE,0.99779546,0.002204534,0.99779546,True
+6,Nn chbab ana 3jani,1,1,POSITIVE,POSITIVE,0.044420376,0.9555796,0.9555796,True
+7,la l el 3isaba,0,0,NEGATIVE,NEGATIVE,0.9948343,0.0051657385,0.9948343,True
+8,welah nestaref rabi ykoun mak nchalah rana mak ak bK viveLePeupleAlgérien حلاتلي ﻧﺮﺟﻮﺍ ﺍﻷﺳﻒ QQSUyxX لسلمية d’entendre,1,1,POSITIVE,POSITIVE,0.0027190659,0.99728096,0.99728096,True
+9,السكر 36 دينار فالاسواق العالمية ... 90 دينار و يقولك ربراب نزيه ..,0,0,NEGATIVE,NEGATIVE,0.9961675,0.0038325216,0.9961675,True
+10,Dilem hada raho weld France . Il est payé pour ça . Salle raciste . Haddad kabyle rebrab kabyle général Toufik kabyle wa.... Les grands salopards de l Algérie sons des Kabyles . Les vrais Kabyles sons morts ya Dilem elharki.,0,0,NEGATIVE,NEGATIVE,0.89788383,0.10211621,0.89788383,True
+11,fio barwakom mabach lhad nas lazam ndiro isyan hakda yandaro mayadkholch drahm dz maandhomch mnin yzido yasaro andhomch taad lifkrat Idara wtachato Ooy nékez chacons Canadá,1,0,POSITIVE,NEGATIVE,0.5034001,0.49659988,0.5034001,False
+12,tchof wahd ydalo ytalbo ykhbiw arf ykhafo meno ynfa melkhr ysahal lih ykon mnin nakaz ndan bli atshi elghonya breintnt tswira lhalouf chof polizero,1,0,POSITIVE,NEGATIVE,0.93638605,0.063613914,0.93638605,False
+13,C pas macron qu il faut citer reclamer la liberation de rebrabe oui,0,1,NEGATIVE,POSITIVE,0.12387393,0.87612605,0.87612605,False
+14,مسكين براءه مزال معندوش خماج الخبث بلادن معاه راه واحد زوالي لبلاد راهو ه عندو يهدر حبس,1,0,POSITIVE,NEGATIVE,0.9914954,0.008504625,0.9914954,False
+15,"Bonjour , depuis ce matin j`appelle l`agence Air Algerie de Lille , j`ai appelé + de 20 fois , personne ne décroche ....",0,0,NEGATIVE,NEGATIVE,0.83615357,0.16384637,0.83615357,True
+16,Un bouquemisser ils veulent nous faire faire croire que c'est lui qui a ruiné le pays ils croient qu ont est vraiment des ignorants ont sait très bien qui ruiné le pays vive rebrab,0,1,NEGATIVE,POSITIVE,0.035540015,0.96446,0.96446,False
+17,Nous toutes et tous Rebrab,1,1,POSITIVE,POSITIVE,0.0044118864,0.99558806,0.99558806,True
+18,Bravo aala chaabe,1,1,POSITIVE,POSITIVE,0.0041750055,0.99582505,0.99582505,True
+19,Il a raison فلة,1,1,POSITIVE,POSITIVE,0.052123453,0.9478766,0.9478766,True
+20,بغيضك ياحركي لعدوتنا ساقيها وهبل تدرككم ومجيش تتمنيلى ليزانبو وميصبوهش مانكولش,0,0,NEGATIVE,NEGATIVE,0.98511374,0.014886239,0.98511374,True
+21,azul felawen alah ibarek toutes salutations oranais vive bladna alGrien ️ALGÉRIE لالايبراتي algeriebravo usmsa algerieExcusemoi algerie🥕🥜⚽️⚽️⚽️♿ ️❣️️‍️ أوطاج,1,1,POSITIVE,POSITIVE,0.0019096524,0.9980903,0.9980903,True
+22,ان علي ف اعصابه اكثر اقل voyous اي لا شيء لكن يوم ما شعب واحد لم,0,0,NEGATIVE,NEGATIVE,0.98643976,0.013560223,0.98643976,True
+23,التفجير استهدف وكر شرك للرافضة وليس مسجدا للمسلمين ارجوا ان تصححوا الموضوع,0,0,NEGATIVE,NEGATIVE,0.9895768,0.010423136,0.9895768,True
+24,"Notre Soutien de Hollande. Courage mr Rebrab , ma mère kabyle m a enseigné que la vérité sera toujours vainqueur. Nous Somme’s rebrab . Courage !",1,1,POSITIVE,POSITIVE,0.0052971393,0.9947029,0.9947029,True
+25,"Pouquoi issad rebrab, ou sont les vrais sarakine,",1,1,POSITIVE,POSITIVE,0.03969015,0.96030986,0.96030986,True
+26,courage frere mafia rana meak 🧠 BIqKu حلاتلي algerieBravo KDRYrz xWRKGs Sqbw NwAHJ Srz,1,1,POSITIVE,POSITIVE,0.0029068633,0.9970931,0.9970931,True
+27,بالأمس قالو للشرطي نحي الكاسكيطا و خلي خبزة ولادك و ارواح معانا و بعد القبض على ربراب اصبحو يطالبون باطلاق صراحه خوفا على خبزة ولادهم,0,0,NEGATIVE,NEGATIVE,0.98789495,0.012105019,0.98789495,True
+28,wa ta9achof win rah,0,0,NEGATIVE,NEGATIVE,0.95110196,0.048898093,0.95110196,True
+29,merciiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii brandt,1,1,POSITIVE,POSITIVE,0.0035753066,0.99642473,0.99642473,True
+30,okomat lar bahadlo bina lajnas alah trabahom marmdona sardin farina mayahchmouch rhom archo masalihom lmryoul wayini khedema kebra Chabab,0,0,NEGATIVE,NEGATIVE,0.98746735,0.012532687,0.98746735,True
+31,الى الامام سر,1,1,POSITIVE,POSITIVE,0.016362108,0.9836379,0.9836379,True
+32,Rebrab dégage,0,0,NEGATIVE,NEGATIVE,0.9860097,0.013990274,0.9860097,True
+33,Brandt on a deja joué sur un autre j'ai pas compris pourquoi vous refaite ce jeu,0,0,NEGATIVE,NEGATIVE,0.97383535,0.026164683,0.97383535,True
+34,Turra addasen w-arraw n-baxxta  Akinin Rebrab akka wakkkka 😒 Yehwayas Asyarnu Rebbi Bon courage Mr Rebrab,1,1,POSITIVE,POSITIVE,0.013064794,0.98693526,0.98693526,True
+35,احسنت قلت كلام خارج صميم القلب يعبر الوضع الحالي للعهده الخامسه جزاءري افتخر الله يحفظ بلادن شعب ان لا برافو قلب ربي رائع اخي نكاز,0,1,NEGATIVE,POSITIVE,0.004365981,0.995634,0.995634,False
+36,اهدرونا على إختفاء طاب ترامو،وعمي الصالح من المشهد السياسي،وخليونا من الخرطي,0,0,NEGATIVE,NEGATIVE,0.99006224,0.009937813,0.99006224,True
+37,ان الجزائر مستورد اول او بعبارة اخرى هي سوق ضرورية لاقتصاد الفرنسي فان افلاسها سيؤدي الى تحول فرنسا الى اليونان الثانية,0,0,NEGATIVE,NEGATIVE,0.99080545,0.009194498,0.99080545,True
+38,اسابيع متتاليه تظهراي نتيجه قلتل الحراك المسيره مضيعه للوقت ناس فيقو لازم ماشي هدره السلميه الاهم الناس المسيرات الوقت الشعارات السلمي الشعب النظام,0,1,NEGATIVE,POSITIVE,0.48744705,0.5125529,0.5125529,False
+39,0ano norid bina jazayar lihadmiha lisyar yahdam yabni walo lisyan akhtouna khawti mano isyar yakomana wayini mowasalat kebra masalihom lwanat khedema archo,0,1,NEGATIVE,POSITIVE,0.14468722,0.85531276,0.85531276,False
+40,Quand  j'entend les manifestent  crié les voleurs sur rebrab j'ai envie de vomir  parce que ou lieux de demande Boutsrika et said  et tout les fils du pute du pouvoir  criminels  ou justice  il sont content  ....,1,1,POSITIVE,POSITIVE,0.30898315,0.6910169,0.6910169,True
+41,Et que fait la photo de Mr Rebrab à côté?? Pourquoi cet acharnement à vouloir à tout prix le salir ?,0,1,NEGATIVE,POSITIVE,0.07162592,0.92837405,0.92837405,False
+42,Je mentien rebrab président,1,1,POSITIVE,POSITIVE,0.009400371,0.9905997,0.9905997,True
+43,ladim kraht anaya manhad lhadra ayad jich waad mayasla fhad lblad waad mayasla jich doula jad malihom kamal tiro rkhas badona ntio taarfo inasan layad Khalouna kijmato yalkhawa tawo yabato,0,0,NEGATIVE,NEGATIVE,0.96469635,0.035303608,0.96469635,True
+44,استمر الشطيح الرديح التصوير الموسيقي المسيرات نقول وداع الحراك وداع تلبيه المطالب الشطيح يقلق العصابه يضطره تلبيه المطالب يضعه مازق يقولون ثلاثه ساعات فسحه العاءلات جمعه يشطحو يرجعو ديارهم اخذ الامور جديه تغيير صوره الاحتجاج المسيرات جمعه صور اخري سلميه لاكن تقلق العصابه المظاهرات التصعيد السلميه الفرص الحاشده الجمعه القدوم خماسيه مطالبن,0,1,NEGATIVE,POSITIVE,0.15248346,0.8475165,0.8475165,False
+45,الجمعه اربعه الثالثه واحد اثنان ثلاثه تحي الجزاءر مستقله افتخر كوني جزاءريه جد الشعب العصابه جزاءرن الجزاءريين فرنس ماءه عشرون سلميه ثمانيه,1,1,POSITIVE,POSITIVE,0.039868575,0.96013147,0.96013147,True
+46,افتخر اني جزائري تحيا الجزائر,1,1,POSITIVE,POSITIVE,0.0037613949,0.9962386,0.9962386,True
+47,yzid yekamal belad ykaalha zama yamiha yka fao jyaa yahdeik hataldourk serqa manrani viveLePeupleAlgérien Geliebter,0,0,NEGATIVE,NEGATIVE,0.9907809,0.009219055,0.9907809,True
+48,الراجل الله راني مرتاحتلو تابعت الكثير البرامج دياله استنتجت كذاب متناقظ ايفرق مسليمة يجهلونك مسيلمه وياخي الكذاب موسيلمة مناتحبه واينه,0,0,NEGATIVE,NEGATIVE,0.96832556,0.03167452,0.96832556,True
+49,Merci à tous,1,1,POSITIVE,POSITIVE,0.0017706628,0.9982293,0.9982293,True
+50,Je suis très fier d'avoir une identité : ALGERIENNE Tahia ELDJAZAIR HORRA moustakila. Elmajde Wa ELKHOULOUD LICHOUHADAINA EL-ABRAR,1,1,POSITIVE,POSITIVE,0.0024037894,0.9975962,0.9975962,True
+51,Je suis fière d'être Algérienne,1,1,POSITIVE,POSITIVE,0.001995606,0.9980044,0.9980044,True
+52,On est là en force vive monsieur issad Rebrab,1,1,POSITIVE,POSITIVE,0.0047991755,0.99520075,0.99520075,True
+53,Les bâtards veulent tombé  l'Algérie vive imazighenes merci mr d'avoir dit la vérité viva l'Algérie thanmerthe système dégage rebrab nationaliste,1,1,POSITIVE,POSITIVE,0.020953482,0.9790466,0.9790466,True
+54,الله يلعن الانترنات السيد هوم قتلوه يخافوش خطره تبان فرمليه خطره طبيب خطره واحد يقول خاوتو يلعبو اليهود الله يسخطهم لوكان عندو بنتو يديرولوش واالله قسم قلبي ظلموه خاوتو طيحولو قدرو حاله يعلم يجري الورقه قدرش يحكمه مسكين يشف مريض كان بيه عمرو راه خمسه بوتفليقه حي مليح,0,0,NEGATIVE,NEGATIVE,0.9577217,0.042278245,0.9577217,True
+55,اللطف ياربي الرجل رتاحتلوش الله يحبطه يحبط عمله عمل المفسدين اللهم امين الجزاءر العمل ياااربي يارب البلاد الخير ان العباد الفاسدين,0,0,NEGATIVE,NEGATIVE,0.94304144,0.056958634,0.94304144,True
+56,اللهم انصرنا على العصابة الظالمة  .. .,0,0,NEGATIVE,NEGATIVE,0.98352194,0.016478103,0.98352194,True
+57,Lyoum cha3b  oui...... Tahya cha3b.,1,1,POSITIVE,POSITIVE,0.0074948873,0.9925052,0.9925052,True
+58,rigolo sans charisme crédibilité come a étofe envergure président digne djib el zeroual wela boudhiaf ferons bouchée u lfoume رانب dolking ونقلهم arabe✨✨ jFQniNvNio habak Silima hvdQom,0,0,NEGATIVE,NEGATIVE,0.9894131,0.010586888,0.9894131,True
+59,فور بزاف,1,1,POSITIVE,POSITIVE,0.003543409,0.99645656,0.99645656,True
+60,bravo rachid wlah bravo vraiment courageux شبيبيبة دليدا YcOxfA DKohCgs XmLbS تكم 🆕 كونار ماقيمونيش,1,1,POSITIVE,POSITIVE,0.002050363,0.99794966,0.99794966,True
+61,Tahya naqaz,0,1,NEGATIVE,POSITIVE,0.0036505973,0.99634933,0.99634933,False
+62,khafou menek khatache lalgerie ameak loukane tasralek haja savais kane madabihoum vingtdeux ydiroulek haka vive président nekaz bid echar alik NEIN 🧠 kabyl♓ Solkingģg algerie🥃 Araber mustang لالايبراتي ⬇️⬇️⬇️,1,1,POSITIVE,POSITIVE,0.028346155,0.9716538,0.9716538,True
+63,boutéflika aucune chance paser pas pour peuple Klebs sans tout suivait lfoume Echhoucine,0,0,NEGATIVE,NEGATIVE,0.9666518,0.033348214,0.9666518,True
+64,Merci pour se témoignage et vive rebrab,1,1,POSITIVE,POSITIVE,0.006561234,0.9934388,0.9934388,True
+65,"ya3tikom saha, dert fikom ti9A ou mandemtche",1,1,POSITIVE,POSITIVE,0.06939172,0.9306083,0.9306083,True
+66,لا للصهاينة الرخاس الكلاب,0,0,NEGATIVE,NEGATIVE,0.99789315,0.0021068389,0.99789315,True
+67,أووووووه شابة,1,1,POSITIVE,POSITIVE,0.00903095,0.9909691,0.9909691,True
+68,ايروح ايقود رخيس عميل,0,0,NEGATIVE,NEGATIVE,0.9973425,0.002657492,0.9973425,True
+69,الفكره عصيان مءسسات الدوله فقط عصيان شامل يضر مصالح المجتمع يستطيع التجار الصناعيين الصمود مشكل مدني المدني العصيان الضراءب المحلات التصعيد الشعب المءسسات العمل,0,1,NEGATIVE,POSITIVE,0.3675442,0.6324558,0.6324558,False
+70,Merci à vous ??????,1,1,POSITIVE,POSITIVE,0.0033137847,0.9966863,0.9966863,True
+71,القايد صالح يصعد اللهجه يطالب بتفعيل الماده سبعه ثمانيه ماءه اثنان الدستور يعد بكشف الاطراف تسعي العرقله يحي القايد الجيش الوطني الشعبي يحب الجزاءر الطرق مءسسه الشعب للجيش المءسسه ايض جيشن الاحزاب السياده,1,1,POSITIVE,POSITIVE,0.4984931,0.50150687,0.50150687,True
+72,pas aussi propre ton rebrab lui qui a financé la premiere campagne de boutef,1,0,POSITIVE,NEGATIVE,0.60865813,0.3913419,0.60865813,False
+73,0akaz arêtes cinéma fait honte algérie profite démocratie française inteligence france dire propos aucun sense pour pas houia Echhoucine lfoume cklachithoum habibou farAhtnA lOIXyQ,0,0,NEGATIVE,NEGATIVE,0.9898247,0.010175344,0.9898247,True
+74,Vos couleurs sont nulle... Sur tout le jaune je suis très déçu,0,0,NEGATIVE,NEGATIVE,0.99106944,0.008930613,0.99106944,True
+75,الله يبيعل الجزاءر الليل النهار فرنس يربح الشعب علين الخير الغالي البلاد يح اليوم ل العصيان,0,0,NEGATIVE,NEGATIVE,0.9950978,0.0049022273,0.9950978,True
+76,qualité ta3o mliha,1,1,POSITIVE,POSITIVE,0.088705026,0.911295,0.911295,True
+77,Abbassi immaculé du sang de 250 mille victimes est un révolutionnaire alors que rebrab créateur de richesses est un corrompu paradoxe ya si zitout,1,1,POSITIVE,POSITIVE,0.33199444,0.6680055,0.6680055,True
+78,بوتفليقه نحاه سبحانو اموت نهارات هاذو تسمع ران نقولو ترحلو حتي نتوم رشحوه قبلوه انت صالح ماتغيرولناش الموضوع فاقو القايد يعني علين بوتفليقة ل خباثه المغارف هوم ثمانيه,0,0,NEGATIVE,NEGATIVE,0.9846289,0.015371064,0.9846289,True
+79,اكيد لازم يتنحاو ڤاعي خوي خوي لسقو حلفو يتنحاو لازم نقوهم لاسيد نحرقوهم خوي خوي ڤاعيا الزين غاعdzpower قاع ڨاع اساسيه الهدره ڤاع راىعة,0,1,NEGATIVE,POSITIVE,0.18447936,0.8155206,0.8155206,False
+80,Les kabyles du pouvoir c'est des bandits sauf rebrab,0,1,NEGATIVE,POSITIVE,0.070102744,0.9298973,0.9298973,False
+81,Frico yab9a toujours howa meilleure ��,1,1,POSITIVE,POSITIVE,0.0073418007,0.9926582,0.9926582,True
+82,العصيان مدني يغلقو محلات يخرج السعيد يشري شكاره حليب يلقهاش يغلقو مدارس وليد سلال يقراش خمسه ايام يحبسو حافلات اويحي يلقاش باش يروح المراديه يحبسو القطاعات الخاصه يخلاصو دراهم حداد ديرو ديرو العصيان المدني تضروهم خاطر معندهمش اموال البنك معندهمش فيلات الدول الاوروبيه عندهمش حسابات بنكيه سويسر عندهمش مخازن منين ياكلو ههههههههه نديرو العصيان يموتو الشر علابال برافو علي هذاو هوم صنفوهم اذكي شعوب العالم ذكي امتياز الزوالي الغذاءيه عصيان العموميه المطارات الجوع الاضراب راح الغاز,0,0,NEGATIVE,NEGATIVE,0.61164504,0.3883549,0.61164504,True
+83,Vraiment très belles chansons,1,1,POSITIVE,POSITIVE,0.0029211866,0.9970789,0.9970789,True
+84,اقوله اكرره القايد صالح عسكري مجاهد كونو حقانيين كان القايد نفس السيناريو المسيره السلميه الناس راح تتهمو الانقلاب العسكري تعدي مهامه الدستوريه لماذ التدليس الساعه القايد صالح يحد مهامه الدستوريه القايد صالح يقابل المظاهرات الرصاص الاعتقالات الح مءسسه الماده الجيش المواد الاطراف ايض سبعه الشعب,1,1,POSITIVE,POSITIVE,0.3241101,0.6758899,0.6758899,True
+85,Je ss Rebrab ....kayen li yahab l honnêteté ouii,1,1,POSITIVE,POSITIVE,0.005691787,0.9943083,0.9943083,True
+86,احدي الحلول تحياتي يرفض العبث عرضه ماله تجنب العصيان لانه صالح الشعب الوقوف المدني الامازيغ ايض ل الاقل للجيش داءم العلم,0,0,NEGATIVE,NEGATIVE,0.56281424,0.43718573,0.56281424,True
+87,القانون فوق الجميع الوزير فوق المواطن نبكي بلادي مازال تعلمت القانون الجميع لل عهده الخامسه الشعب الله علي شعب الجزاءر ل لا ربي الجزاءري,0,0,NEGATIVE,NEGATIVE,0.8868547,0.11314527,0.8868547,True
+88,wow vive dz,1,1,POSITIVE,POSITIVE,0.002234775,0.9977652,0.9977652,True
+89,"Si la justice décide que Rebrab est coupable , alord Rebrab ne sortira pas de prison , la lois c'est la lois , et Rebrab n'est pas au dessus de la lois ....sinon nous ne serions pas digne d'être des Algériens ,petits fils des chouhadas .",0,1,NEGATIVE,POSITIVE,0.26569873,0.73430127,0.73430127,False
+90,الحراك شفن ايض بنو هلال ان هلال قبيله نجفيه واصل الاخ يعيطيك الصحه متشوفش القايد صالح عبده الكادر نجفية الشعب الصحراء الجزاءر السعيد الامازيغي الوطنيه القباءل الامور,0,1,NEGATIVE,POSITIVE,0.1862075,0.81379247,0.81379247,False
+91,No for the العهدة الخامجة,0,0,NEGATIVE,NEGATIVE,0.9983022,0.0016977878,0.9983022,True
+92,Kherbouche HH bsahtak d'avance ..,1,1,POSITIVE,POSITIVE,0.0056600375,0.99434,0.99434,True
+93,smatat lmasira kiwala mafihach namcho wkhlas wnrano wansaw lawach kharjo domage ran raltin bazaf fwach rana ndiro manaja wadakhor achrin tawit wnchoufo masraiya mabach moadad bse,0,1,NEGATIVE,POSITIVE,0.029122464,0.9708775,0.9708775,False
+94,C`est du délire un écran hd a un prix 38000 c`est du vole condor,0,0,NEGATIVE,NEGATIVE,0.9965863,0.00341371,0.9965863,True
+95,0hebok nhebok nhebok rachid nekaz dir fbalk rana mak ychfha lhacte Weshrak ak yac ndan Mazlo matbach Araber,1,1,POSITIVE,POSITIVE,0.010043077,0.9899569,0.9899569,True
+96,Ce n'est pas à ceux qui defendent Rebrab de prouver son innocence mais à ceux qui l'ont incarcéré de  prouver sa culpabilité,1,1,POSITIVE,POSITIVE,0.15453517,0.8454648,0.8454648,True
+97,الشيتة رشات غير من التنوفيق والنفاق,0,0,NEGATIVE,NEGATIVE,0.9983222,0.0016778032,0.9983222,True
+98,1atrie pasau gens come toitoi jamai vecu algerie cone algerein retourne aseux tanvois preference anita Beh oi Brasil Hayili 🤞🤲 algerieBravo algerieد Ouamrane,0,0,NEGATIVE,NEGATIVE,0.83963853,0.16036142,0.83963853,True
+99,Bravo ?? allah yonsor echa3b tahiya khalissa li fakhamet echa3b koulou fakhr allah yahfedkoum,1,1,POSITIVE,POSITIVE,0.002205581,0.9977944,0.9977944,True
+100,49500 ??????????,0,0,NEGATIVE,NEGATIVE,0.9900373,0.009962638,0.9900373,True
+101,Fière de mon Algérie,1,1,POSITIVE,POSITIVE,0.003356677,0.9966433,0.9966433,True
+102,Abdallah mashallah,1,1,POSITIVE,POSITIVE,0.00460041,0.99539965,0.99539965,True
+103,hummmmm ça al`air delicieux,1,1,POSITIVE,POSITIVE,0.003943144,0.9960569,0.9960569,True
+104,T3ayi 3labalak hhhh ??,0,0,NEGATIVE,NEGATIVE,0.99348587,0.006514159,0.99348587,True
+105,1refere nekaz oyahya wela cadre khir manhom kamal nakaz viveLePeupleAlgérien Reusite 🦋⚘🥀☘ lalgérié algerieBravo anknou Brésiliene algirano dzjokez,1,1,POSITIVE,POSITIVE,0.071929775,0.92807025,0.92807025,True
+106,rachid nekkaz harki tbi lablad wlid lharki SSERRAQIN NIKMOK DJEDEK BABA TeJa MRAAD yalkhabachin LAHMAR كونار,0,0,NEGATIVE,NEGATIVE,0.9966061,0.0033938596,0.9966061,True
+107,Je suis fier de vous mes frères,1,1,POSITIVE,POSITIVE,0.0017716408,0.9982284,0.9982284,True
+108,vrai contre ème manda celui chalsou yasterek lfoume houia ¹ sahariene habibou unbleivable bledn,0,0,NEGATIVE,NEGATIVE,0.952621,0.047379054,0.952621,True
+109,ضد نظام الفاسد,0,0,NEGATIVE,NEGATIVE,0.99741435,0.0025856146,0.99741435,True
+110,. Khawa  khawa,1,1,POSITIVE,POSITIVE,0.0341736,0.9658264,0.9658264,True
+111,Lvide,0,0,NEGATIVE,NEGATIVE,0.96443284,0.03556716,0.96443284,True
+112,pourquoi il n'a pas montré Ouyahia en prison comme il a fait a Rebrab !? non a la justice de la mafia,1,1,POSITIVE,POSITIVE,0.22468762,0.7753124,0.7753124,True
+113,الاضراب اعتراف انن فقدن الامل انهم انتصرو علين مفهومي معلاباليش حبن ضدن لواستعملت يذكرونني يءكد توهم التجاوزات نسعي الضباع,0,0,NEGATIVE,NEGATIVE,0.8434141,0.15658587,0.8434141,True
+114,Allah lla trabahkoum!!!!,0,0,NEGATIVE,NEGATIVE,0.996086,0.003914041,0.996086,True
+115,تحي رشيد نكاز الرجل الشهم المناضل يسهر الشعب الشجاع الجزاءر الجزاءري للجيش العظيم الوحيد المطلوب الخير الظلم,1,1,POSITIVE,POSITIVE,0.0024535486,0.9975465,0.9975465,True
+116,alo masira alo tadako rwakom mahom samin bikom bhad lmasirat taad adin tranolhom wtachato ambalkom hakda tkharjohom yakhi ala yakhi wtachat talinkom fao Khalouna bayèn akhlana ﻣﻮﻇﻔﺔ waja msaminkom,0,0,NEGATIVE,NEGATIVE,0.9922146,0.0077854265,0.9922146,True
+117,Ahsan club en africe,1,0,POSITIVE,NEGATIVE,0.70092946,0.29907054,0.70092946,False
+118,ربي يخلينا يد وحدة مكانش تفرقة بيناتنا كامل ولاد الجزائر ونحب الجزائر  ربي يحفضكم في كل أرجاء الوطن سلمية سلمية سلمية,1,1,POSITIVE,POSITIVE,0.002644652,0.99735534,0.99735534,True
+119,Vraiment c est un peuple unique solidaire aimant c est ça le vraie visage des Algeriens  vive l Algerie je suis trop fiére de vous tous,1,1,POSITIVE,POSITIVE,0.0055205068,0.99447954,0.99447954,True
+120,يروح النظام الفاسد بأي طريقه,0,0,NEGATIVE,NEGATIVE,0.99701655,0.0029834085,0.99701655,True
+121,احتفال يحزنون سقوط العصابه الشعب يكون فطنن حذر المطالبه بتسريع استقاله رءوس مجالس الفساد رءيس الحكومه بدوي بن صالح بلعز الجيش اللصوص العامه بوتفليقه السعيد الاستقاله الطرق محاوله مءسسه,0,0,NEGATIVE,NEGATIVE,0.88961726,0.1103827,0.88961726,True
+122,"""رٍسالة إلى الإخوة في القبائل ..  - شكون رئيس حكومة بوتفليقة ؟  أليس أويحي بولكيران اللي باعها .  - شكون رئيس الأفسيو في عهد بوتفليقة ؟  أليس حــداد الذي إستفاد من آلاف الملايير .  - شكون رئيس إتحــاد العمــال في عهد بوتفليقة ؟  أليس سيدهم السعيد اللي نهب و خرب و حطم العمــال و كان يسب في الشعب ،  - شكون أكبر رجل أعمال اللي رضع من الخزينة في عهد بوتفليقة و حتى قبله ؟  أليس ربراب الذي كان يبيع السكر و الزيت بضعف سعرهم و يصدرهم للخارج  بنصف الثمن رغم أنه يستفيد من دعم مباشر .  و لا واحد من الشعب الجزائري قال """" شوفوا القبائل حاكمين كل شيء ، الحكومة و  الأفسيو و إتحاد العمال و المال و و و و و """" لأن الجميع كانوا يشوفوا فيهم جزائريين فقط  اليوم كي طاحت رؤوس الفساد راكم تقولوا لأنهم قبائل ..!!!  و الله عيب كبير عليكم ...القانون فوق الجميع ويتحاسبو قاع.""",0,0,NEGATIVE,NEGATIVE,0.9958478,0.0041521154,0.9958478,True
+123,3endo lhak raho ykol fe sah yelzam yethassbo ga3 machi yhassbo rebrab o haddad o ykhalo said o jma3to  #TrohoGa3 O ki nkamlo m3ahom ga3 nzido ndoro lel gayed kayen rjal fel 3assker  تحيا الجزائر🇩🇿🇩🇿🇩🇿🇩🇿,1,1,POSITIVE,POSITIVE,0.01977182,0.9802281,0.9802281,True
+124,"non c'est plutôt les abrutis solidaires avec  rebrab qui divisent le peuple, arrêtez cette mascarade de soutient a un minable corrompu juste par ce qu'il est de votre Dachra",1,1,POSITIVE,POSITIVE,0.09400392,0.9059961,0.9059961,True
+125,تحشموا يالعصابة الخاينة السراقة المنافقة.,0,0,NEGATIVE,NEGATIVE,0.9983475,0.0016525293,0.9983475,True
+126,Un Monsieur comme Rebrab fais travailler des milliers d'hommes qui font nourirent leurs familles souhaite créer d'avantage des  projets pour vaincre la crisse économique je le soutien dans ses épreuves difficile pour quoi pas un Monsieur qui préside la période de transition pour des élections véritable démocratique,1,1,POSITIVE,POSITIVE,0.009294691,0.9907053,0.9907053,True
+127,Ta7 3lik hata triko jdid,1,0,POSITIVE,NEGATIVE,0.99640864,0.0035914076,0.99640864,False
+128,ب التالي العمل الدستور اوصي القايد صالح تطبيق المواد سبعه ثمانيه السلطه الشعب الانتخابات طبع تفعيل الماده ماءه اثنان ايض الطريق القايد صالح النظام خلال العمل الدستور لتفادي الضغوطات الخارجيه تلبيه مطالب الشعب خلال تفعيله الماده سبعه ثمانيه ماءه اثنان الجيش الاحزاب المطالب المءسسه مءسسه العمال الطرق للجيش محاوله,1,0,POSITIVE,NEGATIVE,0.58260286,0.41739714,0.58260286,False
+129,lil ouhda alkhamsa monsieur président matadarch botfliqa degage mostail yaya roak yakomana للتاجيل mayasmach lilih lasadin nololo,0,0,NEGATIVE,NEGATIVE,0.50312436,0.49687564,0.50312436,True
+130,Tchej3ou f les jeunes ou quoi???vs êtes vraiment des ignorants!!,0,0,NEGATIVE,NEGATIVE,0.995858,0.0041420246,0.995858,True
+131,Mnfou je fais comme fella ??????,0,0,NEGATIVE,NEGATIVE,0.99079144,0.009208516,0.99079144,True
+132,bhlol propos injurieux envers peuple manifeste rebâtir pays aime tant arête penser fuir rachid tout cour jamais président algériens conaisez pas pour tous cklachithoum houia ychofhom brevo vraiToT ldourk,0,0,NEGATIVE,NEGATIVE,0.8528435,0.14715652,0.8528435,True
+133,بهلول يحشم راهم معجبين نيهم در شحال شراهم وجهو ه تاع لحمار دارو حمار جايح نشوف صحاب,0,0,NEGATIVE,NEGATIVE,0.99607086,0.0039290963,0.99607086,True
+134,botfliqa maskin mrad capable mieux nakaz arki jadkom bizar bnadam nakaza fransa degage kini tariktou instruisez للتاجيل yaya ktou manabalch chado adafn,1,0,POSITIVE,NEGATIVE,0.9886037,0.011396297,0.9886037,False
+135,"""كان بريئا وطفلا جميلا؛كان وجهه مشروع بطل سنمائي""",1,1,POSITIVE,POSITIVE,0.021693107,0.9783069,0.9783069,True
+136,أيها النظام الفاسد ترحلوا ترحلوا و بربي أن شاء الله ترحلوا,0,0,NEGATIVE,NEGATIVE,0.9932961,0.006703923,0.9932961,True
+137,klito lablad sarain klito lablad yalkhabachin klito lablad yalmonafiin klito lablad chayatin wayad bara dégage tir mahom manatajoukach yasarin wtatasbo yakhadain zawaWla nbaTo wtat tasaro yalmonafi tadako,0,0,NEGATIVE,NEGATIVE,0.99161994,0.0083800405,0.99161994,True
+138,Awaah !!!3alama !!!!,0,0,NEGATIVE,NEGATIVE,0.9955349,0.0044651595,0.9955349,True
+139,Khtikom men had le resto makla ghalya w le service machi pro,0,0,NEGATIVE,NEGATIVE,0.99310017,0.0068997787,0.99310017,True
+140,الشعب يتوقف تسقط العصابه سبعه ايض الجيش شعب الجزاءر ل عصابه الجزاءري سلميه,0,1,NEGATIVE,POSITIVE,0.1745859,0.82541406,0.82541406,False
+141,Non mrs Rebrab c'est le bras droit de toufik il s'est enrichie dans la dicenie noir dans les années 90 il a bénéficié des milliards de dollars et à volé comme les Haddad boutasrika alors il mérite d'être en prison lui et tout les voleurs même ce clounw de Gaid salah ainsi que ses enfants,1,0,POSITIVE,NEGATIVE,0.56667846,0.4333216,0.56667846,False
+142,Machallah pour cette elan  du patriotisme  je suis fiere de ma nation !!!!!,1,1,POSITIVE,POSITIVE,0.0037852991,0.9962147,0.9962147,True
+143,vive president rachid nekaz vive repuplique algeriene pouvoir peuples peuple armée doit suivre interet Algérie pour liberté pays tout pas tous Hayili algérien,1,1,POSITIVE,POSITIVE,0.0059126355,0.99408734,0.99408734,True
+144,"""""""Ghir elhaf"""" ou bien """"chebe3touna mekrout""""""",0,0,NEGATIVE,NEGATIVE,0.64038277,0.35961726,0.64038277,True
+145,الحكومه حالي حاطين علي يتفرجو الشعب يخرج جمعه يشطح يغني يتصور يرجعو ديارهم المظاهرات ليام الاولي عنده حالي ولات تحويسه تكحال المطالب الحقيقيه اندثرت انتهي الامر الشارع السلميه الدوله سلميه اليوميه العصيان تبد مطالبن الفوضي,0,0,NEGATIVE,NEGATIVE,0.83721757,0.16278239,0.83721757,True
+146,Yaw rebrab kbir a3likoum ga33 yaw kan 3edena 10 menhou maranach filhala hadi,1,1,POSITIVE,POSITIVE,0.33628657,0.66371346,0.66371346,True
+147,الدمعة طيبيح?????????????? vive lalgerie,1,1,POSITIVE,POSITIVE,0.0094825225,0.99051744,0.99051744,True
+148,الملايين الالاف صححي كلامك لاتقزمو مليونيه المظاهرات المسيره التصعيد وقانونيه الاطباء الشارع بالملايين الرصاص السلبيه التوالي,0,0,NEGATIVE,NEGATIVE,0.78170425,0.21829575,0.78170425,True
+149,Rabi ysahal w rabi ykon f 3awnhom,1,1,POSITIVE,POSITIVE,0.004333522,0.9956665,0.9956665,True
+150,Je. Suis 100℅  Rebrab.,1,1,POSITIVE,POSITIVE,0.0032901054,0.9967098,0.9967098,True
+151,Lisseur dyali tahra9,0,0,NEGATIVE,NEGATIVE,0.99595463,0.0040453747,0.99595463,True
+152,Tu. Compare ait ahmed à  rebrab tu es à côté de la plaque,0,0,NEGATIVE,NEGATIVE,0.8018469,0.19815308,0.8018469,True
+153,ausi dangereux cete mafia alors degage pas tout pour peuple tous lfoume sutou come hOomes,0,0,NEGATIVE,NEGATIVE,0.9897877,0.010212361,0.9897877,True
+154,dymen msaned gadeyet sara lgarbiya lbouldan lfaira taya botfliqa lfa lilih mokad lcomntair ynao yakomana tayoh semhli yaya,1,1,POSITIVE,POSITIVE,0.0058521405,0.9941479,0.9941479,True
+155,très courageux monsieur rachid vive kan Søølking algerieExcusemoi ️ALGÉRIE Baladi Hayili algerieد Alegrie amourex alGrien,1,1,POSITIVE,POSITIVE,0.0017163556,0.9982836,0.9982836,True
+156,الله اكون في عونو ويسخرلو ناس الخير الي يدعموه ان شاء الله # اللهم اشفي مرضى المسلمين ورحم موتى المسلمين امين يا رب العالمين.,1,1,POSITIVE,POSITIVE,0.008595053,0.9914049,0.9914049,True
+157,اذ داه نولو كامل ديكلون نولو سيرك كبير خلاص ه بصح حبس يقولو تولي كيفاش ناس صح حنا,0,0,NEGATIVE,NEGATIVE,0.94127584,0.058724187,0.94127584,True
+158,اكتر خمسه ملايين متظاهر سيدتي وليس الاف منهم تقريب اكثر مليون ايام عشر الالاف قبل عدد اي قتل,0,0,NEGATIVE,NEGATIVE,0.9543686,0.045631383,0.9543686,True
+159,faut chute régime pouvoir pouri jusuqu moele tout refaire rien pasé doit subsiter terminé fini finale rien bon récuperer tout mauvais tout complet poubele histoire perd temps croire quelque chose bon sauver pas pour peuple tous plus lfoume pays faire yasterek,0,0,NEGATIVE,NEGATIVE,0.9529186,0.047081407,0.9529186,True
+160,المخابرات موجوده بن عكنون مكنش كونيناف حداد نتع سرقه الصح خليه الاستعلامه موجوده بن عنكون خبراء خلية استعلامة ضمرت لعمراة شلايح غبيط شعلان لشهب وشقران,0,0,NEGATIVE,NEGATIVE,0.982647,0.017352948,0.982647,True
+161,امانينا ان تدهب العصابة و على رأسها قائد العسكر الذي عينه بوتفليقة,0,0,NEGATIVE,NEGATIVE,0.96053636,0.039463647,0.96053636,True
+162,"Groupe Cevital 1 h ·  Cevital vous remercie pour vos nombreux témoignages de solidarité et actions de soutien. A l'heure actuelle, Issad Rebrab est toujours en détention. Nous restons mobilisés pour sa libération, tout en continuant à œuvrer pour le développement économique de l'Algérie.",1,1,POSITIVE,POSITIVE,0.009902345,0.99009764,0.99009764,True
+163,Afous dhe guefous on soutient Rebrab dhargaz dhahori yesfa mérite sa liberté plus vite possible,1,1,POSITIVE,POSITIVE,0.024580335,0.97541964,0.97541964,True
+164,بداو بربراب باش يشعلو الفتنة بين القبايل و العرب. ما تتفتنوش يا جزايريين رانا كامل خاوة و هاد الايام راهي توجدلنا مفاجآت ولازم نصمدو على الفتن,0,0,NEGATIVE,NEGATIVE,0.74961936,0.2503806,0.74961936,True
+165,الجزائر عمرها ما كان عندها مشكل في الماء القضية طبخت في جريدة الوطن قبل شراء الآلة لان الفرنسيين كانوا بصدد الافلاس ولابد من بيع الالة وربراب شراها لانقاذ تلك الشركة والصفقة سبقتها بروباغندا اعلامية كبيرة بان المياه ملوثة لاضفاء الشرعية لهذه الخيانة الكبرى,0,0,NEGATIVE,NEGATIVE,0.99550086,0.0044991635,0.99550086,True
+166,الجيش الشعب خاوة خاوة??????,1,1,POSITIVE,POSITIVE,0.008976287,0.99102366,0.99102366,True
+167,https://blogs.mediapart.fr/youssef-benzatat/blog/060516/issad-rebrab-s-engouffre-son-tour-dans-la-victimisation-regionaliste,1,1,POSITIVE,POSITIVE,0.014416673,0.9855833,0.9855833,True
+168,Aujourd'hui a Tizi ouzou marche pour soutenir issad rebrab 🇩🇿🇩🇿,1,1,POSITIVE,POSITIVE,0.009712732,0.9902873,0.9902873,True
+169,الله الطريقه مانقصولك حاجه العكس الشعب يتبع يوم يوم جماهيريتك راهي تزيد يستر بلادي خاوتي ما شعب ربي برك جزائر لا كامل بلاد واحد,1,0,POSITIVE,NEGATIVE,0.98710865,0.012891425,0.98710865,False
+170,alah yatik ghoma nchlh manach nhwso lik bladkom nekkaaaz msamhin ahwal mirda TAMAZGHA algerieBravo ya Brafo ytlok ونقلهم,1,0,POSITIVE,NEGATIVE,0.98359275,0.016407227,0.98359275,False
+171,Vous êtes la fierté de nôtre Algérie  bon courage et ne t'inquiète pas anidikchaf rabi a ciii rebrab,1,1,POSITIVE,POSITIVE,0.004495319,0.9955047,0.9955047,True
+172,bouteflika rana mak nhbok wnmoto lik rayesna lhayell hnaa bzaaf NHBOKK mirda nhboookk Brafo Nemours wbdha akhtui,1,1,POSITIVE,POSITIVE,0.0030986082,0.9969014,0.9969014,True
+173,tahia chab jazairi lhayel kaml choob Yrhlo faalkom regod eldjazheira mehni lmryoul Chabab JazaYer Aamal,1,1,POSITIVE,POSITIVE,0.0027772381,0.9972228,0.9972228,True
+174,Chkoun tharbek 3la racek,0,0,NEGATIVE,NEGATIVE,0.9943499,0.005650111,0.9943499,True
+175,Magnifique magnifique  magnifique ????????en capelle tous Algérie ????????????????,1,1,POSITIVE,POSITIVE,0.011531267,0.9884687,0.9884687,True
+176,سيكون يوم العدل و القصاص، تحيا الجزائر وشعبنا العظيم ، من ألمانيا,1,1,POSITIVE,POSITIVE,0.0050911596,0.99490887,0.99490887,True
+177,lanatou alah alike yakelb elhimarate anta kelb banisahyoune Lanatou hamr FIk Mafikche yeskoun lamane wazid nekrahak kiyamana,0,0,NEGATIVE,NEGATIVE,0.79535896,0.20464109,0.79535896,True
+178,!! شيات,0,0,NEGATIVE,NEGATIVE,0.9976682,0.0023317323,0.9976682,True
+179,Rabi yefarej 3lina  je ss fière d'être algériens,1,1,POSITIVE,POSITIVE,0.00319581,0.99680424,0.99680424,True
+180,Wache bik m3a fromage,0,1,NEGATIVE,POSITIVE,0.057549942,0.94245,0.94245,False
+181,Mdrrrrr nchalah ohhh Meriem Mimita jebtili les fans sahiti,1,0,POSITIVE,NEGATIVE,0.8795199,0.12048014,0.8795199,False
+182,الجيجلي.الصامط,0,0,NEGATIVE,NEGATIVE,0.986342,0.013657998,0.986342,True
+183,Telephone dialkom hatba,0,0,NEGATIVE,NEGATIVE,0.966817,0.033182956,0.966817,True
+184,لا يريد بوتفليقة والسعيد,0,0,NEGATIVE,NEGATIVE,0.9954163,0.004583723,0.9954163,True
+185,Je suis Rebrab ❤❤❤❤,1,1,POSITIVE,POSITIVE,0.0022567809,0.99774325,0.99774325,True
+186,الخيار يعتبر الخيارات المتهوره الانتحاريه لازال الوقت مبكر جد إنتحارية اليوميه معبره نقطه فنٱن متهورة الخزينه الشكليه محاوله,0,0,NEGATIVE,NEGATIVE,0.981937,0.01806303,0.981937,True
+187,"Laisser la justice faire son boulot,il faut que tous ils payent,rebrab,heddad ,Saïd, tout les pourris,et pas certains,oui et certains non ,pas de régionalisme s il vous plaît , soyez conscient,",0,1,NEGATIVE,POSITIVE,0.47584835,0.5241517,0.5241517,False
+188,bahdelt nas chlef nakaz yacharfnich wahad kifou maarfana mahblou yatmahbel ala mahabel kifou mahboul arfana JAICH m3a ﻋﺎﻳﺶ ﺭﻣﻀﺎﻥ ﻭﻋﻤﻞ✓ kabrek ﻓﺮﺟﺎءﺍ ﺍﻷﺳﻒ,0,0,NEGATIVE,NEGATIVE,0.95305306,0.046946958,0.95305306,True
+189,"MON AVIS L'arrestation de Rebrab prouve 3 choses : - la kabylie fait toujours aussi peur à cette mafia, qui veut l'isoler de la révolution",1,1,POSITIVE,POSITIVE,0.044602428,0.9553975,0.9553975,True
+190,C`est débile et indigne de publier une telle publication vous prenez le peuple pour des handicapés x Montale,0,0,NEGATIVE,NEGATIVE,0.9900073,0.009992765,0.9900073,True
+191,Je suis rebrab Là kabylie et visé pour diviser la force d peuple Pck ils sont au courant que la kabylie et un danger pour eux il veulent déstabiliser Là kabylie pour denoncer l'état d'urgence et m'être fin pour la révolution d'peuple  atruhem mara vous degager tous tetnahaw ga3,1,1,POSITIVE,POSITIVE,0.0137412995,0.98625875,0.98625875,True
+192,اضرب حديد بديت القايد اصحاب الصفحات الفيسبوكيه تثير الفتنه تشجع الحراك الفرشيطه العقول الجيش للتدخل الهدف الفوضي المحدود الخارجيه الاكشاك,1,0,POSITIVE,NEGATIVE,0.9854563,0.014543704,0.9854563,False
+193,lkofar maandna mandiro bihom fibladna donc manhboch nzido nchofok bladna hrak momathilin nchofoK FBLADNA ô Acorde monafiin amrch chut,0,0,NEGATIVE,NEGATIVE,0.9930754,0.006924603,0.9930754,True
+194,Fière d'être algérienne.,1,1,POSITIVE,POSITIVE,0.002511545,0.9974885,0.9974885,True
+195,Had téléphone 9er3a,0,0,NEGATIVE,NEGATIVE,0.9924494,0.007550653,0.9924494,True
+196,La qualite d'image dyal ton telephone haylaaa,1,1,POSITIVE,POSITIVE,0.0034486772,0.9965513,0.9965513,True
+197,Je suis Isaad Rebrab,1,1,POSITIVE,POSITIVE,0.002459648,0.99754035,0.99754035,True
+198,Aymen Laribi ????,0,0,NEGATIVE,NEGATIVE,0.94585145,0.05414857,0.94585145,True
+199,okomat botfliqa reste afdal madar sinin okoma adila walaw saraa talbs yatokhrj raltat kharjatn moharjin balhadra lokoma tmarmid tastati,1,1,POSITIVE,POSITIVE,0.016813673,0.98318636,0.98318636,True
+200,العصابة قاع يتنحاو,0,0,NEGATIVE,NEGATIVE,0.995158,0.0048419805,0.995158,True
+201,"Mazal ons pas un nouveau pouvoir et vous le traiter d'un pouvoir qui fais pas la justice?!? Honteux!!!! alors ecouter bien la justice c'est c'elle que le peuple veut pas c'elle qui s'impose par certain....ou qlq un ?! Ya 45 million d'algerien ici ,rebrab ou autre devras repondre a la justice sur ce que ils es accuser si ils et coupable tant mieux si ils et non coupable tant mieux ((mes de critiquer direct dailleur comme vs le faite ya longtemps j pense c pas nationaliste ce que vs faite )) ons a besoin d'homme pas des drapeau ons a besoin de la clarté pas de la politique alors soyons sur un seul chemain",1,0,POSITIVE,NEGATIVE,0.9001713,0.0998287,0.9001713,False
+202,الفرشيطي واش خصو يدافع على ربراب الفاسد أه يا بلادي واش راكي رافدة,0,0,NEGATIVE,NEGATIVE,0.9973591,0.002640942,0.9973591,True
+203,djahanama takoulkoume inchalah ya khobata sarakine kassamen bilah ghir tarhalou inchalah lahket saathoum yjibelkom darba nchalah ya klab,0,0,NEGATIVE,NEGATIVE,0.9937509,0.006249161,0.9937509,True
+204,اله يرحمها ويصبر اهلها,1,1,POSITIVE,POSITIVE,0.045170035,0.95482993,0.95482993,True
+205,"Bravo, bon courage viv rebrab",1,1,POSITIVE,POSITIVE,0.002374999,0.99762505,0.99762505,True
+206,clown mahboul avoir poste icharafch bled sutou Mnsotiwch akel DONNENT ♿✈✈ matali houia chmous تبرادي,0,0,NEGATIVE,NEGATIVE,0.99552804,0.0044719405,0.99552804,True
+207,Macha Keen ma tanssaych 7a9i yak . 1/4 m le prix ta3 tele xDMazalki niyya mazal.,0,0,NEGATIVE,NEGATIVE,0.9743172,0.025682852,0.9743172,True
+208,"""""""Tsema Ana machi bnadem"""" ta3jebni grave ya jeddek thebel """,1,0,POSITIVE,NEGATIVE,0.99486166,0.005138277,0.99486166,False
+209,Hier avec boutek et tahkout assa avec rebrab lol mdr yella kachiriste youghal sucriste Jugurtha Ingrachen,1,1,POSITIVE,POSITIVE,0.11718926,0.8828107,0.8828107,True
+210,تحي رشيد نقاز نكاز معاك معك تحيا انت تحياتي الله ينصرك رانا,1,1,POSITIVE,POSITIVE,0.0023120618,0.99768794,0.99768794,True
+211,Mark a ta3koum naksa bezzaf fiha les options,1,0,POSITIVE,NEGATIVE,0.8870297,0.11297024,0.8870297,False
+212,dégage الشعب يكرهكم بوتفليقة محال من سابع المستحيلات يكون رئيسنا,0,0,NEGATIVE,NEGATIVE,0.99565226,0.0043477537,0.99565226,True
+213,On a gagner... ��,1,1,POSITIVE,POSITIVE,0.023251593,0.97674835,0.97674835,True
+214,Bshtkm tête lafmya,1,1,POSITIVE,POSITIVE,0.04433464,0.95566535,0.95566535,True
+215,dzair kamel rahi mak bouteflika kaml mak vive bouteflika erayes lhayel ak Brésiliene rachiiiiiiiiiid ⬇️⬇️⬇️ nakaaaz ️ALGÉRIE algerieBravo lalgérié Documetaire,1,1,POSITIVE,POSITIVE,0.00871744,0.9912826,0.9912826,True
+216,amazing,1,1,POSITIVE,POSITIVE,0.0048748236,0.99512523,0.99512523,True
+217,Vs tombez dans le piege je soutien rebrab je suis rebrab mais fallait pas sortir pour un homme car les arabes feront la meme chose et là c est la separation le gouv est contant,0,1,NEGATIVE,POSITIVE,0.030746965,0.96925306,0.96925306,False
+218,wa el yaoum rahi estaoulette ala koul essafakette fe lebled franca el khbitaaaaaa,0,0,NEGATIVE,NEGATIVE,0.9901922,0.009807798,0.9901922,True
+219,ايه الشعب الجزاءري تنغرو وراء يعد وعود كاذبه نكاز يعيش فرنس زوجته فرنسيه تهمه مصلحهااشعب تهمه مصلحته تنغرو وراءكلامه المعسول حذاري حذاري وراءشخص بوعودكاذبةهذانكازيعيش الشخص فرنسازوجته فرنسيةلا يعدكم مصلحةااشعب تثقو الفرنسيه,0,0,NEGATIVE,NEGATIVE,0.9158703,0.08412966,0.9158703,True
+220,انت اكبر شيطان الله يلعنك,0,0,NEGATIVE,NEGATIVE,0.9977983,0.0022016682,0.9977983,True
+221,تحي رشيد نكاز رءيس المستقبل انشاء الله معاك ربي ان شعب تحيا انت رئيس خير لا,1,1,POSITIVE,POSITIVE,0.0023594992,0.9976405,0.9976405,True
+222,Nous sommes avec la corruption Nous sommes avec Rebrab... La guerre des Zouaves,1,1,POSITIVE,POSITIVE,0.17229079,0.82770926,0.82770926,True
+223,الله يكثر من ولاد التيطري الاحرار الله منظر جميل وحدت يد يد سلميه النصر جزائر ربي شعب ان بلادي بلادنا سلمية وربي تحيا,1,1,POSITIVE,POSITIVE,0.0038737915,0.99612623,0.99612623,True
+224,"Je suis contre les marches de Cevital pour la liberation de Rebrab enfin je crois que c'est trop tôt pour ça .  En emprisonnant Rebrab  (innocent ou coupable) la 3issaba visait a diviser le mouvement .  Faut pas entrer dans ce jeu là et faut être intelligent dans ce genre de moment , et pour quoi tester la transparance de cette justice en demandant l'arrestation de Zarhouni respensable de la la mort de 123 jeunes kabyles en 2001 👌🏽  Faut pas être des moutons car les marches de soutiens pour Rebrab etaient previsible ...donc battons les a leur propre jeu de justice et demandons la tête de Zarhouni !  De toute façon Rebrab est un homme courageux ,et intelligent et il a de bon avocats a ses côtès et c'est pas la première fois que le  qu'on le bouscule . Il sait très qu'on a instrumentalisé son arrestation pour toucher la kabylie et ainsi diviser le mouvement ...   Cevital survivra avec ou sans Rebrab ...  Alors demandons la tête de Zarhouni!",1,1,POSITIVE,POSITIVE,0.030686602,0.96931344,0.96931344,True
+225,123viva Alger,1,1,POSITIVE,POSITIVE,0.004771646,0.9952284,0.9952284,True
+226,اويحي كلاب كلاب لا للعهدة الخامسه,0,0,NEGATIVE,NEGATIVE,0.99823076,0.0017693108,0.99823076,True
+227,Les produits dialkoum yanta7aw ga3,0,0,NEGATIVE,NEGATIVE,0.9893448,0.010655169,0.9893448,True
+228,انشاء الله تفوت علي خير... ????,1,1,POSITIVE,POSITIVE,0.024616083,0.97538394,0.97538394,True
+229,Nekkaz rayes ta3na,1,1,POSITIVE,POSITIVE,0.0053986856,0.99460137,0.99460137,True
+230,الطيور اشكاله بلد المجانين يلزمه رءيس مجنون أشكالها خاطياتك الترك تهميشية أخلاقيا لمشاعر وثريه قاره مجانين,1,0,POSITIVE,NEGATIVE,0.9951747,0.0048253094,0.9951747,False
+231,Les trois.... *~* <3 <3,1,1,POSITIVE,POSITIVE,0.0024394777,0.9975605,0.9975605,True
+232,0akaz lbahloul mahboul kamal ybahdalna ybahdalna tawsoh rouho rayas yatalni machariar marchand Slkinge Darauf ﺃﻣﻮﺍﺗﺎ,0,0,NEGATIVE,NEGATIVE,0.9649971,0.035002828,0.9649971,True
+233,nous quand on fait la modélisation que la terrasse inaccessible ya pa d`innovation paffffffffff,0,0,NEGATIVE,NEGATIVE,0.98668075,0.01331918,0.98668075,True
+234,tahsolha ntouma,1,0,POSITIVE,NEGATIVE,0.9946136,0.0053863297,0.9946136,False
+235,Je peux goûter,1,1,POSITIVE,POSITIVE,0.44763538,0.55236465,0.55236465,True
+236,الحكومة العوجة راحت لهاذ الناس مساكين,0,0,NEGATIVE,NEGATIVE,0.997943,0.0020569614,0.997943,True
+237,M. Issad Rebrab dormira cette nuit chez lui... Inchallah,1,1,POSITIVE,POSITIVE,0.007140125,0.9928599,0.9928599,True
+238,امشي اخطين اللصقه عفن خداع قيلن سمطته ماتمنوهش حطيتاها قولهما فايح اعطولن تشوفلو فيقرر,0,0,NEGATIVE,NEGATIVE,0.9973948,0.0026051372,0.9973948,True
+239,Mer Rebrab si vous avez rien à vous reprocher ne soyez pas tourmenté.soyez confiant.,1,1,POSITIVE,POSITIVE,0.055891935,0.94410807,0.94410807,True
+240,asegas amegaz à vous et à tous les amazighs,1,1,POSITIVE,POSITIVE,0.0031987042,0.99680126,0.99680126,True
+241,Système dégage 9ilona????????????,0,0,NEGATIVE,NEGATIVE,0.99694,0.0030600054,0.99694,True
+242,اه يا نكاز  الشعب  كامل  معاك  انشاء الله تكون  قدها  او متخيبش  الضن  ربي يكون معاك,1,1,POSITIVE,POSITIVE,0.0035087415,0.99649125,0.99649125,True
+243,انسان علماني يهتم بتطبيق التعاليم الدينيه حياته يستغفل السذج الناس الان كشفت سواته بخصوصية الشخص واستمتع وإظهار بسعادة جدل ونجحه مطايشه المشعل,0,0,NEGATIVE,NEGATIVE,0.9751984,0.024801584,0.9751984,True
+244,Librez Rebrab seul combat unique priorité de tous les Kabyles,1,1,POSITIVE,POSITIVE,0.0065486827,0.99345136,0.99345136,True
+245,Un seul héro le peuple ??????,1,1,POSITIVE,POSITIVE,0.0047577596,0.99524224,0.99524224,True
+246,"Les Algériens jalousent la réussite chez eux mais l'admirent chez les autres, c'est bientôt le Ramadan grâce à la Zlabia un peu de cholestérol et de diabète de la part de Monsieur REBRAB ça vous apprendra",1,1,POSITIVE,POSITIVE,0.017960088,0.98204,0.98204,True
+247,يا ربي و انصرنا يا ربي,1,1,POSITIVE,POSITIVE,0.011003981,0.988996,0.988996,True
+248,"Etre intègre et honnête ne paye pas en algerie. Ou on es avec la mafia c est bon sinon on paye même si on n as rien fait. C est le cas de mr issaad rebrab. LES MAFIEUX COULENT LE PAYS, ET MR ISSAAD REBRAB LE SAUVE CELA NE LEURS CONVIENS PAS.",1,1,POSITIVE,POSITIVE,0.018872546,0.98112744,0.98112744,True
+249,Je suis Rebrab ✌🔰,1,1,POSITIVE,POSITIVE,0.0027927558,0.9972072,0.9972072,True
+250,الطريقه نفس الحيله استعمله الاستعمار الفرنسي تح الخاءن يعلم الامازيغ القباءل المزاب التوارق الشويه الشلوح الزنتي الشنوين عوده الهويه الصهيوني الديكتاتور والحروب الخضراء مطبلاتي النايلي مناوره للنظام,0,0,NEGATIVE,NEGATIVE,0.9952306,0.0047693434,0.9952306,True
+251,saied radjol el 3isaba placto f el 7abes,0,0,NEGATIVE,NEGATIVE,0.9923844,0.0076156985,0.9923844,True
+252,الناس تموت البرد الجزاءر الخونه يمدو الغاز باطل لاعداء الفرنسيين ماكرون ل بلدن منافق لقيت ترحيب الحركي لزغاريد الموت لخونه الحركي فرنس الشعب فرانس اليوم امريك وتسلمه الصهيوني الجزاءريين السعوديه,0,0,NEGATIVE,NEGATIVE,0.9950494,0.004950534,0.9950494,True
+253,"""رٍسالة إلى الإخوة القبائل ..  - شكون رئيس حكومة بوتفليقة ؟  أليس أويحي بولكيران اللي باعها .  - شكون رئيس الأفسيو في عهد بوتفليقة ؟  أليس حــداد الذي إستفاد من آلاف الملايير .  - شكون رئيس إتحــاد العمــال في عهد بوتفليقة ؟  أليس سيدهم السعيد اللي نهب و خرب و حطم العمــال و كان يسب في الشعب ،  - شكون أكبر رجل أعمال اللي رضع من الخزينة في عهد بوتفليقة و حتى قبله ؟  أليس ربراب الذي كان يبيع السكر و الزيت بضعف سعرهم و يصدرهم للخارج  بنصف الثمن رغم أنه يستفيد من دعم مباشر .  و لا واحد من الشعب الجزائري قال """" شوفوا القبائل حاكمين كل شيء ، الحكومة و الأفسيو و إتحاد العمال و المال و و و و و """" لأن الجميع كانوا يشوفوا فيهم جزائريين فقط  اليوم كي طاحت رؤوس الفساد راكم تقولوا لأنهم قبائل ..!!! والله عيب على لي راه يهدر هاكدا""",0,0,NEGATIVE,NEGATIVE,0.9966695,0.0033305364,0.9966695,True
+254,C'est avec des hommes comme rebrab qu'on va construire l'Algérie. avec leurs actes ils continuent a lapider le pays,1,1,POSITIVE,POSITIVE,0.021772362,0.9782276,0.9782276,True
+255,kadabine montrer président peuple arêté mentit peuple tout complice peur sort tout osier voleur plus mafia normalement prison pas pour lfoume MAnVSOTICHE ♿✈✈ wouilido InXLmPot kharlamnyin hOomes,0,0,NEGATIVE,NEGATIVE,0.9914033,0.008596759,0.9914033,True
+256,NO ! A boutafliQa??,0,0,NEGATIVE,NEGATIVE,0.92642426,0.07357568,0.92642426,True
+257,"A mon avis, il faut garder le silence!!! Cest une dernière carte que le gouvernement actuel est en train de jouer!!! Ne concentre pas sur l'affaire de Rebrab... il faut reste uni pour libérer ce pays de les mains de la Mafia",1,1,POSITIVE,POSITIVE,0.050553624,0.94944644,0.94944644,True
+258,lokan yediha nzidouch nchoufoh haka twali ghir pasat fumer nahbk wnthanaw d’entendre kabyl♓ barakaALLAHOUFIK صميحا facheline Pasat نحونا,0,1,NEGATIVE,POSITIVE,0.011685706,0.9883143,0.9883143,False
+259,الله لا تربحهم ما خلاو الشعب هعيش ترونكيل مي تسقاملهم كحلة في الدنيا و الاخرة تحيا خويا لطفي,0,1,NEGATIVE,POSITIVE,0.047052145,0.9529478,0.9529478,False
+260,ايه المسءلين ارحلو degage degage degage kabylechaouimzabitarguiarabevous bouteflikadegage nsthaokomch chyokhaa mansthokomch degae الفاسدون المفسدون الكهول,0,0,NEGATIVE,NEGATIVE,0.99581856,0.0041814456,0.99581856,True
+261,Mbloki hhhhhhh????,0,0,NEGATIVE,NEGATIVE,0.99468863,0.0053113913,0.99468863,True
+262,أقول للذين خرجو اليوم للدفاع عن ربراب. كلنا نعرف أشخاص بسطاء فقراء دخلوا ظلماً للسجن لماذا لم تخرجوا للدفاع عنهم وتتظاهرو من أجلهم  اليوم تأكدت أن الكثير من الناس مازالت تشترى وتباع بالمال  لا لتقديس الأشخاص  خرجنا للشارع لنكون أحرار ولا لنكون عبيد  تحية كبيرة للقبائل #الأحرار,0,0,NEGATIVE,NEGATIVE,0.77974707,0.22025287,0.77974707,True
+263,العصابة تفووو عليكم,0,0,NEGATIVE,NEGATIVE,0.9977113,0.0022887082,0.9977113,True
+264,Le pire oui même si je déteste l`iphone mais son système est mille fois mieux,0,0,NEGATIVE,NEGATIVE,0.98076814,0.019231876,0.98076814,True
+265,C`est pas intéressant,0,1,NEGATIVE,POSITIVE,0.13887818,0.86112183,0.86112183,False
+266,Je suis isaad rebrab = je suis Ali Haddad,1,1,POSITIVE,POSITIVE,0.0075915037,0.9924085,0.9924085,True
+267,المسيره السلميه يلزمو متقفه واعيه الشعب تسيرو بهذه الطريقه نلقاو الشعب يتبع هب دب فكره العصيان المدني تضر الشعب مباشره طريقه المظاهرات التشتيت الفوضي ل الدستوريه ايض الناس,0,1,NEGATIVE,POSITIVE,0.099944994,0.900055,0.900055,False
+268,gir nhbk nkaz rna meak ybladi ak rana BZAAF manchoutiwch Lmegharba lik shkn BZAF,1,1,POSITIVE,POSITIVE,0.006995688,0.99300426,0.99300426,True
+269,افتخر و اعتز كوني جزائري,1,1,POSITIVE,POSITIVE,0.0034413943,0.9965586,0.9965586,True
+270,rachid surtout jete eponge aprecie volente courage amour chere algerie merci rachid plateformes JAICH ldourk apréciable علىالاطلاق Mansutich Hayili سمعاه akliyat,1,1,POSITIVE,POSITIVE,0.020775443,0.9792245,0.9792245,True
+271,Non rabrab a de la chance la France et Les émirats unis plaident pour lui..bsahthoum .. https://mondafrique.com/la-france-interveint-en-faveur-dissad-rebrab/?fbclid=IwAR1EJJV3nQ7LrB6e2Db8ghYskJIfgMeLskHnkJz80QUcsGb89dpdxERUHHA,1,1,POSITIVE,POSITIVE,0.010940242,0.9890597,0.9890597,True
+272,Hom sabi9on na7nou la7i9on,1,0,POSITIVE,NEGATIVE,0.95335555,0.046644486,0.95335555,False
+273,Tsa vient de publier  le Twitt de cevital dans laquel le groupe confirme  que Isaad Rebrab est toujours en détention.,1,1,POSITIVE,POSITIVE,0.030431228,0.9695687,0.9695687,True
+274,roh wahd lharki roh manstaokch lbladkom kalb inikouk bouteflikaroh lkadab Kiw merfo ynel terged jedekk omok,0,0,NEGATIVE,NEGATIVE,0.997741,0.002259043,0.997741,True
+275,3afssa T6arbg !,1,0,POSITIVE,NEGATIVE,0.9738313,0.026168711,0.9738313,False
+276,Vous pouvez pas pro le changement et pro rebrab au meme temps,0,0,NEGATIVE,NEGATIVE,0.5220861,0.47791386,0.5220861,True
+277,Algérienne et fière de l'être. Que dieu protège mon beau pays .,1,1,POSITIVE,POSITIVE,0.002026769,0.99797326,0.99797326,True
+278,homes nestaraf bik rachid nekaz hayel wlh nhbk ﻧﺮﺟﻮﺍ lalgérié algerie🥃 ️ALGÉRIE viveLePeupleAlgérien glUs Brésiliene nékez YcOxfA,1,1,POSITIVE,POSITIVE,0.0025453498,0.9974547,0.9974547,True
+279,تحي الجزائر تحي الجزائر تحي الجزائر,1,1,POSITIVE,POSITIVE,0.002632842,0.9973672,0.9973672,True
+280,العهده التافهه للعهده الخامسه الهرده السيستام اهميته التاجييل والانتخاب العڨده الخامجه اكيييد لااااااااااايك,0,0,NEGATIVE,NEGATIVE,0.99712497,0.0028749693,0.99712497,True
+281,اللهم احفظ بلادي الجزاءر خاوه خاوه يارب تحي الزواليه الفتن رب جزائر سلميه جزاءرن الله,1,1,POSITIVE,POSITIVE,0.009421574,0.99057835,0.99057835,True
+282,الف مبروووووووووك الخسارة,0,1,NEGATIVE,POSITIVE,0.01453181,0.9854682,0.9854682,False
+283,الله عون الشعب الجزاءري المناضل نصر الله نسال الله يحفظ البلاد العباد ربي يارب جزائر ان شعب رب بلاد وربي لا,1,1,POSITIVE,POSITIVE,0.011548042,0.98845196,0.98845196,True
+284,kamal rana lisaba hadi lilazam totala jodor tawaha mayaba ata atar manasaohomch klab sarain khawana ohomch yaabso mayaabsouch mayab hadratna nao manaabsouch lalakhar saraa,0,0,NEGATIVE,NEGATIVE,0.7089026,0.2910974,0.7089026,True
+285,بصح اسمحولي كنكسيون تاعكم تعيي تاع الصح الباقي كلش مليح,0,0,NEGATIVE,NEGATIVE,0.9880724,0.011927648,0.9880724,True
+286,Fatni l wakt chuua bessah y la rbaht nbi3ouh w on se partage ??????????,0,0,NEGATIVE,NEGATIVE,0.9804401,0.01955989,0.9804401,True
+287,"Inquiettez pas les amis rebrab ne se laisse pas faire, il va se défendre il n'est pas bête, il va sortir la tête haute.",1,1,POSITIVE,POSITIVE,0.39873716,0.6012628,0.6012628,True
+288,"Les vrais coupables arretent les Hommes honnetes ,propres ,fideles a la patrie .Rebrab est investisseur dans son pays .Rebrab est un patriote fidele ,!on est la. On le soutient !",1,1,POSITIVE,POSITIVE,0.017219175,0.9827808,0.9827808,True
+289,استحفظو بلاد اعطو العالم النظام المظاهرات السلميه الله يحفظ جار ل سلميه الجزاءر شعب ان الشعب بلادنا الاحرار بلادن,1,1,POSITIVE,POSITIVE,0.35302323,0.64697677,0.64697677,True
+290,"Il a eu un coup de pouce des militaires, des crédits bancaire, facilité d'installation dans l'arrière port de bejaia, monopole sur le sucre... Tout n'est pas dit me semble-t-il non?. Personne n'ignore les problèmes du foncier industriel que rencontre les vrais investisseurs comme Mr Rebrab ni toutes les entraves administrative pour y a accéder, exple: projet de zone d'activité de souamaa qui ne voit pas encore le jour. Crédits bancaire, a-t-il rembourser ces crédits ou pas,il faut dire que c'est une opération normale pour une société qui est solvable comme cevital. Cevital a  remplit les caisse grâce aux efforts de ces managers et employés et elle déclare ses revenus et répond aux obligations fiscal.. Etc  Cevital investit sur sur ses fonds propres. En fait pour conclure Mr Rebrab n'est pas un adepte de la technologie de la 'chekara' voilà pourquoi il dérange tant .",1,0,POSITIVE,NEGATIVE,0.691987,0.30801305,0.691987,False
+291,Je soutiens Mr Rebrab,1,1,POSITIVE,POSITIVE,0.004445751,0.99555427,0.99555427,True
+292,courage kourag contusions Sitan couradge contu Treé mousik poéte kentinuatio,1,1,POSITIVE,POSITIVE,0.015413289,0.9845867,0.9845867,True
+293,khtikom man galaxy la batterie ga3 matchadch rani dayratah fixe lile wa nhar lasak fi la prise,0,0,NEGATIVE,NEGATIVE,0.96527797,0.034722004,0.96527797,True
+294,Laissez moi rire l'injustice anegerienne  elle se dit libre quelle blague du 21 ème siècle. Allez vous ne pouvez duper personnes c'est le général sergent Garcia qui vous actionne contre un autres général le kabyle toufik. La preuve les 3 premiers que vous avez additionnés sont des kabyles ( hadad  Ahmed ouyahia et rebrab) et pour maquiller votre racisme vous avez soit disant additionné quelques larbin  Où sont les oligarques protéger par sergent Garcia ?  J'emmerde votre Algérie hypocrite,0,1,NEGATIVE,POSITIVE,0.31728202,0.682718,0.682718,False
+295,Algérie Algériennes Algeriens uniques! Fière d’être Algérienne ????,1,1,POSITIVE,POSITIVE,0.0035947878,0.99640524,0.99640524,True
+296,انت حنون يارشيد وانت نت سي معاك رشيد الله نكاز روح اخي,1,1,POSITIVE,POSITIVE,0.22443524,0.7755648,0.7755648,True
+297,CES PROPRES MILITANTS N`ONT JAMAIS VOTES SUR SON PARTI SI J`ETAIS A SA PLACE JE NE FERRAIS PLUS DE POLITIQUE DEPUIS 1990 A CE JOUR LE MEME LANGAGE RIEN QUE DES CRITIQUES,0,0,NEGATIVE,NEGATIVE,0.9833515,0.016648475,0.9833515,True
+298,تحيا الجزائر حرة ديموقراطية ????????????,1,1,POSITIVE,POSITIVE,0.006283345,0.99371666,0.99371666,True
+299,Ki yrouho ylakou azrail,0,0,NEGATIVE,NEGATIVE,0.96213126,0.037868757,0.96213126,True
+300,Impossible et grave hadhiiii,0,0,NEGATIVE,NEGATIVE,0.9840136,0.01598632,0.9840136,True
+301,Ya3tikom saha,1,1,POSITIVE,POSITIVE,0.0020539067,0.9979461,0.9979461,True
+302,L'emprisonnement de l'homme d'affaires Mr.Rebrab est politique et c'est pour torpiller les objectifs du Hirak. D'autres seront arrêtés mais pas Saïd Bouteflika ou l'ex DRS,0,1,NEGATIVE,POSITIVE,0.03367624,0.96632373,0.96632373,False
+303,الحركي مازالهم يشوفو لبنادم مليح ههههههه سورتو بنات فتيات المملكه نقول مليح التمثيل ه كيفاش متشوفوش تلفون كاين علاش لبنات علاه الزيڨو,0,0,NEGATIVE,NEGATIVE,0.9860182,0.013981837,0.9860182,True
+304,masira raat zaman kana walat lmasira taad kiwalaw yakharjo ytablo wyazhaw ki ychofohom hakda tol faranin tol yabro lfara tahom wyolo wyarjo Uzun nolak albhom wyrano wyarj ydouro wtachat,0,0,NEGATIVE,NEGATIVE,0.58194834,0.4180517,0.58194834,True
+305,Amazing ??,1,1,POSITIVE,POSITIVE,0.015392461,0.9846075,0.9846075,True
+306,شعب كامل خاوة خاوة وان شاء اللة جزائر واقفة ومنصورة,1,1,POSITIVE,POSITIVE,0.0036385632,0.99636143,0.99636143,True
+307,latif basa kifah dour danya bifih dorto lokoma vive okoma vive ayad salah vive botfliqa liyakhlafha rodo taralto algerieExcusemoi kosova ♓♓imazighen♓♓ imazighen♓ ｌｂｌａｄｎａ 🤞🤲,1,1,POSITIVE,POSITIVE,0.009197195,0.99080276,0.99080276,True
+308,Ya s7aybi c vrai le produit bahi mais le prix rak zayd fih bzeef,0,1,NEGATIVE,POSITIVE,0.10698877,0.8930112,0.8930112,False
+309,yina politique abin nriyo balna wnathanaw yatnaaw nicho b nriy machair lilokm gololhm wkiwaf nataloko yabaw yatracho laskari,1,1,POSITIVE,POSITIVE,0.35379037,0.6462096,0.6462096,True
+310,Ma nhabch nakol gerantitaaa,0,0,NEGATIVE,NEGATIVE,0.92354375,0.07645625,0.92354375,True
+311,انظممت لعصاب القايد صالح خنت امل داع وطني الحبيب باعوك فرنس خانك عملاءه اصم وضحكته التعريف اطفاله سنستيقظ topمن شيوخن الصهاينه الوطني,0,0,NEGATIVE,NEGATIVE,0.9603535,0.03964651,0.9603535,True
+312,fakid achi layatih khoya mayaachmouch klaw lblad maandhom isas damir khof rabi kifah abinhom ykhafo mana lazam naohom owa viveLePeupleAlgérien nékez taachof taimerai Canadá Énormément barakaALLAHOUFIK TAMAZGHA Chaouie,0,0,NEGATIVE,NEGATIVE,0.5386956,0.46130443,0.5386956,True
+313,Stupidité,0,0,NEGATIVE,NEGATIVE,0.99471563,0.0052843937,0.99471563,True
+314,li mathchemch ghir weli france rayh khalatk ghir liha facheline Awdi atk Machefetche liymot Tfakarte mayhebekch Bidoune indonesia,0,0,NEGATIVE,NEGATIVE,0.9920569,0.007943149,0.9920569,True
+315,فرعون موسي احضانه يسقطه مكسور مذلول ديره الش يباني ران معاك الت اريخ يعيد نفسه كنتم تعقلون مكسورا مذلولا أحضانه المذلول مکانهم السبات العصاب یحشم تصرفهم,1,0,POSITIVE,NEGATIVE,0.9543014,0.04569858,0.9543014,False
+316,a #Mobilis mfhmteCh Hadii L3fssa :p,0,0,NEGATIVE,NEGATIVE,0.9674745,0.032525465,0.9674745,True
+317,Tbi3o ghali sabto moins chère,0,0,NEGATIVE,NEGATIVE,0.9966924,0.0033075777,0.9966924,True
+318,"C du n'importe quoi tetmskhro b nas,  si vs n'êtes pas sûr de vos produits mtbi3olnach l khorda !!!",0,0,NEGATIVE,NEGATIVE,0.9972715,0.0027284664,0.9972715,True
+319,bouteflika matederch tkemel ghir erfed rohk rewah khir manerbholk layb Ethala Inchelah facheline Awdi mrl nafarhoo sagem mEl Machefetche,0,0,NEGATIVE,NEGATIVE,0.81768847,0.18231152,0.81768847,True
+320,nchalah ykon khir men qualité ta3 mawléf,1,1,POSITIVE,POSITIVE,0.027578529,0.9724214,0.9724214,True
+321,monafikin maandna mandiro bihom fibladna donc manhboch nzido nchofok dzair zamar hrak momathilin ô Acorde FBLADNA nchofoK monafiin amrch rohoo,0,0,NEGATIVE,NEGATIVE,0.9962399,0.0037600799,0.9962399,True
+322,او واحد غيرو مول الشريطه مزالهم حابين يجوزو العهده الخامسه شريطة للعهده ل بلادن بوتفليقه في الخامجه علاه الكروسه,1,0,POSITIVE,NEGATIVE,0.9969529,0.0030471017,0.9969529,False
+323,الفديو انتاعك عندم ترشحت فرنس فرنسي افتخر بلدي الوحيد فرنس انت حركي ابتعد الجزاءر القانون يسمح الترشح تعييش روحك ارجع ترشح فرنس فرنسا الفرنسيه امريك الفرنسي الوطنيه ل الحركي الفرنسيت الفرنسيين,0,0,NEGATIVE,NEGATIVE,0.9964144,0.003585501,0.9964144,True
+324,Lotfi double face ...:/,0,0,NEGATIVE,NEGATIVE,0.96509403,0.03490591,0.96509403,True
+325,degage tebboun degage,0,0,NEGATIVE,NEGATIVE,0.9974771,0.0025229105,0.9974771,True
+326,بابابا تدافعو على المجرم ربراب هاذي زادت فضحت الزواف,0,0,NEGATIVE,NEGATIVE,0.9967597,0.0032402666,0.9967597,True
+327,Margarine fiha arriere gout,0,0,NEGATIVE,NEGATIVE,0.98776966,0.012230325,0.98776966,True
+328,mansthaoch wahd kima moharidj yhkam fina ghir roh lbladk roh matakhafch Jama yesrko bantelk bouteflikaroh mnstha inikouk ké khawef,0,0,NEGATIVE,NEGATIVE,0.9871624,0.012837556,0.9871624,True
+329,احلى شعب وأحلى شرطة تحيا الجزائر,1,1,POSITIVE,POSITIVE,0.0024921624,0.9975078,0.9975078,True
+330,الله اخاف اخاف الجزاءر سمات الخيانه وجهك كذاب ممثل كبير انت لا وجه ان اكبر جزائر شعب أكبر منافق,0,0,NEGATIVE,NEGATIVE,0.9976228,0.002377159,0.9976228,True
+331,بصراحة صدمتني جيزي حيت عبيت اربعين دينار انتارنت أكتفيت لكن بقيت يوم واحد وانتم حاطين عرض شهر ممكن تفسير دالك؟,0,0,NEGATIVE,NEGATIVE,0.95840925,0.04159074,0.95840925,True
+332,Merci beaucoup tout les chanteurs et chanteuses et 123 vive l'Algérie ????????????????????????????????????????nous somme toute avec contre 5ème mandat لاللعهدة الخامسة,1,1,POSITIVE,POSITIVE,0.0029406224,0.9970594,0.9970594,True
+333,Vouvoucha Davia Boubguel,1,0,POSITIVE,NEGATIVE,0.93524384,0.06475619,0.93524384,False
+334,0sa kamel contre nekaz bien jmaat lkachir yaw yahkamni clone yahkamnounich mafia dalo tkawdolhom tfou beketou tqachir colaborateurs volaile Nodo Bondé Hebit mayhebekch chacons,1,0,POSITIVE,NEGATIVE,0.9930099,0.006990049,0.9930099,False
+335,Nous sommes un peuple unique le monde il va découvrir encore beaucoup de choses sur la population algérienne fière d'être algérien.,1,1,POSITIVE,POSITIVE,0.002573245,0.9974267,0.9974267,True
+336,Hadi ga3mechi loto,0,0,NEGATIVE,NEGATIVE,0.96982354,0.030176466,0.96982354,True
+337,تحي الجزاءر شعبه العظيم الفريد نوعه النصر قريب جماعه اذن الله اعتصمو حبل الله تفرقو سلميه الشعب اللهم والله الفرج الامام الجزاءري العالم رشيد,1,1,POSITIVE,POSITIVE,0.0055876616,0.99441236,0.99441236,True
+338,الحمد الله على هذا التفاعل,1,1,POSITIVE,POSITIVE,0.053944565,0.9460554,0.9460554,True
+339,David Alias corrige le commentaire t'as fait copier coller ????,0,0,NEGATIVE,NEGATIVE,0.9934756,0.006524419,0.9934756,True
+340,Big up from a released tunisian bird !!  The legend said_ Get up,1,1,POSITIVE,POSITIVE,0.010023464,0.9899766,0.9899766,True
+341,.الجيش هو الشي الوحيد اللي يصلح في هذه البلاد,1,1,POSITIVE,POSITIVE,0.08614625,0.91385376,0.91385376,True
+342,تحزن رءيسن الجديد المملكه بوتفليق راهي انهيار تاحي الجزاءر الجزاءريين الامام المهم لدر تحياتن شفن ياعتيق المستقبل الريس,1,1,POSITIVE,POSITIVE,0.09732027,0.90267974,0.90267974,True
+343,Tabague a lmonafake wache nta hsane ma cha3be,0,0,NEGATIVE,NEGATIVE,0.88754606,0.11245397,0.88754606,True
+344,définition entre peuple algerien gouvernement vive peuple algerien pour pays Algérie pas algérien tout plus algériens tous,1,0,POSITIVE,NEGATIVE,0.5247294,0.47527063,0.5247294,False
+345,معاك خوي رشيد معك نكاز خويا يوفقك الله ينصرك ربي كمل يحفضك,1,1,POSITIVE,POSITIVE,0.002209486,0.99779046,0.99779046,True
+346,A traver rebrab il vise lakabie,1,1,POSITIVE,POSITIVE,0.11272744,0.88727254,0.88727254,True
+347,اواه بقالوش بزاف يدخلوه مستشفي المجانين مستحيل يكون رءيس بلادن حكموه الرجال يتماثلو بيهم العالم الله كل كامل الكاشير هههههههه رب احفظ بلادن ربي واحد الجزاءر علين ما بلاد شعب الشعب علي,0,0,NEGATIVE,NEGATIVE,0.975807,0.024193035,0.975807,True
+348,النظام الفاسد ضد العصابه الشعب الخامسه ل العهده اللصوص نظام السلميه الدوله المدني,0,0,NEGATIVE,NEGATIVE,0.99222976,0.0077702426,0.99222976,True
+349,degage nekkaz??????????????????????????????????????,0,0,NEGATIVE,NEGATIVE,0.9908997,0.00910035,0.9908997,True
+350,Golo kahba jazairia,0,0,NEGATIVE,NEGATIVE,0.9962501,0.0037499554,0.9962501,True
+351,LOVE,1,1,POSITIVE,POSITIVE,0.00905677,0.99094325,0.99094325,True
+352,اختي فيروز يا بنت الجزائر شكر الله سعيك على هذه التغطية المميزة الله يعطيك ألف عافية يا سلطانة الإعلاميات عن جدارة واستحقاق,1,1,POSITIVE,POSITIVE,0.0039942395,0.99600583,0.99600583,True
+353,Had sel3a khorda,0,0,NEGATIVE,NEGATIVE,0.9969463,0.0030537564,0.9969463,True
+354,احذية وكلاب اللص ربراب يرون انفسهم فوق العدالة سترمون مع القمامة ان شاء  الله كل من تامر مع خرنسا او سرق او ذبح الشعب فى التسعينات سيغتصب فى السجون سواء نبح كلابه او سكتوا مهما كان اصله عربى قبائلى شاوى مزابى ترڨى القانون فوق الجميع تفوا زريعة الزواف,0,0,NEGATIVE,NEGATIVE,0.995236,0.0047640954,0.995236,True
+355,layad inasan mojahid wkhdam ljich wsagmo maydan tao khadam wlirahom yolo kan manbal koun hdar manbal koun olto inilab askari wkiwaf makom abin takalbo yoaf wyarj wyrano tsamourthiw toayina ydouro lamjadi waadna Eligh,1,1,POSITIVE,POSITIVE,0.028063448,0.9719365,0.9719365,True
+356,الشيطان ملقاش بلاصة في وسطهم و هرب الى لببيا,0,0,NEGATIVE,NEGATIVE,0.99195564,0.008044295,0.99195564,True
+357,ALG?RIE = Amour  Longévité Générosité Espoir Renaissance Immortel ?ternel,1,1,POSITIVE,POSITIVE,0.2055774,0.7944226,0.7944226,True
+358,البارح يتنفس اصطناعي واكدولي عليه هاذي اصطناعي ليوم بالقندوره استقال الفيديو باين مفبرك والله مفبرك ياناس لازم تكونو واقعيين نعمل القطاع الصحي المستحيل حصول ااشي مستحييييييل لقلييييييييل يقدر يخرج هاذ المرحله ماشي ليله وضحاه يهديهم يديهم العام العصابه الشعب السلميه الجمعه الاضراب الدستور الانتقاليه خمسه,0,0,NEGATIVE,NEGATIVE,0.6760271,0.32397294,0.6760271,True
+359,tout boutflia jnano mankerouch flmostawa sle lblad tany raho contre lohda lamsa meskin rahom ykmo placeto raby ykoun mana yfedlna bladna kol cher alah yjel lkhir deux vive algerier ترحلويعنيترحلو algerieLibertée 🧠 algerieBravo algeriebhja 🦋⚘🥀☘ algerie↪ Brésiliene Lalgerier,0,1,NEGATIVE,POSITIVE,0.10543855,0.89456147,0.89456147,False
+360,العهده الخامسه ضد نكاز احد مستوطن خارج بلاده يتذكره وقت مصالحه نريد جزاءري الجزاءر لا شعب ان واحد جزائر الان يقول جزائري شخص,0,0,NEGATIVE,NEGATIVE,0.99066997,0.009329997,0.99066997,True
+361,الاغبياء عندم يتكلمون النظام السلطه الوطن اذهب العصيان المدني كان اويحي قاتل اقتصادي انت قاتل اوطان الشعب ايض الجيش فرنس الفوضي السياسه ل الح القايد,0,0,NEGATIVE,NEGATIVE,0.9937044,0.0062956093,0.9937044,True
+362,barako diro lftna kawatana itihadina lgueyede guel teksime lbilade li machi salah baraka dir lfitna ngilek wahade hadouk smanah whta nafehmo larbia marahche yahdar chinwia hata tgoulna wache guele Barako inkilab ajbehoumche aorso imajine Eventualy nhire ﺍﻷﺳﻒ nékez,0,0,NEGATIVE,NEGATIVE,0.5968217,0.40317827,0.5968217,True
+363,مطلبي الوحيد ان يعيدو الوطن عاد وطني يعود سلميه الحبيب لا اجل وطن شعب وحيد الوطنيه الشعب لن,1,1,POSITIVE,POSITIVE,0.08991806,0.9100819,0.9100819,True
+364,chab liyarar masiro byado waad mayadar yoaf wajho silmiya brabi nchalah najin wyarar maynai arar wyaa wai yatchatat yatnaa machair yrajona,1,1,POSITIVE,POSITIVE,0.0073004374,0.99269956,0.99269956,True
+365,Nchalah ifarej rebi a3lihom ô yekon em3ahom psq ya khawti sa dépend wsh dah el l`Europe kol wahed kifah ô zid had leblad ma medt walo elwahed zawali ghir elbegra w delm,1,1,POSITIVE,POSITIVE,0.4021375,0.59786254,0.59786254,True
+366,rajal wlah ndk khasni taghyir rana mek ak viveLePeupleAlgérien nékez li d’entendre wlh barakaALLAHOUFIK mezbalet bK,1,1,POSITIVE,POSITIVE,0.0044436543,0.9955564,0.9955564,True
+367,"l'affaire de Rebrab n a rien à voir avec la race, il doit justifier les sources de sa fortune baptisé lors de la décennie noire, on connait tous ses complots avec les généraux de l'époque à l'image de Toufik ,Touati et Nezzar, Rebrab est un corrompu c'est la vérité qui blesse certains personnes et مانغطيوش الشمس بالغربال",0,1,NEGATIVE,POSITIVE,0.115917705,0.8840823,0.8840823,False
+368,القبايل أحرار ولن يخدعهم الزوافين وعبدة ربراب,0,0,NEGATIVE,NEGATIVE,0.9969246,0.0030754663,0.9969246,True
+369,حق كامل عاشت بلادنا حرة مستقلة,1,1,POSITIVE,POSITIVE,0.009379046,0.990621,0.990621,True
+370,esemhouli vive sony z3 li yhab yekseb sah,1,1,POSITIVE,POSITIVE,0.020746421,0.97925353,0.97925353,True
+371,"mais on se trompe de cible ou est said boutef ? comment se fait ils que Rebrab soit iniquité et inculpe très rapidement alors que les voleurs dorment dans leurs lits? pays de merde, aller dégager tous",1,1,POSITIVE,POSITIVE,0.19100587,0.8089941,0.8089941,True
+372,salem mobilis habit nsaksikom 3la la cart sim ta3 talib la mazelet 3ada kayna,0,1,NEGATIVE,POSITIVE,0.07039026,0.9296098,0.9296098,False
+373,الله اكبر الله اكبر الله اكبر ما أروع هذا الموقف بين أبناء الوطن الواحد,1,1,POSITIVE,POSITIVE,0.006682474,0.9933175,0.9933175,True
+374,Hayla ta3 Djezzy sah haylaaa,0,1,NEGATIVE,POSITIVE,0.0049809106,0.9950191,0.9950191,False
+375,3andi 1 an mali chrit le pétrin dialkoum ?? raw3a salakni bzf,1,1,POSITIVE,POSITIVE,0.25397572,0.74602425,0.74602425,True
+376,اتمني الشفاء العاجل كلن مع ونتمتي النصر الجزاءر الشعب الكريم التوفيق جزاءرن رءيسن الخامس,1,1,POSITIVE,POSITIVE,0.0123146465,0.9876853,0.9876853,True
+377,ان شاءالله يكون معاك يحفظك رشيد نكاز الله ربي شاء شعب معك انت جزائر ينصرك لا,1,1,POSITIVE,POSITIVE,0.0035604478,0.9964395,0.9964395,True
+378,Free Algeria ????,1,1,POSITIVE,POSITIVE,0.0350322,0.9649678,0.9649678,True
+379,D.omage c'est la mafia toujour qui gouverné mais rebrab il va sortir s rebi nchallah pourquoi rebrab pas les autres system pourri,1,1,POSITIVE,POSITIVE,0.06658857,0.9334115,0.9334115,True
+380,MAdirolich haka,0,0,NEGATIVE,NEGATIVE,0.983538,0.016461989,0.983538,True
+381,انا لا استيع اطالع وانا ميت با الجوع انا لا اسطيع اطالع ومسقبلي غامض با المجهول انا لا اسطيع ان اطالع وليس لدي المال نشري بيه كتاب سلام,0,0,NEGATIVE,NEGATIVE,0.95022845,0.049771626,0.95022845,True
+382,فيديو حقيقي يغفرلو ويعافيه ماكان قهروا نض إنسان كلام موضوع اعطاه جابلي يحفظو يهديه,1,1,POSITIVE,POSITIVE,0.38244635,0.61755365,0.61755365,True
+383,hhh that`s good,1,1,POSITIVE,POSITIVE,0.0035103005,0.9964897,0.9964897,True
+384,monsieur rachid ’ espoir ’ algérie grand monsieur fait plaisir ’ avoir algériens come pour ﺃﻣﻴﺮﻛﺎﻃﺄﻃﺄ houia lfoume wouilido ♿✈✈ cklachithoum Silima ychofhom,1,1,POSITIVE,POSITIVE,0.00622538,0.99377465,0.99377465,True
+385,La mère de Nekkaz a été déplacé lors de l'insurrection des Mokrani.  El Mokrani était un harki serviteur de la France lui et son père. El Mokrani s'est révolté lorsque la France a dégradé son titre. De la même manière,0,0,NEGATIVE,NEGATIVE,0.5227366,0.47726342,0.5227366,True
+386,"Un homme de tel statut en le met derrière les barreaux , c'est honteux et très grave . Mettre en prison rebrabe c'est de m'être en prison tout simplement l'espoir de peuples , l'économie de pays et la dignité des algeriens et algériennes",1,1,POSITIVE,POSITIVE,0.05001077,0.9499892,0.9499892,True
+387,rabi yahfdk nchlh rabi ykhlik lina rayesna lziz nchLlh frj alkayan klamaq Ywbg lhmk نقالهالك TAMAZGHA اامشاكل,1,1,POSITIVE,POSITIVE,0.0019014992,0.99809855,0.99809855,True
+388,jayah,0,0,NEGATIVE,NEGATIVE,0.9851997,0.014800287,0.9851997,True
+389,Non au 5ème mandat   سكت يا واحد الشيات انت هو المهرج الحقيقي. كل تدخلاتك هي مع. السلطة. انت لم تنتقد السلطة ابدا لانها فاسدة مثلك.,0,0,NEGATIVE,NEGATIVE,0.9976144,0.0023856892,0.9976144,True
+390,القايد صالح بقالك الماء السخون احشم شويه روحك الجيش طموحن مءسسه الح الشعب سبعه المهم التخريب الجزاءر,0,0,NEGATIVE,NEGATIVE,0.985734,0.014265979,0.985734,True
+391,Je ne suis ni kabyle ni arabe ni tout autres inventions coloniales je suis fière de l'Algérie qui se soulève qui chasse les mafieux et qui laisse les investisseurs travailler je suis avec Rebrab,1,1,POSITIVE,POSITIVE,0.028775102,0.97122484,0.97122484,True
+392,rabi ytawal amrak rais aziz botfliqa rabi yansrak ysadad khotak ychafik tarjaalna bkhir yahfadhalak wyskinoho alkayan Deziria jazer janatih yerhmo fasih YahafdaQ,1,1,POSITIVE,POSITIVE,0.0025343758,0.9974656,0.9974656,True
+393,dayer ki chkoupi,0,0,NEGATIVE,NEGATIVE,0.9970003,0.0029996475,0.9970003,True
+394,1roblème parce voleur come rachid rana mak ﻓﺮﺟﺎءﺍ فسألها Lalgerier حلاتلي ونقلهم ملليون akliyat ضضها سمعاه,1,0,POSITIVE,NEGATIVE,0.75513315,0.24486683,0.75513315,False
+395,J'adore cette chanson 1000 fois à la fois,1,1,POSITIVE,POSITIVE,0.0026581564,0.9973418,0.9973418,True
+396,تحي رشيد نكاز مشريال مكسرا هههههههه الامام معاك ران الزواليه والله السيد الجزاءر يوفقك فخامه,1,1,POSITIVE,POSITIVE,0.003164333,0.99683565,0.99683565,True
+397,marahch nkhaliwek wahdk matkhafch rachid nekaz nhbok nhbok nmotoo liiik lhasadiin bzaaf wbdha LHASADIIN flghayarin yawdi bzff bzaaaf nhbook,1,1,POSITIVE,POSITIVE,0.003368309,0.9966317,0.9966317,True
+398,Tsema ana meshy bnadem ??? Normal ntentiw elmohim elmousharaka,0,0,NEGATIVE,NEGATIVE,0.99521327,0.004786766,0.99521327,True
+399,Ana min 3ouchak tous se qui est fromages,1,1,POSITIVE,POSITIVE,0.009167799,0.99083215,0.99083215,True
+400,Rebrab c'est un voleur comme les autres,0,0,NEGATIVE,NEGATIVE,0.9931941,0.006805914,0.9931941,True
+401,Non c est plutot parce que les 18000 familles qui lui mangent dans la main sont à99% kabyles . Rebrab a une politique   dicriminatoire de recrutement,1,0,POSITIVE,NEGATIVE,0.5160389,0.48396108,0.5160389,False
+402,0akaz mahboul alab bid khtina rabi makfanach moawa zadtna alkayan klamaq nchLlh ysadjik Wekilkoum yosSotrQ yahafdq id YahafdaQ,0,0,NEGATIVE,NEGATIVE,0.8715292,0.12847084,0.8715292,True
+403,تاريخ مزور عرفه لا مزبلة لم كتبتي ليسطوار توقيع يعني هزمهم,0,0,NEGATIVE,NEGATIVE,0.99618393,0.0038160598,0.99618393,True
+404,Bravo mellal on est tous avec rebrab,1,1,POSITIVE,POSITIVE,0.0034097424,0.99659026,0.99659026,True
+405,البنايات باءسه شاهده الحرمان الباس الكبير يتخبط الكل تتجدد تتغير تشاهد تغير طوال تواجده فالروتين قتله انهكه ملامحه تختزل شيء تواجدها أنهكها ملامحها الاوجه الامس لاخروج بالافكار نظهره اخافتهم,0,0,NEGATIVE,NEGATIVE,0.86325383,0.13674618,0.86325383,True
+406,انشاء الله دعاء مستجاب يوم الجمعة الله لا تربحكم,0,0,NEGATIVE,NEGATIVE,0.9971284,0.0028716307,0.9971284,True
+407,lharki degage france lel kofar degage للتاجيل Khawana nsthaokomch rbouteflika rohoo zamaar روحوووووو roooooh akhtinaa,0,0,NEGATIVE,NEGATIVE,0.99814045,0.0018595204,0.99814045,True
+408,hhhh lamafia,0,1,NEGATIVE,POSITIVE,0.0332293,0.96677077,0.96677077,False
+409,اليوم الشعب يكون متحد يد وحدة ربي يحفظنا وينصر الحق,1,1,POSITIVE,POSITIVE,0.0058195507,0.99418044,0.99418044,True
+410,La qualité ta3 l couette  maderna walou,0,0,NEGATIVE,NEGATIVE,0.97753614,0.022463834,0.97753614,True
+411,او مبعد كادر يح فين وسمك كيم المهم المهرج فرنس ه واش البلاد الجزاءر كيما,1,0,POSITIVE,NEGATIVE,0.9974553,0.0025447407,0.9974553,False
+412,استغفر الله  انا حاجة وحدة الي راها مدوختني كيفاش ربي رايح ايحسبنا ربي يغفر برك,0,0,NEGATIVE,NEGATIVE,0.9648485,0.035151497,0.9648485,True
+413,Houssem Aggoun désolé khouya c'était du sarcasme ????,0,0,NEGATIVE,NEGATIVE,0.997416,0.0025839251,0.997416,True
+414,Voila un très haut  niveau d'expression de son  refus   . bravo les Algériens  .,1,1,POSITIVE,POSITIVE,0.0034520503,0.996548,0.996548,True
+415,achouk continue alah mak baraq BLladi ultraRap 🤦‍♂️🤦‍♂️🤦‍♂️🤦‍♂️ 🤞🤞🤞 Lalgérie كلمات​ ضدلا ✂,1,0,POSITIVE,NEGATIVE,0.97373235,0.026267668,0.97373235,False
+416,merci dahouch ??,1,1,POSITIVE,POSITIVE,0.008170739,0.9918292,0.9918292,True
+417,"Merci beaucoup mon frère anes tina, bon courage et bonne continuation",1,1,POSITIVE,POSITIVE,0.0015129526,0.998487,0.998487,True
+418,Iphone 7 *.*,1,0,POSITIVE,NEGATIVE,0.84699595,0.15300402,0.84699595,False
+419,cete home malade mental pauvre h rabi yjiblah chfa BAHLOULE malheureu trisinty yfta ànés aromensiya lfrtas kalouha jaje,0,0,NEGATIVE,NEGATIVE,0.9950682,0.004931839,0.9950682,True
+420,Hmmm j aime  bien  FRICO,1,1,POSITIVE,POSITIVE,0.002920052,0.9970799,0.9970799,True
+421,tbahlil baghinah président araha machi haka kho sewṭeɣ Ldzaïr Thanmit barakaALLAHOUFIK Laslik lasadin EqboNd warǧin Aay,0,0,NEGATIVE,NEGATIVE,0.992423,0.007577073,0.992423,True
+422,سنة من الفشل والنهب  ما درتو والو والآن جيين تخرطو علينا لا لا لا لن تخدعونا مرة اخرى,0,0,NEGATIVE,NEGATIVE,0.99807405,0.0019259399,0.99807405,True
+423,roho akhtiwna,0,0,NEGATIVE,NEGATIVE,0.99789494,0.002105039,0.99789494,True
+424,stupidite ministres bouteflika hajar ministre education reflet al stupidite chef bouteflika tant aime etre president pase vie afaiblir institutions etat eliminer tous risque contre prise pouvoir sinon coment expliquer algerie retrouve chef etat major come gaid salah anlphabete general bete ignorent comprend diference entre vie prive public culture etat bouteflika place sait incapable fera jamais ombre voila situation bloquage laquele bouteflika place algerie pas pour lfoume cklachithoum formol farAhtnA houia hOomes brevo,0,0,NEGATIVE,NEGATIVE,0.94409096,0.05590898,0.94409096,True
+425,ولاد اصحاب النضام الفاسد markhas,0,0,NEGATIVE,NEGATIVE,0.9964934,0.0035065913,0.9964934,True
+426,Il faut qu' on reste solidaire pour sauver l Algérie de cette mafia .pas de cette manière nos frères kabyles rebrab comme les autres touts les voleurs il faut qu' ils payaient laissaient les sentiments à part et on restent la main dans la main,1,1,POSITIVE,POSITIVE,0.032700416,0.96729964,0.96729964,True
+427,"Votre produit est exellent , mais Besoin d'année blanche svp",1,0,POSITIVE,NEGATIVE,0.76653653,0.2334635,0.76653653,False
+428,Loukane ghir dertou une question 3al le prix,0,0,NEGATIVE,NEGATIVE,0.98611414,0.013885877,0.98611414,True
+429,1ourquoi montré alors mile neuf cent soixantedixhuit chose boumediene déjà mort depuis quatre mois fait croire vivant pas pour plus brevo farAhtnA lfoume houia hOomes yasterek,0,0,NEGATIVE,NEGATIVE,0.90794957,0.09205044,0.90794957,True
+430,الامام رشيد النهايه الطغاه قريبه نشاء الله شهرين تخلاص عليهم يهربو فرنس امهم كامل كلاب ربي نكاز شعب ران رانا بلاد معاك ما لبلاد,1,1,POSITIVE,POSITIVE,0.010475727,0.9895243,0.9895243,True
+431,ihh tehaleb ja m lablad dok raho idor fe alger derahem yahh,0,0,NEGATIVE,NEGATIVE,0.9787744,0.02122556,0.9787744,True
+432,twahchnak boutef Twahchnak alwajiya suicidé Irgazen ewad matastahlouhach charia lrali madare,1,1,POSITIVE,POSITIVE,0.019579347,0.9804207,0.9804207,True
+433,5 mlian mnk bsh hhhhhhhhhhhhhhhhhhhhh,0,0,NEGATIVE,NEGATIVE,0.9808637,0.019136384,0.9808637,True
+434,Nassim Ayz Mdrrrrr nchallah atrebhet binome !!!,1,1,POSITIVE,POSITIVE,0.1739891,0.8260109,0.8260109,True
+435,تحي الجزاءر ديمقراطيه النصر المجد الخلود شهداءن الابرار لشهداءن والخلود انجبتم استشدتم والشهداء حييتم الحريه جزاءرن نصرن,1,1,POSITIVE,POSITIVE,0.0037043693,0.99629563,0.99629563,True
+436,تحي رشيد نكاز تحي رشيد نكاز مراكش حركي راجل ونصف راني معاك الله ربي انت تحيا شعب رانا كامل جزائر خويا,1,1,POSITIVE,POSITIVE,0.0026746949,0.9973253,0.9973253,True
+437,n`importe quoi c une table sous forme de disquete         bari thafounaaaaaaaa,0,0,NEGATIVE,NEGATIVE,0.9974287,0.0025712939,0.9974287,True
+438,التوفيق رشيد الله يحفظ الجزاءر جميع يحبو الخير بلادن يفضح عملاء فرنس طريق السلامه ربي علي نكاز ان جزائر الشعب بلاد ل خير,1,1,POSITIVE,POSITIVE,0.015912857,0.98408717,0.98408717,True
+439,Pour la dernier foi libérer issad rebrab c non vous allez Regeriter,1,1,POSITIVE,POSITIVE,0.47530606,0.5246939,0.5246939,True
+440,mensougrou bayen mahloul,0,0,NEGATIVE,NEGATIVE,0.9968823,0.0031176675,0.9968823,True
+441,lmdea adethom rajela aja matchadhom wrabi ykoun mana wnao matalibna rabi idn najin kamlo salmiya chariya aalam wn nanjo aldermen Ahl nao silmiya silmiyatna,1,1,POSITIVE,POSITIVE,0.0034463922,0.99655366,0.99655366,True
+442,Loffre taa mobilis taa 1000 da magnifique,1,1,POSITIVE,POSITIVE,0.05181231,0.9481877,0.9481877,True
+443,maa masira walakin lazam tafdo silmiya asas kolach wabah nanjo lazam tkoun silmiya loriya nkmloha lisaba yatnaa nao naam nolo lyawma watin,1,1,POSITIVE,POSITIVE,0.0052695586,0.9947305,0.9947305,True
+444,djelfa raha mak bouteflika nvotiw lik kaml nchalaah yarabii hnaa NCHALAAH matkhaaafvh gaaa ranaaa Brésiliene ⬇️⬇️⬇️ Nodo algerieBravo,1,1,POSITIVE,POSITIVE,0.0053626937,0.9946373,0.9946373,True
+445,بكتونا والدينا وخوتنا وخواتاتنا أو ولادنا لعنة الله عليكم إلى يوم الدين,0,0,NEGATIVE,NEGATIVE,0.8946515,0.10534852,0.8946515,True
+446,Pour ton ami rebrab,1,1,POSITIVE,POSITIVE,0.004089854,0.99591017,0.99591017,True
+447,Bach tatiri el 7adjoubi ya l 9ahwi,0,0,NEGATIVE,NEGATIVE,0.99648213,0.0035178126,0.99648213,True
+448,did lmasira madarat wmajabat ata natija fayda rahom ydayo lwat makan amanto yalkhawa lisyan lisaba mayaba lisyar tawaha maandnach yday,0,0,NEGATIVE,NEGATIVE,0.91693497,0.083065055,0.91693497,True
+449,merci boucoup vive lalgerie algerien rana maeak algerieExcusemoi usmsa alGrien أوطاج Søølking Algiere 🤞🤲 thamorthengh Alegrie,1,1,POSITIVE,POSITIVE,0.0030038746,0.99699616,0.99699616,True
+450,contraire nekaz bone signe dire peur lfoume MAnVSOTICHE Noud malekhatra bledn wouilido nchfo Ua farAhtnA,1,1,POSITIVE,POSITIVE,0.46325442,0.5367456,0.5367456,True
+451,"Un grand azul a rebrab , fils de mon village !",0,1,NEGATIVE,POSITIVE,0.012250238,0.98774976,0.98774976,False
+452,البوكيمون الله تعيشو قولولي مصيرن اين الطريق اين جزاءر انتخب اي كان لا ما شعب ان الا جزائر واحد هدا انتم,0,0,NEGATIVE,NEGATIVE,0.9950899,0.00491011,0.9950899,True
+453,J'ai déjà confirmé ma participation au jeux merci,1,1,POSITIVE,POSITIVE,0.009701401,0.9902986,0.9902986,True
+454,اين هي الموهبة ولماذا الافتخار ياصاحب المقال تفو صحافة العار والرذيلة والفجور.,0,0,NEGATIVE,NEGATIVE,0.99650735,0.0034926727,0.99650735,True
+455,0aam nano maa fikrat lisyan lmadani brabi nchalah yjib natija khir masirat liwalaw ibara mahzala wadakhor maandnach yrajona lisyar moal wnchoufo mawid tgharo lwiam,1,1,POSITIVE,POSITIVE,0.0060678236,0.9939322,0.9939322,True
+456,bien nekkez fait bone front national continu cochon Silima houia wadoukhra pour MAnVSOTICHE lfoume crbmca bravok ldourk,1,1,POSITIVE,POSITIVE,0.0047889496,0.99521106,0.99521106,True
+457,Hhhhhh hbltni pfe sahbi,1,1,POSITIVE,POSITIVE,0.0712644,0.92873555,0.92873555,True
+458,الفان اثن سيدهم بوتفليقه هدروش دوك ايجو يللعبو بين الناس يطبعو بسدرهم قالك القايد راجل الجندي الشبعي ريسان لكبار كامل مافي شبعي يح بغين كيم سبعه تسعون يتمسخرو بابو سته,0,0,NEGATIVE,NEGATIVE,0.9810347,0.018965341,0.9810347,True
+459,"NON NON et NON, qu'un lion soit mis en cage par des chiens galeux et des hyènes puantes je dis NON!!!! il a créer plus de postes que tous leurs gouvernements assemblés, il a enlevé a l'algérie la frustration de l'huile et du sucre on est plus obligé d'aller faire la chaine pour un litre d'huile ou un kilo de sucre, il est connu mondialement pour sa clairvoyance dans le domaine des affaires... libérez Monsieur Rebrab, arrêtez d'abord vos maîtres et seigneurs avant de vous attaquer aux hommes!",1,0,POSITIVE,NEGATIVE,0.82149833,0.17850168,0.82149833,False
+460,yroho ykhraw wlh marahom 9a3din fog el krsi,0,0,NEGATIVE,NEGATIVE,0.99536043,0.004639582,0.99536043,True
+461,الجزائر اليوم مستعمرة من طرف عصابة متكاملة ينبغي اسقاطها بكل الطرق,0,0,NEGATIVE,NEGATIVE,0.99705696,0.0029430715,0.99705696,True
+462,Hebelni had cha3b :(,0,0,NEGATIVE,NEGATIVE,0.64165694,0.3583431,0.64165694,True
+463,تحبون الح العسكر شعبن الجيش تحي الجيش تحي الجزاءر الشعب العصابه الفساد المرتزقه ل مءسسه السياسي جزاءرن الجزاءري,1,1,POSITIVE,POSITIVE,0.021990074,0.9780099,0.9780099,True
+464,"Bouira, 25 avril : manifestation de soutien à Rebrab",1,1,POSITIVE,POSITIVE,0.010753195,0.9892468,0.9892468,True
+465,Que dieu protège rebrab.un homme avec un grand H,1,1,POSITIVE,POSITIVE,0.003136951,0.9968631,0.9968631,True
+466,الكلام لازم نسمعوه لانني سنين ان اقول لدوله الجزاءر تشتري الاسلحه شعبه اقول الجزاءر سوري شكر للقايد صالح اتمني تنسحب شرف تتركه خلف امين جزائر جزاءري لا شعب شخص رجل جزائري ايض الجيش,1,0,POSITIVE,NEGATIVE,0.63615656,0.36384344,0.63615656,False
+467,"Les cacheristes à la Rebrab, délicieux le cacher ointé d'huile ...",1,1,POSITIVE,POSITIVE,0.0098204855,0.99017954,0.99017954,True
+468,اخطر طائفة الشيعة لعنة الله عليهم,0,0,NEGATIVE,NEGATIVE,0.9951545,0.004845516,0.9951545,True
+469,depuis quelques jours apels grève générale dimanche autres désobéisance civile circulent réseaux sociaux samedi veile début suposé grève générale confusion générale isyan longues lfoume désobeisance hOomes chmous ♿✈✈ hadamaken sahariene chirurgicale,1,1,POSITIVE,POSITIVE,0.06667505,0.93332493,0.93332493,True
+470,botfliqa rajol tawri mayasmach mayardach char bladna diroha mli balkom mokad yaya tayoh mojahad manansach mostail takhali yakomana nololo,1,1,POSITIVE,POSITIVE,0.0043973587,0.9956026,0.9956026,True
+471,فيقو شعب حفيظ عارف قايد صالح زمان ناءب وزير الدفاع يتم تعيينو تغيير منصب تاعو حكم رئيس نظام كان لا بوتفليقة نكاز يعني واحد,1,1,POSITIVE,POSITIVE,0.09424458,0.90575546,0.90575546,True
+472,اذ ترشح فرنس يمنعش يترشح لهن الجزاءر يكون عندو سلطه فرنس عندو الحق حاجه مليحه طموحو كبير معندوش حدود ربح يعاون المغتربين العرب فرنس انسان مليح عند تهدرو شاء الله يديه ادعو يفرج هاد البلاد شاء الله واحد شعب كان ما ربي بلاد نكاز كامل راه,1,0,POSITIVE,NEGATIVE,0.75614125,0.24385878,0.75614125,False
+473,Kiw fako,1,0,POSITIVE,NEGATIVE,0.99631256,0.0036873866,0.99631256,False
+474,Mafhemt walou ??,0,0,NEGATIVE,NEGATIVE,0.9966217,0.0033782658,0.9966217,True
+475,الجزائر الحبيبة ? الجزائر الحبيبة ?,1,1,POSITIVE,POSITIVE,0.016147485,0.9838525,0.9838525,True
+476,Le peuple japonais ignore complètement la politique et les politiciens  il se concentre au travail,1,0,POSITIVE,NEGATIVE,0.91539514,0.0846048,0.91539514,False
+477,Incha alah cousine ???,1,1,POSITIVE,POSITIVE,0.0071493597,0.99285066,0.99285066,True
+478,I will do anything for you Algeria God bless you,1,1,POSITIVE,POSITIVE,0.0022844395,0.9977156,0.9977156,True
+479,degage bouteflika لا للعهدة الخامجة,0,0,NEGATIVE,NEGATIVE,0.9983406,0.0016593308,0.9983406,True
+480,C EST PAS L'HOUKOUMA C EST LA JUSTICE ET POUR VOTRE INFORMATION CETTE JUSTICE EST EST SOUS LA PRESSION DE PERSONNE ET SOUS LA MENACE DE PERSONNE ELLE EST LIBRE EST INDÉPENDANTE. -BON RÉTABLISSEMENT  MONSIEUR REBRAB- (si vous êtes malade),1,1,POSITIVE,POSITIVE,0.021252548,0.9787475,0.9787475,True
+481,.تبون vive,1,1,POSITIVE,POSITIVE,0.039226394,0.9607735,0.9607735,True
+482,اكبر مونافق تاريخ لبشريه روحو تخراو نتوم وياه مزبله مزبلة فتشو اقراو وارميهم البشريه تتبرى اخطيون ااتاريخ,0,0,NEGATIVE,NEGATIVE,0.99737597,0.0026240468,0.99737597,True
+483,parceque nta 3ayane,1,0,POSITIVE,NEGATIVE,0.996521,0.0034790009,0.996521,False
+484,الشعب الجزاءري الشقيق يعاني الفقر التهميش الخوف الظلم الشعب يستحق العيش كرامه عداله اجتماعيه وراه ضحكني قوله ربعين سراق الفساد القتل الحريه الجوع الفاسدين للشعب الجزاءر حرل المخلصين,0,0,NEGATIVE,NEGATIVE,0.97901285,0.020987185,0.97901285,True
+485,walah fais trop rire peut être ariveras afaire petit spectacle devant minorité algériens égaré cultec veux faire croire sait majorité envie faire tomber algérie chaos mision israël pas pour tout plus pays tous lfoume peuple si,0,0,NEGATIVE,NEGATIVE,0.9734831,0.026516918,0.9734831,True
+486,Je désapprouve L arrestation DE MONSIEUR REBRAB,1,1,POSITIVE,POSITIVE,0.021311603,0.97868836,0.97868836,True
+487,Téléphone raw3a qualité d'image vraiment harba,1,1,POSITIVE,POSITIVE,0.004766334,0.9952337,0.9952337,True
+488,Tahya el jazayer ??????????,1,1,POSITIVE,POSITIVE,0.00413893,0.9958611,0.9958611,True
+489,كرهنا منكم ياو اخطونا,0,0,NEGATIVE,NEGATIVE,0.99736065,0.0026393724,0.99736065,True
+490,C'est vraiment malheureux de voir un grand homme humilié par des professionnels de l'escroquerie juste dans le but de le salir au yeux du monde. Mais notre Rebrab c'est la fierté de la Kabylie 💪,1,1,POSITIVE,POSITIVE,0.008466005,0.99153405,0.99153405,True
+491,Deux mots libérer l’Algérie,1,0,POSITIVE,NEGATIVE,0.9728913,0.02710871,0.9728913,False
+492,المهم حنا من بكري مانديرو والو,0,0,NEGATIVE,NEGATIVE,0.95293224,0.047067765,0.95293224,True
+493,0ase sahra nasihoum wakila hasdin chebou yakademou tafhame kahila Gare tmnyk fadawela risaba,0,0,NEGATIVE,NEGATIVE,0.9557579,0.04424208,0.9557579,True
+494,mrid sayad majnon riasa veut devenir présudent juste titre chiour nolhalek oulimatou hOomes aywna وانسوطيش RÉVOLTE برافذوا اجام,0,0,NEGATIVE,NEGATIVE,0.9281083,0.071891725,0.9281083,True
+495,Moi j`aimerai bien le numéro 4 .....feuilleté à la confiture de fraises et avec plaisir aussi,1,1,POSITIVE,POSITIVE,0.005560794,0.99443924,0.99443924,True
+496,تحي رشيد نكاز نكاز رءيس رءيس البلد العظيم رءيس الجزاءر والله الشعب الرءيس رئيس ل الخير ران الامام يح,1,1,POSITIVE,POSITIVE,0.0024926553,0.9975074,0.9975074,True
+497,الله انسان متواضع محبوب تحيه التغيير السلمي الجزاءر ل الوحده الوطنيه الشعب الحراك الجزاءري الجزاءريين الخير والله البلد رءيس للجزاءر,1,1,POSITIVE,POSITIVE,0.005675257,0.99432474,0.99432474,True
+498,Nhaboha khoya tamchi f dam,1,1,POSITIVE,POSITIVE,0.0030770458,0.9969229,0.9969229,True
+499,تبارك الله علي ولاد بلادي رفعتو راسنا قظامةكافةالامة,1,1,POSITIVE,POSITIVE,0.004879174,0.9951208,0.9951208,True
+500,"had la clim dayra ki zmar, matbaradsh ga3",0,0,NEGATIVE,NEGATIVE,0.9917325,0.008267448,0.9917325,True
+501,Pour une Algérie meilleur et pour une démocratie majeur #matoub,1,1,POSITIVE,POSITIVE,0.008508692,0.99149126,0.99149126,True
+502,اكبر سارق في تاريخ الجزائر...يسعد ربراب ...,0,0,NEGATIVE,NEGATIVE,0.99741566,0.002584346,0.99741566,True
+503,sel3a makan walo,0,0,NEGATIVE,NEGATIVE,0.9961196,0.0038804382,0.9961196,True
+504,الله يلعنك في هذي الايام المباركة،يا منافق ،حسبنا الله هو نعم الوكيل فيكم يا خونة,0,0,NEGATIVE,NEGATIVE,0.9979411,0.0020588876,0.9979411,True
+505,Belle rencontre  je pensais pas que ce genre de truc se faisait en Algérie sa fait plaisir en tout cas :),1,1,POSITIVE,POSITIVE,0.007940789,0.99205923,0.99205923,True
+506,المسيرات تاع جمعه خرجتش علين نجيبو نتظاهر مطلب راح ولات كرنافال خلاص النظام راهو مكمل داير رايو شكون واحد كامل عام لازم نديرو يجي رايح راه,0,0,NEGATIVE,NEGATIVE,0.92204136,0.077958636,0.92204136,True
+507,Victoire inchallah Mr Rebrab,1,1,POSITIVE,POSITIVE,0.004573087,0.9954269,0.9954269,True
+508,Décor bla fayda ??,0,0,NEGATIVE,NEGATIVE,0.995719,0.004281003,0.995719,True
+509,bravot continue courage monsieur president nrst sest inquiete apréciable لأصواتهم malekhatra BOUMALA ﺣﻴﺎﺗﻚ ijLU نقتلوا jabtoha bynamen,1,1,POSITIVE,POSITIVE,0.005213197,0.99478674,0.99478674,True
+510,dieu protége garde tjrs inchalah amine love in god فرجيوة ضدلا بلدتهو KG كونار Anyone ضضها أظنهم ✋❌✋❌,1,1,POSITIVE,POSITIVE,0.006145467,0.9938545,0.9938545,True
+511,مشاء الله يحياو ولاد بلادي wow,1,1,POSITIVE,POSITIVE,0.00341699,0.99658304,0.99658304,True
+512,السيد رشيد نكاز الرجل المناسب الوقت المناسب باب الواد راهم معاك رشيد انت رءيس الجزاءر اذ الله الشعب والله شعب رئيس ان ربي ران علين المهم,1,1,POSITIVE,POSITIVE,0.0036460771,0.996354,0.996354,True
+513,Billet gratuit pour tout le monde super !!,1,0,POSITIVE,NEGATIVE,0.8588772,0.14112285,0.8588772,False
+514,افتخر و اعتز كوني جزائري ??????,1,1,POSITIVE,POSITIVE,0.005901919,0.99409807,0.99409807,True
+515,Merci infiniment pour tout les services que vous faite,1,1,POSITIVE,POSITIVE,0.003127886,0.9968721,0.9968721,True
+516,الجزائر دخلت الشوط الثاني بفكرة (إذا لم تقاوم الاغتصاب استمتع),0,0,NEGATIVE,NEGATIVE,0.78361166,0.21638831,0.78361166,True
+517,Démo khourda,0,0,NEGATIVE,NEGATIVE,0.6200139,0.37998617,0.6200139,True
+518,بركاو من تمنكيح تاعكم,0,0,NEGATIVE,NEGATIVE,0.99555725,0.004442817,0.99555725,True
+519,"Je vois que certains bâtards dans leur commentaires s'en prend à Mr Rebrab, je vous rappelle que que depuis 20ans sa position était toujours contre le clan de Oudjeda,alors vive Rebrab abat les traitre.",1,1,POSITIVE,POSITIVE,0.052524287,0.94747573,0.94747573,True
+520,liberté,1,1,POSITIVE,POSITIVE,0.02218209,0.9778179,0.9778179,True
+521,Spa Renault c`est des arnaquer pas de voiture,0,0,NEGATIVE,NEGATIVE,0.9853839,0.014616034,0.9853839,True
+522,Loukan full HD on peut justifier le prix -_-,0,0,NEGATIVE,NEGATIVE,0.9953242,0.004675838,0.9953242,True
+523,Lcarmos bl fromage !!! Hada9 ma b9a,0,0,NEGATIVE,NEGATIVE,0.9879579,0.012042087,0.9879579,True
+524,أدونا نحتلو فرانسا,0,0,NEGATIVE,NEGATIVE,0.99134564,0.0086544035,0.99134564,True
+525,اكيد العصيان كبير الجيش يكون الحق خروج العجوز الجزاءر عاجزه بركات شعب لا الله ان الشعب ل كان جزائر ما,0,0,NEGATIVE,NEGATIVE,0.7912936,0.2087064,0.7912936,True
+526,Merci dilem et vive rebrab. Gaid salah au diable.,1,1,POSITIVE,POSITIVE,0.007662532,0.9923375,0.9923375,True
+527,0hbk bouteflika rana mak matatlch kaml nhboook nakaaaz ak rachiiiiiiiiiid Brésiliene akhiiir raaanaa nékez lalgérié يبدلولنا,1,1,POSITIVE,POSITIVE,0.004347989,0.995652,0.995652,True
+528,النظام وشك الانتهاء الجزاءر لشعب عاش الشعب الجزاءري قايد صالح لاوالو النظام مزبله التاريخ الجيش ل للجيش العصابه فرنس الحكومه داءم اليوم اثنان,0,0,NEGATIVE,NEGATIVE,0.9858596,0.014140477,0.9858596,True
+529,abtalan kona narda rayra lamjadi toayina vive ljich wvive layad wlibari ymout ymout amjadi inasan wkhdam yabato wsagmo mojahid ehom kijmato biroui,1,1,POSITIVE,POSITIVE,0.015853379,0.98414665,0.98414665,True
+530,معاك خوي ربي يوفقك انشاء الله ران معااااك خويا يحفظك رشيد يحفضك رانا نشالله وربي فور معك,1,1,POSITIVE,POSITIVE,0.0025918828,0.9974081,0.9974081,True
+531,Merci Brandt fooooor,1,1,POSITIVE,POSITIVE,0.0018607059,0.99813926,0.99813926,True
+532,"de tout coeur avec vous monsieur rebrab, toute  la Kabylie  est avec vous.",1,1,POSITIVE,POSITIVE,0.0036814755,0.99631846,0.99631846,True
+533,zamar zamar ama li matswach Hacı diyorsun beklemezdim anlamıyorum Bahdaltna sigara ifşasını içişinden aynı,0,0,NEGATIVE,NEGATIVE,0.86291915,0.13708079,0.86291915,True
+534,اول مشروع في الجزائر دراهمو حلال مافيهش الشيبة,1,0,POSITIVE,NEGATIVE,0.9960228,0.003977102,0.9960228,False
+535,بو تسريقة لم يكن يوما مجاهدا. هو مجرد عميل لفرنسا,0,0,NEGATIVE,NEGATIVE,0.99727446,0.0027255127,0.99727446,True
+536,tbon rkhis,0,0,NEGATIVE,NEGATIVE,0.9978224,0.00217759,0.9978224,True
+537,klab madirch alihom rana mak khalihom yanabou yanab fikoulach nékez Winkoum taimerai Nodo peuble Hamdolihah barakaALLAHOUFIK,1,1,POSITIVE,POSITIVE,0.47520164,0.5247984,0.5247984,True
+538,Cette brosse mateslahch,0,0,NEGATIVE,NEGATIVE,0.99595034,0.0040496853,0.99595034,True
+539,المسيرات فقدت معناه ابتعدت مساره مطلبه الاساسي غلبت عليه مظاهر الرقص الغناء الاختلاط حب الظهور امام الكاميرات كان السلفي رموز الوطنيه اتمني قلبي ياتي نندم لانن نختر اسلوب اكثر جديه اسلوب الكرنفال الشارع فوفوزيل مباشره الشعب الكثير المظاهرات اصبحن المءسسات الشوارع,0,0,NEGATIVE,NEGATIVE,0.86501986,0.13498014,0.86501986,True
+540,الله لنحرقو نظام عقدن نمشي فاسد يسقط رقب فكريه تصفيه تحضرن مستبد توبوا ويهربي,0,0,NEGATIVE,NEGATIVE,0.9805957,0.01940429,0.9805957,True
+541,Tu défend bien Rebrab,0,1,NEGATIVE,POSITIVE,0.013770215,0.9862298,0.9862298,False
+542,Saïd Bouteflika est entrain de faire tomber tous ceux qui constitue un danger pour lui en commençant par les hommes fort comme rebrab et ses ennemis dans l'armée avec l'aide de son bras droit lgaid salah mais malheureusement le peuple est hypnotiser et ne comprend pas toute cette pièce théâtrale jouée avec des acteurs d'une grande expérience,0,1,NEGATIVE,POSITIVE,0.031718463,0.9682815,0.9682815,False
+543,الله على رقة كلماتك انا احبك بحق,1,1,POSITIVE,POSITIVE,0.013883825,0.9861162,0.9861162,True
+544,Rak chbab lyoum sahbi,1,1,POSITIVE,POSITIVE,0.014487857,0.9855121,0.9855121,True
+545,ارحلو ارحلو ارحلو ارحلو ارحلو ارحلو ارحلو ارحلو ارحلو ترحلو ارحلوا نريد لاهله وخستو نريدكم عصابه قبال انتقالي,0,0,NEGATIVE,NEGATIVE,0.98973036,0.010269664,0.98973036,True
+546,makenche houdoud binatna chaab wahed houkam andhoum houdoud,1,0,POSITIVE,NEGATIVE,0.98414433,0.015855655,0.98414433,False
+547,اتتمم سراقين راس فتنه وفرعوتفلقه,0,0,NEGATIVE,NEGATIVE,0.9976356,0.0023644385,0.9976356,True
+548,kaml liram ygolo harki lharkyin rana mak bouteflika nhbook rachiiiiiiiiiid MRAAD nakaaaz mezbalet ASSAHHA سلي حلاتلي Yrhlo فسألها,1,1,POSITIVE,POSITIVE,0.013231524,0.98676854,0.98676854,True
+549,Offre f chbeb wlh tesla7,1,1,POSITIVE,POSITIVE,0.0057537183,0.9942463,0.9942463,True
+550,Nchaallah anta rays anta3 elBled,1,1,POSITIVE,POSITIVE,0.013774515,0.9862255,0.9862255,True
+551,العبد ميعجبنيش جامي ارتحتلو اصلهم ننساوك نخونوا يحولو نتخل سوطية المخنز نتخلاو بتكيات,0,0,NEGATIVE,NEGATIVE,0.97267455,0.027325416,0.97267455,True
+552,Nous somme tous de tout coeur avec rebrab en particulier et cevitale an générale contre ces criminelle et croix moi notre justice et malade pour moi je fait jamais de confiance .,1,1,POSITIVE,POSITIVE,0.021440279,0.9785597,0.9785597,True
+553,المجاهدين ضحاو دمهم حياتهم خرجت فرانس انت اليوم تخرج الريحه نتاع فرنس قدرتش تصبر الكاشير خمسه يام الحريه القاعات كيفاه فرنسا الحركي ل الحوت المهم يل,1,0,POSITIVE,NEGATIVE,0.99366635,0.0063336133,0.99366635,False
+554,3jebnii hed le meuble pratique w maydiich bzf lespace habiitouu,1,1,POSITIVE,POSITIVE,0.0066880025,0.99331194,0.99331194,True
+555,اتفوه عليها و على لي جاب خبرها,0,0,NEGATIVE,NEGATIVE,0.99561125,0.0043887487,0.99561125,True
+556,بوتفليقه موجود لماذ الغموض الجزاءر كله تعلم سعيد راس الافعي كوبر السعيد الزبل اولئك صالح لانه طرطاق بوتفليقة عندم لا,0,0,NEGATIVE,NEGATIVE,0.99461585,0.005384115,0.99461585,True
+557,القاءد صالح صالح قراراته المره تبقي اوليويه الجيش حمايه الحدود والشروق هاذي راعي تمدح القايد بزاف حذاري نريد العسكر الشعب النظام قياده الح قاءد الخارجيه مءسسه العصابه المرحله,0,0,NEGATIVE,NEGATIVE,0.88809717,0.111902826,0.88809717,True
+558,Lisseur hada 4,1,0,POSITIVE,NEGATIVE,0.82493615,0.1750639,0.82493615,False
+559,trhlou yani tarhlou mlina menkoum seragine trhlou yani tarhlou mlina menkoum seragine wlmasira malghar bediui mahabouch tarhalou bensaleh kayiwa yjazih kharajni,0,0,NEGATIVE,NEGATIVE,0.7152788,0.2847212,0.7152788,True
+560,C'est un produit n'importe quoi,0,0,NEGATIVE,NEGATIVE,0.98448503,0.0155149475,0.98448503,True
+561,c'est un voleur rebrab comme tout les autres,0,0,NEGATIVE,NEGATIVE,0.78737146,0.21262859,0.78737146,True
+562,vive nekaz rana mak wlid bladna nmoto lik ️ALGÉRIE algerieExcusemoi algerie🥃 Søølking لالايبراتي algerieد lalgérié Bouleui AlgérieTunisie,1,1,POSITIVE,POSITIVE,0.0021784878,0.99782157,0.99782157,True
+563,yawdi rayes vive rachid nhboook bzff akhiiir nakaaaz rachiiiiiiiiiid Algiere usmsa rayesnaa lalgèrie Acoustique lalgireian,1,1,POSITIVE,POSITIVE,0.0036823188,0.9963176,0.9963176,True
+564,Hocine Tifrani ??????,0,0,NEGATIVE,NEGATIVE,0.99541265,0.0045873593,0.99541265,True
+565,maa jich wnchalah nkamlo masera silmiya tana wnanjo yatnaaw ayad salah nao naam lisaba yatnaa nanjo lyawma ata yatao atan,1,1,POSITIVE,POSITIVE,0.021395698,0.9786043,0.9786043,True
+566,"Quand les autres régions comprendront que rebrab n’est pas boutef, rebrab veut du bien pour notre pays",0,1,NEGATIVE,POSITIVE,0.111969285,0.8880307,0.8880307,False
+567,koun machi lokoma lirakom tsabo fiha koun marakom lkhir lirakom aamdo rabi taya okomatna taya botfliqa amdo fwat bito manasmach malghara lilih yaya matastahlouhach aorso,1,1,POSITIVE,POSITIVE,0.012992546,0.98700744,0.98700744,True
+568,Je suis Rebrab❤❤❤❤,1,1,POSITIVE,POSITIVE,0.0026114187,0.99738854,0.99738854,True
+569,اللهم نسالك اسمك الاعظم تخرج الامه صالح يصلح امره يرحم شعبه ياخذ الامان الجزاءر ان رءيس الارض يارب لهم القادر اليوم قاءد,0,0,NEGATIVE,NEGATIVE,0.77235544,0.22764456,0.77235544,True
+570,Mmmmmmmmmmmmmmm manakdarsh,0,0,NEGATIVE,NEGATIVE,0.93839,0.061609942,0.93839,True
+571,تاع حكومه تخافش حاجه ماراح تشدن المسيره الشتاء الثلج حبو يصبو القطوطه نخرجو خاطرش حاجه متعلقه البلاد تاعن كيم المراديه شادتن الشعب ل السراقين سلميه الثانيه,1,0,POSITIVE,NEGATIVE,0.96494704,0.03505291,0.96494704,False
+572,تحي نكاز نتحدي مسءول مترشح يستقبلوه الرجال الشعب يحبو سبحانه يحبوه الناس رشيد متواضع الله يوفقو الجزاءر ل معاك الخير رءيس والله يح شعب الرجل,1,1,POSITIVE,POSITIVE,0.0032211994,0.9967788,0.9967788,True
+573,karahtouna hade ecran dalou ghire sabou fihe Mayaberoche zafafa tasfag rechahe yatakhaba zizene temorethiwe mayaberoche decembre,0,0,NEGATIVE,NEGATIVE,0.7695047,0.23049526,0.7695047,True
+574,celui qui soutient rebrab le corrompu est contre le Hirak.,1,1,POSITIVE,POSITIVE,0.07357401,0.92642605,0.92642605,True
+575,الامارات لتقسيم الجزاير والسعوديه الخيرات السعوديه التقسيم اللاعينه الصهيونيه الجيش تحزنو العبريه,0,0,NEGATIVE,NEGATIVE,0.9901134,0.009886555,0.9901134,True
+576,Pourquoi tout ces commantaires ne sont pas destines a REBRAB,1,1,POSITIVE,POSITIVE,0.06372188,0.9362781,0.9362781,True
+577,Mdrr wshnou had lkhorda! Wa7di ana w wlad homa ndirou wahda khir menha sans les 100 millions ��,0,0,NEGATIVE,NEGATIVE,0.9374062,0.06259377,0.9374062,True
+578,Anfass thoura irebrab yiwath yiwath kan,1,0,POSITIVE,NEGATIVE,0.70726866,0.29273134,0.70726866,False
+579,احذرو قايد صالح يستعمله النضام للالتفاف بالحراك نقبل وجه النضام الفاسد وليسقط متواطء الانسجام مابقالوش الجحيم المتواطءين التشتيت لحماس,0,0,NEGATIVE,NEGATIVE,0.9952597,0.00474032,0.9952597,True
+580,Mr rebrab le premier créateur d'emplois en Algérie,1,1,POSITIVE,POSITIVE,0.0058769053,0.99412316,0.99412316,True
+581,On ne peut arrêter le progrès... Mais.  ..,0,1,NEGATIVE,POSITIVE,0.2566901,0.7433099,0.7433099,False
+582,Nina Rose  bon courage,1,1,POSITIVE,POSITIVE,0.0024070092,0.997593,0.997593,True
+583,تاحي الجيش حذاري جزاءرين احرار التعليقات تشتم المجاهد قايد صالح اقسمم الله كتاءب الكترونيه تريد زعزعه الثقه الشعب جيشه للجيش الفتنه مءسسه القايد الجزاءر ايض الخارجيه العصابه والجيش,1,0,POSITIVE,NEGATIVE,0.6929113,0.3070886,0.6929113,False
+584,Bien dit,1,1,POSITIVE,POSITIVE,0.016598929,0.9834011,0.9834011,True
+585,احييك صاحب القناه حر اصيل وجزاك الله خير تحيه كبيره لاحرار الجزاءر جزائري جزائر تحي انت تحياتي شكرا تحية جزاءري جزاءر,1,1,POSITIVE,POSITIVE,0.004020095,0.9959799,0.9959799,True
+586,احذرو ٱحذرو الرءيس المعوق يجد الجزاءر الرءيس المعوق تنجب الجزاءر واحد الرءيس المعوق المحنط اذ الرءيس المعوق تنهار الجزاءر يذهب الرءيس مزبله التاريخ الشعب بوتفليقه الحكومه تسعون استقاله المتقن العصابه مءسسه الارهابيه,0,0,NEGATIVE,NEGATIVE,0.992712,0.0072880075,0.992712,True
+587,Alors on attends toujours la sortie de Mr rebrab,1,1,POSITIVE,POSITIVE,0.011316671,0.9886833,0.9886833,True
+588,Malheureusement pour nous tous ceux qui ont volé et détruis l’Algérie sont des kabyles à 99% ET REBRAB N'EST PAS EXEMPTE DE TOUT TRAFIC seulement la chance a tourné ses soutiens (généraux) sont tous partis et maintenant il crie à l'injustice en agitant ses relais kabyles les mêmes pratiques que la mafia au pouvoir,1,1,POSITIVE,POSITIVE,0.39411852,0.60588145,0.60588145,True
+589,vous attaquez tout le monde!yaw faqo!,0,0,NEGATIVE,NEGATIVE,0.9956969,0.004303146,0.9956969,True
+590,Rayek 3ayyan bzf sahbi,0,0,NEGATIVE,NEGATIVE,0.88871807,0.11128189,0.88871807,True
+591,Non jamais!????,0,0,NEGATIVE,NEGATIVE,0.9978302,0.0021697567,0.9978302,True
+592,Vraiment c'est malheureux de gâcher un homme d'affaires comme toi mr Rebrab normalement  tous les algériens doivent te setenir,1,1,POSITIVE,POSITIVE,0.017850544,0.9821494,0.9821494,True
+593,السلام عليكم أخوكم من المغرب الله يعاونكوم واينصركم,1,1,POSITIVE,POSITIVE,0.0032655755,0.99673444,0.99673444,True
+594,Really.!,0,1,NEGATIVE,POSITIVE,0.064194895,0.93580514,0.93580514,False
+595,انتهي الخروج المسيرات افهم البيان جيد الشعب اقتراح انتهي الموضوع زمو بيوت الفكره الجيش الامر محاوله العمل الراشده المضاهرات الرقص الاضراب,0,0,NEGATIVE,NEGATIVE,0.876036,0.12396401,0.876036,True
+596,istikbal rai litaraf valeur rachid nekaz yatikoum saha djelfa Chemise viveLePeupleAlgérien ﺍﻷﺳﻒ autorisera متبخلناش تبرادي CATA كونار sogking,1,1,POSITIVE,POSITIVE,0.054546658,0.9454534,0.9454534,True
+597,Nous oumes tous rebrabe les hoummes kabylie belle et rebelle,1,1,POSITIVE,POSITIVE,0.0039781057,0.9960219,0.9960219,True
+598,bouteflika rayes dzair nchlh hmdlh slamtek nchlh matwdch tmrod lmkhayaar lemlione Brésiliene abonèe wnthanaw اامشاكل algerieBravo مرايحينش ️ALGÉRIE,1,1,POSITIVE,POSITIVE,0.007425877,0.9925741,0.9925741,True
+599,monsieur nekaz pros marocain ºノ اسفليصرخونهل ychofhom sahariene Silima دزائري دارجة✋ lfoume vraiToT,0,1,NEGATIVE,POSITIVE,0.005125981,0.99487406,0.99487406,False
+600,louche mertk wlidk américain ykhedmo lihoud sioniste drahem ndk mnin ilayka imobilier croi fik louche rachid dinouy voilka yawiri naqads intawilma zouyk YAFIKTIWAH viveLePeupleAlgérien fsiyasa,0,0,NEGATIVE,NEGATIVE,0.9728511,0.027148943,0.9728511,True
+601,ارحل عجوز بزاف اعرف قدرك المستقبل سرقتو لبلد تعون عصابه المره اخر حلقه اتركو الجزاءر شعب سلام الله الشعب لا انت ان نكاز ل علين جزائر,0,0,NEGATIVE,NEGATIVE,0.99529535,0.004704651,0.99529535,True
+602,ras lisaba kount vingt chikourek boutesrika Bekri chrya lamchawat wagah swda mashorin Hmduleh msahal uSDiUfQjch,0,0,NEGATIVE,NEGATIVE,0.97830087,0.021699179,0.97830087,True
+603,اويحي كلاب كلاب كلاب لا للعهدة الخامسه,0,0,NEGATIVE,NEGATIVE,0.99819934,0.0018005866,0.99819934,True
+604,الحمد لله منيش مع بقرة الاركان ومنيش مع ربكم ربراب,0,0,NEGATIVE,NEGATIVE,0.99200696,0.007993014,0.99200696,True
+605,الله خاوتي یتامن شاء الله میترشحش راني خایف یکلخ نوای نوایا خايفة القسم طامعا ضحكتلك تديه تيلفزيون lcod غیر,0,0,NEGATIVE,NEGATIVE,0.5198064,0.48019361,0.5198064,True
+606,امك القايد فايح رايه الامازيغ سترفع انفك بقره الاركان عنصري نقعدوك الفرشيطه الخاين قاءد النقش الامازغيه الرايه هويتن الجحيم,0,0,NEGATIVE,NEGATIVE,0.99571985,0.004280143,0.99571985,True
+607,انشاء الله انت تديها شعب رهو قع معاك,1,1,POSITIVE,POSITIVE,0.018196713,0.9818033,0.9818033,True
+608,Dégage Bouteflika dégage les 40 mafia dégage de l'Algérie dégage,0,0,NEGATIVE,NEGATIVE,0.99401504,0.005985032,0.99401504,True
+609,rabi yansrak lihom inchalah tadilha tadal bladna gadat dahka laadyan Rispeto nsgmo justicia Lahyhfd mawalat layhmi hfdalna ykhliwna Mahmoumin,1,1,POSITIVE,POSITIVE,0.005013169,0.9949869,0.9949869,True
+610,Nekkaz a dit qu'il va faire un pacte avec le Maroc pour réduire les armes de l'Anegérie. Mort de rire. Bientôt Béchar et Tindouf pour le Maroc. Mort de rire.,0,1,NEGATIVE,POSITIVE,0.075108014,0.924892,0.924892,False
+611,degage bouteflika,0,0,NEGATIVE,NEGATIVE,0.99726844,0.0027316217,0.99726844,True
+612,انتوم كامل كيفكيف ماراكش تكون خيرمنهم نقول نفسي لكل واحد يقر تعليقي كامل راه يصري انفسن كثرت المعاصي صلط علين الحكام الله ربي شعب ما مهم بلاد هدا واش علينا,0,0,NEGATIVE,NEGATIVE,0.9548468,0.045153186,0.9548468,True
+613,franchement monsieur nekaz sous estimez autant algériens pouvoir place disant algériens pouraient influer france mase pas pour tout lfoume cklachithoum tous farAhtnA houia hOomes,0,0,NEGATIVE,NEGATIVE,0.57083595,0.42916408,0.57083595,True
+614,الى متى يبقى الطحين ......عند كل من يوجد بقربه بيت دعارو او ملهى......,0,0,NEGATIVE,NEGATIVE,0.99721366,0.0027863728,0.99721366,True
+615,Pppppffff wel aadl2????,0,0,NEGATIVE,NEGATIVE,0.99634016,0.0036599285,0.99634016,True
+616,Bella3 bella3 tu compare rebrab a si lhocine,0,0,NEGATIVE,NEGATIVE,0.64392054,0.3560795,0.64392054,True
+617,القوادين عبدة الرجال جماعة تعبد بومدين جماعة تعبد بوتفليقة جماعة تعبد القايد صالح جماعة تعبد ربراب كونو رجال أتحررو بركاو من العبودية تاع شكوبي,0,0,NEGATIVE,NEGATIVE,0.9931051,0.0068949256,0.9931051,True
+618,termine bouteflica président permis évaporation mile mile cinq cent miliards dolars américain brevo farAhtnA plateformes linfinie Gangrutulation Noud unbleivable hOomes fiblasetha,0,0,NEGATIVE,NEGATIVE,0.96573454,0.03426541,0.96573454,True
+619,القايد فايح الخاين الفايح قايد النقش الطالح طالح كايد الصهينيه خانز,0,0,NEGATIVE,NEGATIVE,0.99753654,0.002463403,0.99753654,True
+620,اختصار الرسول كان يءمن الله اليوم الاخر ليقل خير ل يصمت الشعب فاليقل المهم واليوم الوجه الجزاءر البدايه الدين الظلم,0,0,NEGATIVE,NEGATIVE,0.9749044,0.025095599,0.9749044,True
+621,lmasira liwalaw yakharjo fiha nsa banasba liya mach masira wach kharajhom waad yakam daro khaliwna khalato jadha kamal wyolo nolak taarfo yabato li wyarj Khalouna dok wyarjo,0,0,NEGATIVE,NEGATIVE,0.7805483,0.21945173,0.7805483,True
+622,الرءيس رشيد نكاز وكريه كريه بالامه ريه الشجاع النجاسه بالتوفيق الجديد للجزاءر القاري النطاق,1,1,POSITIVE,POSITIVE,0.0067963344,0.99320364,0.99320364,True
+623,lah ya3ti saha hadak jeune li rafdo les homme merci beaucoup  RACHID NEKKAZ président,1,1,POSITIVE,POSITIVE,0.0018342284,0.9981658,0.9981658,True
+624,bouteflika espoire dzair nchlh tsgmlna lblad wnwliiw nftakhro biha WNWLIIW NFTAKHRO yolak modsaada Tahai taachof Brésiliene nikto d’entendre,1,1,POSITIVE,POSITIVE,0.015160125,0.98483986,0.98483986,True
+625,Tahya al jazaire bladi fi kalbi,1,1,POSITIVE,POSITIVE,0.003221769,0.9967782,0.9967782,True
+626,Moi je suis accro ô café je prend matin après deje et bien sûr une bonne tasse le soir lol,1,1,POSITIVE,POSITIVE,0.0075058583,0.9924941,0.9924941,True
+627,some tous contre cinq mandat algerie derière videos etes difuse videos europe algerie travaile fume cigard prend parain koi faire enculé fils pute aimez guere civile pour pas tout lfoume si houia yasterek nchfo hOomes,0,0,NEGATIVE,NEGATIVE,0.98540765,0.01459238,0.98540765,True
+628,السلام عليكم خاوة سلمية يحياو ولاد بلادي,1,1,POSITIVE,POSITIVE,0.0041030124,0.99589705,0.99589705,True
+629,contre bouteflika parce heure changement trouve inapte représenter peuple algérien pour pas tout farAhtnA tous lfoume pays cklachithoum wouilido,0,0,NEGATIVE,NEGATIVE,0.9738817,0.026118245,0.9738817,True
+630,أنا  جزائرية وأفتخر بالشعب الجزائري وشكرا لكل البلدان العرب فلسطين والعراق و المغرب وتونس واليمن وجميع العرب ربي يحفظ بلادنا ويكون معنا وإن شاء الله الرحمان الرحيم تستقل فلسطين وتكمل فرحتنا يارب,1,1,POSITIVE,POSITIVE,0.0031511292,0.9968489,0.9968489,True
+631,القضاء يستطع ادخال لاعب القدم السجن اعتقد يستطيع ادخال حداد اويحي السعيد اتبحثون الاستقاله اضعافهم الملل وجود الامن ضدن انه,0,0,NEGATIVE,NEGATIVE,0.9699479,0.030052047,0.9699479,True
+632,فوور رشيد نكاز معاك راشيد ينصرك الله ربي معك انس فور شمسو,1,1,POSITIVE,POSITIVE,0.0025519985,0.9974481,0.9974481,True
+633,rabi yabrk lik rachid nekaz rana mak nchalah ak ﻧﺮﺟﻮﺍ Brésiliene ️ALGÉRIE ﺍﻷﺳﻒ algerieBravo lalgérié glUs barakaALLAHOUFIK,1,1,POSITIVE,POSITIVE,0.0018377346,0.9981623,0.9981623,True
+634,الله يلعن العصابة ل,0,0,NEGATIVE,NEGATIVE,0.9981255,0.0018745415,0.9981255,True
+635,ya3tekoum saha <3,1,1,POSITIVE,POSITIVE,0.0018076436,0.99819237,0.99819237,True
+636,0akae malade sait tous arabes peux avoir démocratie france pas pour farAhtnA houia cklachithoum akel lfoume tout MAnVSOTICHE,0,0,NEGATIVE,NEGATIVE,0.9856572,0.0143428,0.9856572,True
+637,الشعب مغفل احشوهلة بي بعض عنصر الجيش اصحو يا شعب,0,0,NEGATIVE,NEGATIVE,0.98743725,0.012562771,0.98743725,True
+638,الكذب!  عائلة صهيونية كبيرة تحكم لب?د. و ? احد يتكلم عنها او يطالب بمحاسبتها.,0,0,NEGATIVE,NEGATIVE,0.9972957,0.0027043186,0.9972957,True
+639,Dala3 rah ghali,1,0,POSITIVE,NEGATIVE,0.9851692,0.014830785,0.9851692,False
+640,matazaf walou mabkach fat mskine hotels yebnou vadjhat madert yetbedal inshl matbadal iwarouh,1,0,POSITIVE,NEGATIVE,0.7920694,0.20793064,0.7920694,False
+641,vidéos kont fihom kachni normale noir blanche malabalich lyoum dayr kachni algérie match mbyo monafi Pau soutitche Mabntch libete فjuilet مروكان LesHomes inkilab MBYO,0,0,NEGATIVE,NEGATIVE,0.8948009,0.10519906,0.8948009,True
+642,notre cuisiniére brandt n'est plus aussi performante,0,0,NEGATIVE,NEGATIVE,0.97910905,0.020890906,0.97910905,True
+643,mais c`est pas le premier téléphone avec le technologie 4K #S6edge,0,0,NEGATIVE,NEGATIVE,0.9508736,0.04912642,0.9508736,True
+644,#عاجل ربراب يتهم الجنرال توفيق هكذا عنون موقع الجزائر 1 الخبر الذي نشره اليوم لكن تم حذف الخبر او أخفاء التفاصيل مع ذلك لا بأس أن نذكر لكم بعض ما ذكره ربراب في هذا الأعتراف.... من بين ما أعترف به ربراب 🔴 أنه مسير لشركة سيفيتال فقط مقابل نسبة من الأرباح لا تتعدى خمسة و ثلاثون بالمائة 🔴 كما أن كل ما قام به كان بأمر المالك الأصلي للشركة و بتوجيه منه خاصة ما تعلق بتمويل حركة الماك الانفصالية بالاموال...... للعلم يوجد تسجيل فيديو لإبن المجاهد عبد الرحمن ميرة صرح فيه ضمنيا بأن ربراب هو من يقوم بتمويل حركة الماك الانفصالية... 🔴 كما ذكر ربراب أن كل ما قام به بخصوص التمويل للأذرع الأعلامية و توجهاتها كان بأمر من الجنرال الخائن و قد أكد أن الجنرال الخائن هو من أمره بشراء قناة المغاربية منذ سنوات من عند أبن المرحوم عباس مدني و توجيه خطها الأعلامي لما يتماشى و مصلحة الجنرال الخائن توفيق 🔴 كذلك فيما يخص الأحزاب السياسية و علاقته بكل من لويزة حنون و كريم طابو و حزب الأرسيدي و المحامي ايت العربي و عسول و بوشاشي و جيلالي سفيان و تمويل حركة مواطنة و جميع الطفيليات السياسية التي ظهرت مؤخرا كانت بالتنسيق مع فغنسا و بأمر مباشر من الجنرال الخائن و المالك الفعلي لشركة سيفيتال..... 🔴 كما ذكر السيد ربراب و هذه نقطة مهمة أنه هو الداعم للكثير من الوجوه المعارضة في الخارج و قد ذكر في هذا السياق نقطة مهمة و هي أن أغلب المعارضين الجزائريين و لا نقول الكل بل الأغلبية، عندما يذهبون الى تونس لتمضية العطلة يقوم الجنرال توفيق بأرسال سيارات خاصة لتدخلهم الى الجزائر بدون المرور على نقاط المراقبة الحدودية و ذلك حتى يبقوا يتمتعوا بصفة اللجوء وفي نفس الوقت هم مع الخائن توفيق....المهم هذا موضوع للمتابعة و سنوافيكم بالتطورات في حينها ان شاء الله....... بقلم.... رشيدي خالد Max partager التعليق لكم ..انتم مع او ضد هادا الكلام 👆👆,0,0,NEGATIVE,NEGATIVE,0.99222094,0.0077791046,0.99222094,True
+645,القبايل الفحولى ماطيحوش فاللعب تاع الجهوية كل سراق يتحاسب ..... ربراب سراق من وقت تسعينات .....,0,0,NEGATIVE,NEGATIVE,0.9975299,0.0024700498,0.9975299,True
+646,0rachid nekkaz mwaten ghir saleh,0,0,NEGATIVE,NEGATIVE,0.920947,0.07905295,0.920947,True
+647,Cet pas que les travailleurs de cevitel. Toute la kabylie avec rebrab,1,1,POSITIVE,POSITIVE,0.021271046,0.978729,0.978729,True
+648,الصين وليس اليابان,0,0,NEGATIVE,NEGATIVE,0.99117094,0.008829042,0.99117094,True
+649,Vielen air algerie. ....,0,0,NEGATIVE,NEGATIVE,0.70658183,0.29341814,0.70658183,True
+650,redwa nchalah ngoulou kaml total dégage total dégage total dégage linaaaa جٓديد اغنيتها tCgC متبخلناش Mansutich Mathayarch dzjokez uout,0,1,NEGATIVE,POSITIVE,0.49641448,0.5035855,0.5035855,False
+651,Dicha3riyo  ????,0,0,NEGATIVE,NEGATIVE,0.9852932,0.014706847,0.9852932,True
+652,libirer libirer l'algerie,1,1,POSITIVE,POSITIVE,0.04202698,0.95797306,0.95797306,True
+653,Quand on a touché a rebrab les bouchachi tabou mellal et compagnie cherchent a régionalisé l'affaire.,1,1,POSITIVE,POSITIVE,0.057173677,0.94282633,0.94282633,True
+654,الله يهدو فوق روسهم واش من حيوانات هذو يرضاو يوكلو ولادهم من الفسق وللحرام  الله لا يربحهم,0,0,NEGATIVE,NEGATIVE,0.9975279,0.0024720726,0.9975279,True
+655,alach had retard ya 3atayin,0,0,NEGATIVE,NEGATIVE,0.9975515,0.0024485316,0.9975515,True
+656,lism lkamel samte rachid nekaz Lism Araber للتاجيل CATA muslimischen Entschuldigen übrig aidezmoi ASASSIN,0,0,NEGATIVE,NEGATIVE,0.92159426,0.0784058,0.92159426,True
+657,b3id chwiya 3la dahk hbibna,0,1,NEGATIVE,POSITIVE,0.038680572,0.96131945,0.96131945,False
+658,"""كشف التدليس و المغالطات عن شبهة #العدالة الانتقائية  رٍسالة إلى الإخوة في القبائل ..  - شكون رئيس حكومة بوتفليقة ؟     أليس أويحي بولكيران اللي باعها .  - شكون رئيس الأفسيو في عهد بوتفليقة ؟      أليس حــداد الذي إستفاد من آلاف الملايير .  - شكون رئيس إتحــاد العمــال في عهد بوتفليقة ؟      أليس سيدهم السعيد اللي نهب و خرب و حطم العمــال و كان يسب في الشعب ،  -  شكون أكبر رجل أعمال اللي رضع من الخزينة في عهد بوتفليقة و حتى قبله ؟     أليس ربراب الذي كان يبيع السكر و الزيت بضعف سعرهم و يصدرهم للخارج بنصف الثمن رغم أنه يستفيد من دعم مباشر .  و لا واحد من الشعب الجزائري قال """" شوفوا القبائل حاكمين كل شيء ، الحكومة و الأفسيو و إتحاد العمال و المال و و و و و """" لأن الجميع كانوا يشوفوا فيهم جزائريين فقط   اليوم كي طاحت رؤوس الفساد راكم تقولوا لأنهم قبائل ..!!! والله عيب على لي راه يهدر هاكدا  ماتعليقكم مع او ضد  كلنا جزائريون ♓♓""",0,0,NEGATIVE,NEGATIVE,0.9967938,0.0032062498,0.9967938,True
+659,اللهم ارحم اجدادنا واحفظ اولادنا وبلادنا,1,1,POSITIVE,POSITIVE,0.011997422,0.98800254,0.98800254,True
+660,NON c'est pareil issad rebrab  a redistribuée les richesses en créant des emplois et valorisé la productivité Algérienne.,1,1,POSITIVE,POSITIVE,0.2900971,0.7099029,0.7099029,True
+661,المجانين الكل تلمو الجزاير ثروات البلاد راهي تجذب اخراجه ومتابعتهم ل الناس الحقيقيه حاكمه وتوزيع الشعوب البلدان,0,0,NEGATIVE,NEGATIVE,0.99291587,0.0070841894,0.99291587,True
+662,Ishak Lika rani ned3i lil w nhar mena l 08.avril mdr ?? ?? ??,0,0,NEGATIVE,NEGATIVE,0.9851301,0.014869991,0.9851301,True
+663,besah question va remplacer alors représentation jamais acepter gouvernement bien peut rester sans gouvernent alors quoi solution pas pour tout lfoume hOomes plus chmous cklachithoum si,0,0,NEGATIVE,NEGATIVE,0.9565594,0.04344058,0.9565594,True
+664,اعتقادي مرور المسيرات السلميه حققت المطالب الهامشيه الوقت الانتقال مرحله اخري الاحتجاج الاضراب المظاهرات اليوميه التصعيد السلمي تاهلن الطرق القدوم مواصله الحاشده الحراك القطاعات,0,1,NEGATIVE,POSITIVE,0.20438667,0.79561335,0.79561335,False
+665,chal nakarhak yabouteflika nkrhk rooh lblaldkom ynel jedekk matafhaamch nakrh manhmlkch akhtinaaa LBLALDKOM MATHCHEMCH,0,0,NEGATIVE,NEGATIVE,0.99781823,0.002181778,0.99781823,True
+666,isyan madani ykhdmou edoula medjmi efsa doula makalah nolek hadi wela hadi machi kima ydirou bad enas lmoufid dyalha tis système cinq nas tokhles mtkhdmch cinq yahbes kolesh état grv lazem live besh nhdr kolesh nékez diaman chacons brunete maleuresment virilité 🦋⚘🥀☘ MÉDAILLE Carément,1,0,POSITIVE,NEGATIVE,0.90607834,0.09392173,0.90607834,False
+667,Niveau bas,0,0,NEGATIVE,NEGATIVE,0.9962579,0.00374207,0.9962579,True
+668,"Enfin une nouvelle du groupe, que dieu protège monsieur Rebrab, une fierté algérienne, vive EvCon, vive Cevital.",1,1,POSITIVE,POSITIVE,0.0037080615,0.996292,0.996292,True
+669,في الاتحاد قوة,1,1,POSITIVE,POSITIVE,0.36480263,0.63519734,0.63519734,True
+670,Ilyes Rehamnia    ??????....... ???? ?????,0,0,NEGATIVE,NEGATIVE,0.9966736,0.0033264235,0.9966736,True
+671,الحمد علي سلامتك نكاز الكوراج تفشلش يوفقك شاء الله تنساش ران معاك ديم معاك رشيد ربي يحفظك ينصرك يحفضك خويا رانا معك تديه,1,1,POSITIVE,POSITIVE,0.003767808,0.9962322,0.9962322,True
+672,Mdrrr outhfighara l evolution afemchiche aguesswah.,0,0,NEGATIVE,NEGATIVE,0.97647256,0.023527466,0.97647256,True
+673,الله يستر بيه رءيس روحي الجزاءر الحبيبه ربي جزائر ما واحد بلاد شعب علي نكاز رئيس,0,0,NEGATIVE,NEGATIVE,0.73771435,0.26228565,0.73771435,True
+674,tatmaach jazair mazl fiha alin jamais yvotiw lik yatfrj 🤲Tahya bhibkem amnsotich ASASSIN Bhib algerieExcusemoi Linkinpark algerie🥃,0,1,NEGATIVE,POSITIVE,0.42302325,0.5769768,0.5769768,False
+675,Je suis kabyle et j'ai une grande estime pour Rebrab. La justice fera son travail. S'il est innocent il sera relâché.  Je voudrai savoir pourquoi le plus grand escroc est toujour en liberté.  Je fais allusion à Said Bouteflika ???,1,1,POSITIVE,POSITIVE,0.028784176,0.97121584,0.97121584,True
+676,أطلقو سراح جارنا دحمان بائع #الكيف لماذا تم الحكم عليه ب 20سنة سجن كان مخدم مئات الأشخاص وخاصة أبناء منطقتنا وبالعرف يوصل السلعة للولايات الأخرى جارنا لي جيبها من لمنيعة أو مغنية وي سربيها علا كامل لولاياة المهمشة و البعيدة  #دحمان كان إنسان مليح كي تكون الشبيبة مشومرة يمدلنا #الصاروخ باطل، علاش لي يدافعو علا ربراب خير مني حتى جاري مولا خير وراح ندير حملة أطلقو سراح #دحمان 😉😉,0,0,NEGATIVE,NEGATIVE,0.91079336,0.08920665,0.91079336,True
+677,kimrad rakom tolo haka vive botfliqa rabi ykhaliholna ra mabalna walo tayoh yaya mostail lilih aorso algerieExcusemoi orso algerie🥃 لالايبراتي,1,1,POSITIVE,POSITIVE,0.0025813987,0.99741864,0.99741864,True
+678,Avec toi mr rebrab,1,1,POSITIVE,POSITIVE,0.0031025999,0.99689746,0.99689746,True
+679,اللهم اشهدك انني زمان اختلط الحق الباطل يصبح الحق ظاهر الباطل واضح ابر اليك باطل مستتر اصيبه بجهاله اسالك الثبات الحق ان مختلط اسالك البصيره الاختيار حكومه العار جهاله وارزقن ارزقن وهق وارن أسألك اطفء احببتو انصرن,0,0,NEGATIVE,NEGATIVE,0.97360116,0.026398811,0.97360116,True
+680,kolna nkaze mak yankaze pliez khawtk Nodo BABA rana اامشاكل chda ysak mezbalet,1,1,POSITIVE,POSITIVE,0.004754837,0.99524516,0.99524516,True
+681,1résident algérie Algérie Mansutich Søølking 🧠 lAlgr ️❣️️‍️ algériens pour ALgèrie,1,1,POSITIVE,POSITIVE,0.011553422,0.9884466,0.9884466,True
+682,"Bravo monsieur pour tous ces éclairages  ! Pendant que Rebrab crée des emplois en Algérie , des vermines de toutes espèces dilapident les deniers du peuple .Où sont les milliards de dollars dépensés par Bouteflika au Quatar après le décés de Boumedienne , où en sont les affaires pourtant avérées des Chakib Khelil , Louh , Boucharab , Ould Kaddour , Saidani,Said Bouteflika et j'en passe , tellement ils sont nombreux .J'éspère que tous ces gens-là répondront trés bientôt de leurs actes devant une véritable justice .",1,1,POSITIVE,POSITIVE,0.13341215,0.8665878,0.8665878,True
+683,Mon soutien inconditionnel pour Monsieur Issad Rebrab,1,1,POSITIVE,POSITIVE,0.0070566856,0.99294335,0.99294335,True
+684,العصيان المدني ماشي العصيان المدني يجيب الفوضي تطفر فالشعب وين هاذي الحكايه علاه مكنتش الشعب فالمظاهرات تعرف تحرض فين التلفون البلاد علين المهم كيم واش مدني ل الناس حا,0,0,NEGATIVE,NEGATIVE,0.9647362,0.035263833,0.9647362,True
+685,بعدو على الحراك يا شكامة تاع ربراب لغلا علبنا سكر و الزيت و راح لفرنسا يعاون اقتصاد تاعهم،ادا نسمحوله اماا نسمحو لقاع ولا انتوما سعل الله المختار يا فروخة تاع ديغول,0,0,NEGATIVE,NEGATIVE,0.9974994,0.0025005355,0.9974994,True
+686,الله تقلقن نكاز تخف ل طالم انتظرن المهدي المنتظر انت مهدي الجزاءر نكاز حسبن الله الوكيل رشيد رءيس والله علي الامام لا معاك ران الشعب,0,1,NEGATIVE,POSITIVE,0.02280724,0.9771928,0.9771928,False
+687,الرءيس علابان مات لازم توريون القبر نتاعو جا سينو سينو انتوم را راحلين راحلين توريونا تبعوووووه هههه الصوره حاسبينه خلون يديه تبانل المغارف,0,0,NEGATIVE,NEGATIVE,0.95736265,0.04263731,0.95736265,True
+688,tkewed batata zama yahder dewech inikouk hekouma Kiw manrani merfo terged afdale khlatk bouteflikaroh,0,0,NEGATIVE,NEGATIVE,0.99667954,0.0033205166,0.99667954,True
+689,dieu protège Dieu pays pour dice très ayuda Algérie aLgeria Hayili,1,1,POSITIVE,POSITIVE,0.004410867,0.99558914,0.99558914,True
+690,اختكم من الجزاير نحب فلسطين وندعيلكم ربي وعيني تدمع الله ينصركم انتصاركم من انتصارنا,1,1,POSITIVE,POSITIVE,0.0043929145,0.9956071,0.9956071,True
+691,انشالله سبحانه وبقدرته یبعد علیک ولاد الحرام یحفظک ینصرک ویحفظک ویبعد وتعالي ربی نحبک تفوھ کرکر,1,1,POSITIVE,POSITIVE,0.461718,0.53828204,0.53828204,True
+692,بالعكس قال الصح القايد صالح مول القناه فتنه الارض عندو الحق الجزاءر واحد احمر اخضر ابيض نجمه وهلال علام الفرشيطه جزاءري يتقبل الكلام علام واحد ماتو الشهداء رايه شعب الوطنيه العلم الرايه الشعب علمن علم القباءل,0,0,NEGATIVE,NEGATIVE,0.96979046,0.030209515,0.96979046,True
+693,Ghazawalhom chah��������,0,0,NEGATIVE,NEGATIVE,0.99267995,0.0073200166,0.99267995,True
+694,botfliqa rais wayba linaboh waja matbadalana rayna lmasirat hado madiro bihom walo nchalah aboh Makayto wayb malhom taad mostail momathilin hrak monafiin,0,1,NEGATIVE,POSITIVE,0.016051002,0.983949,0.983949,False
+695,اي والله صدقتي الله يسترنا من الاعظم,0,0,NEGATIVE,NEGATIVE,0.70066106,0.29933894,0.70066106,True
+696,félicite défendeur rachid nekez vrais home wadoukhra خواةخواة سمعاه houia ساهموني Silima ldourk سلمياث حلاتلي,0,1,NEGATIVE,POSITIVE,0.006817378,0.9931826,0.9931826,False
+697,0hbok wnmouto lik rachid nekaz mnkhaliwkch wahdk vive rachid nekaz ️ALGÉRIE bladè algerieExcusemoi Algeie Algiere ｌｂｌａｄｎａ redx Béchar Baladi,1,1,POSITIVE,POSITIVE,0.0028897212,0.9971103,0.9971103,True
+698,ysewedlkom el sa3d,0,1,NEGATIVE,POSITIVE,0.051117674,0.9488824,0.9488824,False
+699,"Et les autre, pour quoi   il attaque  les brave gens qui aime ce pays   issad rebrab ces un homme qui a formé bcp d ingénieur compétent des millier de revenue pour des millier de familles, détenteur d'un projet d 1 millions de poste de travail bloqué par cette merde qui nous a servi comme. Gouvernement et encore ne veux pas lâcher, un projet qui rapporteras des revenue plus que la sonatrash  ou va la justice de  ce pays...je me demande si elle ces vraiment libirèe",1,1,POSITIVE,POSITIVE,0.057465307,0.94253474,0.94253474,True
+700,Systeme Bouteflikiste degage! Vive Rebrab le grand!,1,1,POSITIVE,POSITIVE,0.022694705,0.9773053,0.9773053,True
+701,La qualité ta3 vos produits hayla,1,1,POSITIVE,POSITIVE,0.004244208,0.9957558,0.9957558,True
+702,bravo rachid courage abnégation ténacité baisez bras apréciable plateformes كلمات​ دليدا تقال☺ علىالاطلاق نحونا YxD دعانا,1,1,POSITIVE,POSITIVE,0.0028615391,0.9971385,0.9971385,True
+703,dégage dégage dégage system trouo monafin yakhadain yali klito lblad yasarin bara trouho wtatasbo wtat zawaWla wtrouho nbaTo tasaro mtehchmouch tamin kabatkom Séstème,0,0,NEGATIVE,NEGATIVE,0.9974226,0.0025774965,0.9974226,True
+704,احيي شعبي الجزائر,1,1,POSITIVE,POSITIVE,0.006698864,0.99330115,0.99330115,True
+705,kemel hayel rachid nekaz tjbni bzaf rana mak sid rdjal Asha chapa ﻧﺮﺟﻮﺍ ak nékez ﺍﻷﺳﻒ d’entendre الابرهيمي viveLePeupleAlgérien,1,1,POSITIVE,POSITIVE,0.0026460586,0.9973539,0.9973539,True
+706,alah yahafdek rachid nekaz inchalah président république algérien deux mile dixneuf président algérien deux mile dixneuf nouveles générations inchalah akliyat vraiToT ♿✈✈ mansovtiwch InXLmPot recepet Préparer لسلكينغ ALGIRINO,1,1,POSITIVE,POSITIVE,0.003400755,0.99659926,0.99659926,True
+707,الحمد لله والشكر لله تحيا الجزائر جيش شعب خاوا خاوا الله يرحم الشهداء الله يرحمنا معاهم تحيا الجزائر جيش شعب خاوا خاوا,1,1,POSITIVE,POSITIVE,0.007504914,0.99249506,0.99249506,True
+708,Bravo algerie senegal,1,1,POSITIVE,POSITIVE,0.0025464129,0.99745363,0.99745363,True
+709,العصيان المدني الدعوه لتغير النظام محاوله تغيره ستءدي حتم الدخول حرب اهليه الحرب التشتيت ايض العموميه السلمي السلميه المطارات مواجهه الفوضي,0,0,NEGATIVE,NEGATIVE,0.7981944,0.20180564,0.7981944,True
+710,matolich chiyate wela nolhalek dok sayad marach yaablolo taracho merto marikaniya kanet ando jinsiya firansiya ida naaha interdi zid maandoch snin masasitch rouek lach doula madenatlouch mnin lghachi bin layla doaha am abin ykhaltoha w nekaz moareb lhamel mayaabloulouch taracho w labalo dok tetkhalét jalo yajlo intikhabat yedkhol fikom w ard riyo tebo h viveLePeupleAlgérien nékez ecrivain Excuser barakaALLAHOUFIK Javai Canadá Chaouie chacons,0,0,NEGATIVE,NEGATIVE,0.5336806,0.46631932,0.5336806,True
+711,امانه فيقو ياشعب اليوم نكاز لرءاسه الجمهوريه الجزاءريه الديمقراطيه الشعبيه تحيه كبيره سطيف الجزاءر الجزاءريين رءيس الامام فرنس الشعب ل والله للرءاسه,1,1,POSITIVE,POSITIVE,0.0095744915,0.9904255,0.9904255,True
+712,comentaires tawk khalihom andk habit tfasd blad fayqin psq dima jich Lmegharba yanabou micky mimtou alhag Cheyat shkn Wanzid nékez,1,0,POSITIVE,NEGATIVE,0.92705774,0.07294231,0.92705774,False
+713,اخوك تلمسان ندعي يحفظك يريدون الشر عندن الولايات ونحن نسب اي ولايه فعلو سبون التلمسانيين جميع نسب ونحارب يضروك وتحي نكاز وتحي الجزاءر ان جزائر رشيد الله جزاءر الاحرار لا اية المسلمين,1,1,POSITIVE,POSITIVE,0.034506686,0.9654934,0.9654934,True
+714,le produit m9awed bezaf,0,1,NEGATIVE,POSITIVE,0.35905486,0.64094514,0.64094514,False
+715,W7ata  lfooot  raw ma3endkom mta3mlloo  fi a5er zoooz mtachowat reb7nakom w ta3adol #tunisia,0,1,NEGATIVE,POSITIVE,0.01981019,0.98018986,0.98018986,False
+716,roh roh roh rachid nekaz manesthaokch roh akhtina lbladk lharki bouteflikaroh inikouk Kiw merfo ynel jedekk matafhaamch baadna khlatk,0,0,NEGATIVE,NEGATIVE,0.9971199,0.0028801577,0.9971199,True
+717,Want to be free vive l'algerie  ??,1,1,POSITIVE,POSITIVE,0.0051665837,0.99483335,0.99483335,True
+718,La coupe pour la jsmb le championnat pour le jsk liberté pour rebrab le hirak vaincra le système pourri dégagera,1,1,POSITIVE,POSITIVE,0.030906895,0.96909314,0.96909314,True
+719,rabi yahfedhe bladna inchalah tahya dzair ️ALGÉRIE algerieExcusemoi Brésiliene لالايبراتي algerieBravo lAlgr lageire ️❣️️‍️ Documetaire,1,1,POSITIVE,POSITIVE,0.0020152836,0.99798465,0.99798465,True
+720,اخطيك من العهدة الخامسة,0,0,NEGATIVE,NEGATIVE,0.99806446,0.0019355577,0.99806446,True
+721,Nakaz le mécano sera9 khada3,0,0,NEGATIVE,NEGATIVE,0.99025047,0.0097494535,0.99025047,True
+722,معاك الجزاءر الله يحفظ بلادن السراقين المنافقين مزال يخلص ربي بلادنا رشيد لبلاد يحفظك بلاد نكاز علين علي,1,1,POSITIVE,POSITIVE,0.005488767,0.99451125,0.99451125,True
+723,Nichan. Oui. 123 viva algérien bon courage,1,1,POSITIVE,POSITIVE,0.0016722867,0.9983277,0.9983277,True
+724,crois vraiment prison bouteflika président eme mandat préside dirige pays cabinet noir pour lfoume pas hOomes ♿✈✈ tout brevo yasterek sahariene,0,0,NEGATIVE,NEGATIVE,0.73234814,0.26765183,0.73234814,True
+725,Hhhh ambali ????,0,0,NEGATIVE,NEGATIVE,0.98360866,0.01639131,0.98360866,True
+726,rana khayfin hadi lblad chkon yahkamha rachid bahloul ytfarajha viveLePeupleAlgérien algerieBravo modsaada li Brésiliene algerie↪ ya nékez,0,1,NEGATIVE,POSITIVE,0.034969747,0.9650302,0.9650302,False
+727,الله وجهك مطمءن فيهش ملامح الغدر الخدع لازم تكمل توصل الشعب كامل معاك حن ران فلغربه ران معاك نكاز رشيد خويا تروح ربي خوي راك تديه انت يوفقك,1,1,POSITIVE,POSITIVE,0.029562186,0.9704378,0.9704378,True
+728,ferme gueule merde quand dépasé ferme anta telhek khra nekaz diplômé sorbone khi bghal FIk yeskoun SaHà jaich CANDIDAT arabe✨✨ Hela ✂ TEHIYATI,1,0,POSITIVE,NEGATIVE,0.9965544,0.0034455997,0.9965544,False
+729,Je soutiens issad  rebrab,1,1,POSITIVE,POSITIVE,0.0045330925,0.99546695,0.99546695,True
+730,ntoma haylin w fort bzzaaaff,1,1,POSITIVE,POSITIVE,0.0020077447,0.9979923,0.9979923,True
+731,Dori Mi inchaaaaaallah,1,1,POSITIVE,POSITIVE,0.022012174,0.97798777,0.97798777,True
+732,Msakine,0,0,NEGATIVE,NEGATIVE,0.9954815,0.0045184707,0.9954815,True
+733,"au lieu d arretter chakib khelil ils interpellent Rebrab, c est redicule",1,1,POSITIVE,POSITIVE,0.09356552,0.9064345,0.9064345,True
+734,"""Vous tsa les rebrabistes êtes vous cons ou vous êtes juste cons...? Donc pour vous Même si c'est 1 salaud comme c'est un """"vrai kabyle"""" ça veut dire automatiquement ness mleh...n'importe quoi. Il y a toujours eu des kabyles courageux comme Amirouche et il y a aussi des harki durant thawra comme partout il y a de tout. Qui est rebrab?  1 homme qui a fait sa fortune en France (où la main d'oeuvre est mieux payée qu'en Algérie) et il a le monopole de l'importation du sucre dont il gonfle le prix en faisant payer cher le prix de sa marque skor (l'emballage) au consommateur Algérien alors que le sucre est 1 produit SUBVENTIONNÉ par L'ÉTAT. M.rebrab a aussi placé son argent illégalement dans des paradis fiscaux dans les années 90 (au moment où des algériens se faisaient égorger) Rebrab l'homme d'affaires,l'industriel,le businessman.... Mais qu'est que ça veut dire? Par définition c'est quelqu'un qui possède 1 propriété et s'approprie la valeur ajoutée (la production crée par d'autres,ses salariés). En gros c'est quelqu'un  qui profite du travail,de la main d'oeuvre et de la sueur des autres, ceux qui n'ont pas de capital productif.  #INJUSTICE Les usines doivent appartenir à tout le monde et être MISES EN COMMUN.""",1,1,POSITIVE,POSITIVE,0.3599184,0.6400816,0.6400816,True
+735,chyaTiiiin sara9in hlakto lblad,0,0,NEGATIVE,NEGATIVE,0.9982843,0.001715671,0.9982843,True
+736,Marche de soutien à Issad Rebrab à Béjaia : Khaled Tazaghart,1,1,POSITIVE,POSITIVE,0.0063673733,0.9936326,0.9936326,True
+737,nendeb 3lih,0,0,NEGATIVE,NEGATIVE,0.9903751,0.009624885,0.9903751,True
+738,احسنت نكاز طريق التغيير الكفاح الكفاح تصل رجل عظيم تقاتل تصل هدفك انت تكل تامل سبيل الحق ان تكون لا الله شعب معك يكون اخي شيء,1,1,POSITIVE,POSITIVE,0.0069480934,0.9930519,0.9930519,True
+739,انا اكره قناة الصرف الصحي و المجاري المائية,0,0,NEGATIVE,NEGATIVE,0.9966073,0.0033927485,0.9966073,True
+740,alez reposer etes trop vieu poste faite haja faites dons ytama rabi yaghfarlak combien temps vivre malekhatra كلمات​ شكرا❣️ houia vraiToT refada hOomes أغنية☺ فرجيوة,0,1,NEGATIVE,POSITIVE,0.037438594,0.96256137,0.96256137,False
+741,rabi yahafdak yasotrek khelek alkayan youstar yjibhalkom YahafdaQ klamaq youstrak yghalabkom Wekilkoum,1,1,POSITIVE,POSITIVE,0.0021659755,0.997834,0.997834,True
+742,Benin bezaf,1,1,POSITIVE,POSITIVE,0.006166742,0.9938333,0.9938333,True
+743,a chaque fois tfarhona w dakhlona l sa3ada l dar :* :* :*,1,1,POSITIVE,POSITIVE,0.0035180834,0.9964819,0.9964819,True
+744,القايد صالح يخاطب العقول قابليه للاستعمار لضرب التفكير المستقل المسكينه تستولي الطالح الضعيفه قابلية المدي وتنشيط يصدقونهم الاولاد,0,0,NEGATIVE,NEGATIVE,0.9961563,0.0038437673,0.9961563,True
+745,lazm ytnahaw kaml wndirok rachid nekaz rana mak Nodo KDRYrz ️ALGÉRIE BIqKu Brésiliene ytfrajha libaté ﺍﻷﺳﻒ ak,1,1,POSITIVE,POSITIVE,0.0031541246,0.9968459,0.9968459,True
+746,incroyable rachid bravo tire chapeau XmLbS Bravo دليدا مرمارا MAROCDZ سمعاه وصهاينة يازبل شبيبيبة,1,1,POSITIVE,POSITIVE,0.007049692,0.9929503,0.9929503,True
+747,"arrêtez les voleurs , libérez les bosseurs , said ouyahia houkouma irhabiya , rebrab houkouma i9tissadiya",1,1,POSITIVE,POSITIVE,0.0754212,0.9245788,0.9245788,True
+748,الله يلعن العصابة لي بكات الرجال حسبنا الله ونعم الوكيل ان الله يمهل ولا يهمل,0,0,NEGATIVE,NEGATIVE,0.98897785,0.011022122,0.98897785,True
+749,اكملو على هذا الطريق . بحضارية و سلمية و موفقين ان شاءالله .,1,1,POSITIVE,POSITIVE,0.003991016,0.996009,0.996009,True
+750,le journaliste algerien est un chiyatt numero un,0,0,NEGATIVE,NEGATIVE,0.6680519,0.33194813,0.6680519,True
+751,rkhis andoch yaw achab yolek dégage tfhamch dégage akharjo wrlo ga wtrouho wtarfdo Séstème kabatkom tasaro JuOXY lhalouf Miyor YATNAH,0,0,NEGATIVE,NEGATIVE,0.9974782,0.0025218716,0.9974782,True
+752,Par ces dernières arrestation j ai pu comprendre une chose...le pouvoir persisite en ces pratiques régionaliste par lesquelles il est entrain de dire au peuple anegerien que son malheur était du a des hommes d'affaires et des politiques  kabyles a l'instar de haddad ouyahia et rebrab... je vois pas pourquoi on a arrêter ces derniers alors que  saidani Ghol et chakib soient toujours libres si ce n est juste une affaire de regionalisme. Je défend personne la dessus mais faut se poser cette question comem.,1,1,POSITIVE,POSITIVE,0.08214081,0.9178592,0.9178592,True
+753,أينهم من يقولوا إن الجزائرين جهال و لا يستطعون فعل أي شيئ ،هاهو البرهان أمامكم ،الله  يستر أولدنا و يبعد عنهم كل سوء .,0,0,NEGATIVE,NEGATIVE,0.9870481,0.012951866,0.9870481,True
+754,Noukal rasak machi khir,0,0,NEGATIVE,NEGATIVE,0.993944,0.0060560033,0.993944,True
+755,الشعب كاين مرفه مهموش الزوالي يحب تقعد ربي يجيب الخير الله واحد ما شعب خير راه علي زوالي كامل,0,0,NEGATIVE,NEGATIVE,0.9665282,0.03347182,0.9665282,True
+756,1ayer cède or question pouvoir corompu crapuleux voleur changement pacifique pour pas pouri lfoume peuple pays ¹ fahamthom uï,0,0,NEGATIVE,NEGATIVE,0.9666461,0.03335387,0.9666461,True
+757,3jebtouniii btoma haylin <3,1,1,POSITIVE,POSITIVE,0.0024048944,0.99759513,0.99759513,True
+758,... ربي يفرج عليك يا بلادي لعزيزة,1,1,POSITIVE,POSITIVE,0.004787207,0.9952128,0.9952128,True
+759,Je soutien rebrab,1,1,POSITIVE,POSITIVE,0.004904829,0.99509525,0.99509525,True
+760,chawi trahir pays idiots calme cheh Silima lfoume Anm ychofhom wlmora Mnsotiwch ¹ khna,0,0,NEGATIVE,NEGATIVE,0.9949614,0.005038618,0.9949614,True
+761,système degege plus moins جٓديد matinée BnR Walis linaaaa PTN lfoume Kawi MAnVSOTICHE,1,0,POSITIVE,NEGATIVE,0.9955123,0.0044876905,0.9955123,False
+762,1eut continuer faire pire tant a autant jeunes ecervelés suivre encore rachid moins « ateint » fraterie nekaz regarde djamel nekaz vrai taré Silima lfoume pour pas farAhtnA lOIXyQ bledn houia MAnVSOTICHE,0,0,NEGATIVE,NEGATIVE,0.7883491,0.21165088,0.7883491,True
+763,Je la mange souvent mais j`ignore son non j`adore avec un filet d`huile d`olive et un piment vert et fort bonne journee,1,1,POSITIVE,POSITIVE,0.09400706,0.905993,0.905993,True
+764,الرءيس الجزاءري ان يكون مولود الجزاءر ويتكلم العربيه والامازيغيه ديانته الاسلام بواجبه الوطني ينحدر عاءله وطنيه سلالته تكون معروفه ولاء للشرق والغرب القانون الجميع ومحاسبه المسءول ومصلحه الجزاءر ومواطنيه شيء عندم اللغه الشعب اقتصاده العمل الفرنسيه التبعيه الوحيده وساءل,0,0,NEGATIVE,NEGATIVE,0.9722064,0.027793633,0.9722064,True
+765,Assia Bel   bonne chance .....??,1,1,POSITIVE,POSITIVE,0.006729472,0.9932706,0.9932706,True
+766,Franchement !! C`est pas. Une bonne affaire !! Elle consomme trop !! Bzaf,0,1,NEGATIVE,POSITIVE,0.13521084,0.8647892,0.8647892,False
+767,lohda raba wbdha cinq bouteflika nhbok bzaaf bzaaaf flghayarin lhasadiin LHASADIIN bladnaa akhiiir liiik rachiiiiiiiiiid nhbook,1,1,POSITIVE,POSITIVE,0.0039731944,0.99602675,0.99602675,True
+768,rabi yadrk nchalah rayesna rabi ykon mak nchlh yarabii bouteflika alkayan Mathayarch klamaq d’entendre lemlione ﻧﺮﺟﻮﺍ Brésiliene نقالهالك اامشاكل,1,1,POSITIVE,POSITIVE,0.002099646,0.99790037,0.99790037,True
+769,Machellahhh aalikoummmm,1,1,POSITIVE,POSITIVE,0.02043424,0.97956574,0.97956574,True
+770,0n  est tous rebrab,1,1,POSITIVE,POSITIVE,0.005500283,0.9944997,0.9944997,True
+771,Pouver algérienne welah welah,0,1,NEGATIVE,POSITIVE,0.17375028,0.8262498,0.8262498,False
+772,yaw ba3dona ya klab ba3dona,0,0,NEGATIVE,NEGATIVE,0.99835783,0.0016421238,0.99835783,True
+773,Jai eu des larmes au yeux rebi yehfedek ya beladi o welad beladi nechallah li jay khir 3elina kamel o 3ela beladna amine,1,1,POSITIVE,POSITIVE,0.0029071274,0.99709284,0.99709284,True
+774,Vs êtes tellement graves si vs osez démentir rebrab pr croire une chaîne de bâtards,1,1,POSITIVE,POSITIVE,0.25578994,0.74421006,0.74421006,True
+775,Kabylie=rebrab,1,1,POSITIVE,POSITIVE,0.017347524,0.9826524,0.9826524,True
+776,بففففففففففففففففففففففففففففف...........ينسفون أماني روراوة?رجعلكم كوشمار هذا روراوة,0,0,NEGATIVE,NEGATIVE,0.99768996,0.0023100786,0.99768996,True
+777,الجزائر اليوم مستعمرة من طرف عصابة متكاملةينبغي اسقاطها بكل الطرق,0,0,NEGATIVE,NEGATIVE,0.9961151,0.0038848564,0.9961151,True
+778,Nakaz elkadab !!,0,0,NEGATIVE,NEGATIVE,0.9960608,0.003939164,0.9960608,True
+779,ان الله ران معاك وقعد كلمتك كلن رشيد نكاز ربي معك انت ينصرك رانا شعب امام يوفقك ما,1,1,POSITIVE,POSITIVE,0.0033813722,0.9966186,0.9966186,True
+780,Je suis Rebrab !!!!,1,1,POSITIVE,POSITIVE,0.004025352,0.9959746,0.9959746,True
+781,تحي نكاز رشيد تحيا معاك الله وتحي تحياتي ربي انت تحية,1,1,POSITIVE,POSITIVE,0.0025316747,0.99746835,0.99746835,True
+782,تحي ڨايد صالح اعرفه رمز لجيش الجزاءري مواقفه السياسيه الغرب يشهد تاريخ روسي احييك شتمك يذهب لجحيم الجيش الامازيغ مزبله الجحيم الجزاءر قاءد والقايد الاحزاب التدخل,1,1,POSITIVE,POSITIVE,0.00818542,0.99181455,0.99181455,True
+783,لا لظلم,0,0,NEGATIVE,NEGATIVE,0.9954602,0.00453982,0.9954602,True
+784,"Bahia thabal had l'armoire,",1,1,POSITIVE,POSITIVE,0.020511132,0.97948885,0.97948885,True
+785,Je suis rebrab  Tanmirth i Mellal c'est un homme courageux,1,1,POSITIVE,POSITIVE,0.002748168,0.9972518,0.9972518,True
+786,Rien avoir hocien ait ahmed avec rebrab dite pas naport quoi,0,1,NEGATIVE,POSITIVE,0.37431827,0.6256817,0.6256817,False
+787,Nchallah terebhi,1,1,POSITIVE,POSITIVE,0.010570868,0.9894292,0.9894292,True
+788,ان شاء الله ديما يد وحدة,1,1,POSITIVE,POSITIVE,0.007943727,0.9920563,0.9920563,True
+789,Bezaff fort had el djebba,1,1,POSITIVE,POSITIVE,0.00408887,0.9959111,0.9959111,True
+790,اخوان الحل العصابه العصيان المدني الله يسهل سلميه الشعب ل مدني السلميه الجيش المظاهرات الفوضي للعصيان,1,1,POSITIVE,POSITIVE,0.069121525,0.9308785,0.9308785,True
+791,Chahitiwna mmmmmmmmmm,1,1,POSITIVE,POSITIVE,0.08033073,0.9196693,0.9196693,True
+792,mn 62 houma ysarkou,0,0,NEGATIVE,NEGATIVE,0.9924872,0.00751276,0.9924872,True
+793,المهم ربحنا فريق خخخخخخخ,0,0,NEGATIVE,NEGATIVE,0.96763325,0.03236671,0.96763325,True
+794,أن من سوق اهراس بصح نحب وفاق سطيف حتى الجنون,1,1,POSITIVE,POSITIVE,0.015197511,0.98480254,0.98480254,True
+795,تبارك الله شعب الجزائر مثقف ومتحد ربي معاكم اللهم انصرهم يارب محمد من المغرب,1,1,POSITIVE,POSITIVE,0.0024189348,0.997581,0.997581,True
+796,c un grand homme alah yerahmou,1,1,POSITIVE,POSITIVE,0.003858357,0.9961416,0.9961416,True
+797,kifah lal lazam mankhalouhamch ymado lohda wach rahom yawso khobata Fok Lekamsa Lkhamdja watin tnaha haDa ighid haDire dhid,0,0,NEGATIVE,NEGATIVE,0.9086505,0.09134944,0.9086505,True
+798,Kabylie belle et rebelle nous oumes tous rebrabe se pouvoir batard capable de fair tous  pour deveze le mouvmou,1,1,POSITIVE,POSITIVE,0.0077214995,0.99227846,0.99227846,True
+799,viiiiive l'Algérie  rabii yahmii bladnaaa,1,1,POSITIVE,POSITIVE,0.0050510447,0.994949,0.994949,True
+800,Tu n es pas crédible tu étais avec le général Ghediri soutenu par le général Toufik et rebrab,0,1,NEGATIVE,POSITIVE,0.3716641,0.6283359,0.6283359,False
+801,hakda lazm nkono nsthaok tkon rayes bladna lhayeel nstha Bidoune beketou ktouha tqachir ajbetkomsh beUrDAs kima mayhebekch,1,1,POSITIVE,POSITIVE,0.004502308,0.9954977,0.9954977,True
+802,Mayesla7ch Kamel lmagasin hada,0,0,NEGATIVE,NEGATIVE,0.99244905,0.0075509893,0.99244905,True
+803,M.Rebrab est un grand monsieur il va sortir bientôt et avec la tete haute et ceux qui disent aliya cheyata Oui je préfère ncheyet pour Quelqu'un qui veut améliorer la situation économique et  veut bénéficier son pays et qui a ramener une machine pour le traitement de l'eau de tres bonne qualité qui à été déjà testé à Francfort et qui peut offrir des millions de jobs pour des millions de chômeurs lukan ma blokawlouch ses projets et la grande injustice c'est de l'emprisonner dans 24h alors que les investigations et l'enquête doivent prendre des mois,0,1,NEGATIVE,POSITIVE,0.024623053,0.9753769,0.9753769,False
+804,Walid Mesli atchou chwiya ??????????,0,0,NEGATIVE,NEGATIVE,0.99241203,0.007588006,0.99241203,True
+805,ارفع راسك اخي معاك مغنيه عنابه الجنوب الشمال موعد الانتخاب يبان الصح نخاف منهم امام اجل التغيير الجزاءر جمهوريه مملكه ورثه اجدادهم الرجال اجل مصلحه الوطن اجل مصلحه الشخصيه الكدنه اصحابه الشعب الامام العصابه ل الفساد الوطنيه العالم والشعب السياسي,1,1,POSITIVE,POSITIVE,0.023595197,0.9764048,0.9764048,True
+806,Aqlay akk d rebrab,1,1,POSITIVE,POSITIVE,0.009301594,0.9906984,0.9906984,True
+807,Islem Mooh ????,0,0,NEGATIVE,NEGATIVE,0.98734224,0.012657791,0.98734224,True
+808,الخوافين خاطر راهم خايفين اردقان الجزاءر راهم عارفين الفساد راهم مخبيين زيد معاك والشعب ويل سرالك حاجه نعرفو سبابك رانا كاين كامل سراقين حنا راه والو ماشي شقه,0,0,NEGATIVE,NEGATIVE,0.79276574,0.2072343,0.79276574,True
+809,فيديو ماشي حقيقي مركب وجزره ماشي كيفكيف تاع كيما نتاع ه باسكو لوكان كامل عندو شيات,1,0,POSITIVE,NEGATIVE,0.9948284,0.0051715467,0.9948284,False
+810,Vous dite que rebrabe est l'ami de,1,1,POSITIVE,POSITIVE,0.02128594,0.97871405,0.97871405,True
+811,okoma tasra afdal moharjin yatmasakhro chab niya ytaba rodo balkom nakaz arki chado botefliqa snankom liyakhlafha yaraf ghedewa manabalch m3a taralto matafria imigrie ⃛,1,1,POSITIVE,POSITIVE,0.010853413,0.9891466,0.9891466,True
+812,antom sabi9on wanahno lahi9on,0,1,NEGATIVE,POSITIVE,0.015011983,0.98498803,0.98498803,False
+813,"Il faut aider REBRAB, mal traité et il est honnête il aime son pays",1,1,POSITIVE,POSITIVE,0.010932891,0.9890671,0.9890671,True
+814,الله يحسن العون,1,1,POSITIVE,POSITIVE,0.066394344,0.9336056,0.9336056,True
+815,Je suis kabyle et je ne suis pas Rebrab.,1,1,POSITIVE,POSITIVE,0.013065287,0.9869348,0.9869348,True
+816,kono bid mchi arar mdrch elihom rachid mazal mayaarfolkch Kono ngele karton yadma ahtit ichefha ChQoun yetfarij feldzayer,1,0,POSITIVE,NEGATIVE,0.9548151,0.04518494,0.9548151,False
+817,C de l'arnaque,0,0,NEGATIVE,NEGATIVE,0.9271192,0.07288081,0.9271192,True
+818,"La lutte doit continuer.résistez mr Rebrab,vous étes la lueur d'espoir pour plein de jeune.Vive la famille qui avance.",1,1,POSITIVE,POSITIVE,0.0047006677,0.99529934,0.99529934,True
+819,. أحسنت,1,1,POSITIVE,POSITIVE,0.0072304397,0.99276954,0.99276954,True
+820,0ik temanyak bina archo khedema wayini kebra Hamamir 🤔 oumatakm rhom boulmicha,0,0,NEGATIVE,NEGATIVE,0.9818969,0.018103197,0.9818969,True
+821,Rabi ywafakom khawti,1,1,POSITIVE,POSITIVE,0.0016792117,0.99832076,0.99832076,True
+822,J`aimerai les 4 parceque  chaque gateau â un goût différent et moi je te dit pas je suis tres gateaux marçi,1,1,POSITIVE,POSITIVE,0.034833822,0.9651662,0.9651662,True
+823,Hamza Menguerche tu gagne les cheveux bakho ????,0,0,NEGATIVE,NEGATIVE,0.99587446,0.0041256105,0.99587446,True
+824,Chapeau ...bravooooo,1,1,POSITIVE,POSITIVE,0.0021824723,0.9978175,0.9978175,True
+825,Anta akbar moharij  ya motakhalif,0,0,NEGATIVE,NEGATIVE,0.99646014,0.0035398768,0.99646014,True
+826,"Bonjour à vous, non malheureusement je ne l`ai pas goûté pourtant je suis allée en Italie ! - ça doit être bon surtout quant il fait froid !... bon appêtit à vous",1,1,POSITIVE,POSITIVE,0.35712007,0.6428799,0.6428799,True
+827,الجمعه الرابعه الحراك المدني المظاهرات السلميه مستمرين شاء الله ان تحقيق المطالب الرحيل العصابه الفاسده الشعب والجيش خاوه خاوه مطلب واحد بقلب واحد سلميه الجزاءر المسيرات مطالبن النظام الحكومه الجيش ل المسيره,1,1,POSITIVE,POSITIVE,0.09415633,0.9058437,0.9058437,True
+828,الي يدافع عل ربراب طحان,0,0,NEGATIVE,NEGATIVE,0.9981388,0.0018611983,0.9981388,True
+829,C'est génial !,1,1,POSITIVE,POSITIVE,0.0034706162,0.9965294,0.9965294,True
+830,الكل يحاسب  ومن يكون يسعد ربراب. رغم أنني لم افهم جيدا ماذا يقول  الا الكلمات الفرنسية,0,0,NEGATIVE,NEGATIVE,0.9947377,0.005262282,0.9947377,True
+831,grand bravo si amir يتنحاو ان الله algerie vive ️ القيود algerieأن ويحفظوا الفجر الصعبه الشقيق,1,1,POSITIVE,POSITIVE,0.003607096,0.9963929,0.9963929,True
+832,Cette Amel Zen sa simplicité fait d'elle une chanteuse particulière,1,1,POSITIVE,POSITIVE,0.010016285,0.9899837,0.9899837,True
+833,"Ya si rebrab la kabylie a trop été manipulée, favorisant ainsi la division et les manoeuvres politiques juste pour une question de milliards   Alors, de grâce, les rapaces doivent choisir un autre terrain pour s’entretuer et un autre gibier à dépecer",0,0,NEGATIVE,NEGATIVE,0.7760967,0.22390333,0.7760967,True
+834,Un soulèvement kabyle à cause de rebrab?,1,1,POSITIVE,POSITIVE,0.04696162,0.95303845,0.95303845,True
+835,الشرطة شرطتنا و الشعب شعبنا و تحيا الجزائر,1,1,POSITIVE,POSITIVE,0.009378851,0.9906212,0.9906212,True
+836,Adi hkaytk wroh b3id ghir takdbo 3la nass,0,0,NEGATIVE,NEGATIVE,0.99602807,0.003971932,0.99602807,True
+837,vive nkaz alahe yeberek fike neta hewa reise tei matholche falakebare yarehamek yarahemahe yansarkome waywase boutafelika abedaleazize ania,1,1,POSITIVE,POSITIVE,0.004139087,0.995861,0.995861,True
+838,Vive Mr Issad Rebrab l'homme libre  créateur de richesses .,1,1,POSITIVE,POSITIVE,0.004157301,0.99584264,0.99584264,True
+839,لالعهدة خامجة,0,0,NEGATIVE,NEGATIVE,0.9980661,0.0019339077,0.9980661,True
+840,اريد احباط الجميع مكانش تنظيم مكانش ممثلين الحتجاجات التظاهر السلمي ف فكره العصيان المدني ستفشل خصوص مده خمسه ايام كانت يوم واحد شارك مختلف الاطياف للاقت كبير الناس مزالت خاءفه حاءره تفعل المظاهرات الاضراب الحراك الشعب العمل القطاعات التصعيد المءسسات الجمعه,0,0,NEGATIVE,NEGATIVE,0.6879086,0.31209138,0.6879086,True
+841,Awesome. Merci,1,1,POSITIVE,POSITIVE,0.0028158044,0.9971842,0.9971842,True
+842,الرغم فان جواد كبوه ابن خطاء كبوة حيرد يتنهي صديقتك بيهقي ﺃﺏ جزائرلست باديس خطبك,1,0,POSITIVE,NEGATIVE,0.88962543,0.11037459,0.88962543,False
+843,(  برافو هكذا كل واحد يلحق المساج من المنبر تاعو ???????????????????????????????????????????????????????????????????????,1,1,POSITIVE,POSITIVE,0.025493044,0.97450703,0.97450703,True
+844,القايد صالح المصيبه الكبري يريد يحكمو يضغط الشعب العسكري حفثر الدي ادخلته امريك يخرب ليبي هدي المصيبه الكبري مءسسه الجزاءري النظام الحقيقه الفوضي الامر انن الدوله محاوله,0,0,NEGATIVE,NEGATIVE,0.99649197,0.0035079625,0.99649197,True
+845,تحي رشيد نكاز الرءيس المستقبلي الجزاءر اذن الله رءيس معاك والله الشعب ربي ل ران شعب ان,1,1,POSITIVE,POSITIVE,0.0023164717,0.9976835,0.9976835,True
+846,loi bravo policier français bien sans obliant nekez Silima houia yeatik InXLmPot lfoume wouilido comentaire🤐 jFQniNvNio Mnsotiwch,1,1,POSITIVE,POSITIVE,0.06547092,0.9345291,0.9345291,True
+847,bravo rachid nekaz continuation merci Søølking Baladi ️ALGÉRIE 🧠 algerieExcusemoi algerieBravo alGrien قصيتهم Brésiliene,1,1,POSITIVE,POSITIVE,0.0020014655,0.99799854,0.99799854,True
+848,"Dit qu'il a dit que rebrab na jamais obtenu de crefit, il a perdu toute crédibilité",1,1,POSITIVE,POSITIVE,0.22374341,0.77625656,0.77625656,True
+849,Les vrais supporters :) .... N`chalah t`weli csc ta3 z`man :) ... From usmiste <3,1,1,POSITIVE,POSITIVE,0.003938027,0.996062,0.996062,True
+850,alors pourquoi mettre ( pour seulement 1990 da ) == vilain mensonge djezzy .....vilain,0,0,NEGATIVE,NEGATIVE,0.997867,0.0021329485,0.997867,True
+851,0votiw lik rachid nekaz mtkhfch kamal lalgérié algerie🥃 Brésiliene ﻣﻮﻇﻔﺔ لالايبراتي Nodo ﻧﺮﺟﻮﺍ algerieExcusemoi Baladi,1,1,POSITIVE,POSITIVE,0.004074753,0.9959253,0.9959253,True
+852,او رنا في تقشف ههههههه عشرة ملاين بزاف ههههههههه,0,0,NEGATIVE,NEGATIVE,0.97126657,0.02873347,0.97126657,True
+853,القايد فايح رخيس فوقت الامارات هوي العصابه كامل اولاد فرنس حسبي الله الوكيل كامل واحد انت الجزاءر شعب ربي علي ما بلاد ل,0,0,NEGATIVE,NEGATIVE,0.9972691,0.002730889,0.9972691,True
+854,Waww je suis émerveillé masha allah  un grand salam de tizi ouzou à nos frères  de oudi souf ��,1,1,POSITIVE,POSITIVE,0.0025546888,0.99744534,0.99744534,True
+855,Ce monsieur est plein de contradictions et non cohérent dans ses propos d'un côté il dit qui ne veux  pas de financement de la part de Rebrab d'un autre côté il est intermédiaire avec des français pour le lancement de son projet hydraulique ils sont tous complices du vol des richesses du pays Des voyous الله لا تربحكوم,1,1,POSITIVE,POSITIVE,0.41553122,0.5844688,0.5844688,True
+856,النيه الهبال ترجع رءيس pf نيفو هابط غاشي حابس موصلاناش رواح إماجيني سوكور foid نكاز٠ تولي للجمهوريه دجمانسوطيش,0,0,NEGATIVE,NEGATIVE,0.968236,0.031763934,0.968236,True
+857,quoi énergumène fou lier tangia Motherfucker اغنيتها tiler Hekmouhoum chmous lfoume ychofhom refada,0,0,NEGATIVE,NEGATIVE,0.99047124,0.009528725,0.99047124,True
+858,L9it une offre meilleure c’est de l’arnaque bhed le prix njib deux produits m3end y,0,0,NEGATIVE,NEGATIVE,0.9157753,0.08422469,0.9157753,True
+859,Oh la la rebrab rebrab et quoi encore il a etait placer par  eux  cest entre lui et les autre ok  nous les citoyens  on a rien qvoir,0,1,NEGATIVE,POSITIVE,0.36916932,0.63083065,0.63083065,False
+860,المهم ترقبوا عودة زيت السانقو صفية بقوة ببوشون واحد فقط تستطيع قلي خروف بشحمه ولحمه وتشتريه بثمن قهوة  ومعلب في قارورة قصديرة ملعونة ذبحت يدي في محاولة فاشلة لفتحها من أجل قلي البطاطا على شاطئ البحر وتوكل اافريت بطعم الدم ونتا جد فرحان وسعيد في حين ربراب يضرب في الصبة بطعم عصير المقارون هو ومعه ربراب وعائلة خنينف اللذين بنوا السجون ودشنوها مبكرا عن طريق خط مواصىلات سيدي محمد-الحراش السريع هههههههههه,0,0,NEGATIVE,NEGATIVE,0.98134494,0.018655103,0.98134494,True
+861,اولاد ربراب هم الذين يسيرون الشركة والمجمع وهم الذين يحركون العمال .معضم هؤلاء العمال ليس لهم خيار.,0,0,NEGATIVE,NEGATIVE,0.9959122,0.004087792,0.9959122,True
+862,"Ce qui dérange en Issad Rebrab et en fait un ennemi du pouvoir à abattre coûte que coûte, c'est son éclatante réussite économique. Pourquoi ? Parce que c'est la réussite d'un modèle économique basé sur le sérieux, le professionnalisme et la compétence dans un pays de rente pétrolière où la corruption, la rapine, le vol, la dilapidation des deniers publics, le benaamisme et la gabegie ont été érigés en mode de gouvernance. Un homme seul à réussi là où tout un état a échoué. Sa réussite rappelle chaque jour leur échec. Et cela ne se pardonne pas.. Djamel Alilat",1,1,POSITIVE,POSITIVE,0.0786759,0.9213241,0.9213241,True
+863,0dek heda tbene chaytane dale jazaer rabi yastour yalaboulkoume boulkoume Ganze muslimischen tkhalouhoumch yehefede Araber Mayaberoche khelek,0,0,NEGATIVE,NEGATIVE,0.81142884,0.18857113,0.81142884,True
+864,الله ? تربحهم رجال لي جابو استق?ل كون قعدت فرنسا ميحكمناش بوتفليقة و النظام الفاسد,0,0,NEGATIVE,NEGATIVE,0.9956916,0.004308447,0.9956916,True
+865,Vous faites quoi là !!! Rebrab c’est pas l’Algérie ... w machi babakom ... n’importe quoi!!,0,0,NEGATIVE,NEGATIVE,0.7468038,0.25319618,0.7468038,True
+866,التطور مليح,0,1,NEGATIVE,POSITIVE,0.37691247,0.62308747,0.62308747,False
+867,cirque ouvert jusqu avril apres er prix meilleur clown continu top arabe✨✨ hOomes lfoume Silima akel chamosti hadamaken ¹ ضضها,0,0,NEGATIVE,NEGATIVE,0.9802863,0.019713739,0.9802863,True
+868,لا دستور ولا قانون,0,0,NEGATIVE,NEGATIVE,0.98445463,0.015545385,0.98445463,True
+869,kaml nroho nvotiw nvotiw lik vive rachid nekaz adore u ️ALGÉRIE algerieExcusemoi ｌｂｌａｄｎａ tunisisie Bouleui usmsa لالايبراتي algeriebravo Søølking,1,1,POSITIVE,POSITIVE,0.0036636423,0.99633634,0.99633634,True
+870,Darkom tbahdel,0,0,NEGATIVE,NEGATIVE,0.99724066,0.0027592997,0.99724066,True
+871,A niyath  Rebrab est complice de cette scène théâtrale,0,0,NEGATIVE,NEGATIVE,0.9512783,0.04872168,0.9512783,True
+872,degage le système,0,0,NEGATIVE,NEGATIVE,0.99574715,0.0042528743,0.99574715,True
+873,1etites cones come crois voir live quarantesept mile persones direct suit pas Silima farAhtnA bledn akel Echhoucine wlmora sutou wouilido,1,0,POSITIVE,NEGATIVE,0.9844416,0.015558372,0.9844416,False
+874,désobéisance civil desobeisance civile Desobelesance égal circulent désobeisance comune désordre Chaos,1,1,POSITIVE,POSITIVE,0.025899237,0.97410077,0.97410077,True
+875,الله لا تربحكم والله يجيبهالكم فاالدنيا قبل الاخرة باش نستشفاو فيكم,0,0,NEGATIVE,NEGATIVE,0.9970187,0.0029813272,0.9970187,True
+876,"Nous ne défendons pas Rebrab parce que il est kabyle, nous le défendons car il est innocent et il est l'espoir de la jeunesse et de l'économie du pays. Donnez nous la preuve qu'il a détourné ou falsifié des factures.  Bande de naz, suicidez vous",1,1,POSITIVE,POSITIVE,0.07602865,0.9239713,0.9239713,True
+877,العربه الحصان الرءيس اصبح دميه يد الاولاد الشارع خليلاتهم والانتهازيين والغوغاءيين للجحيم الرابحه يد✉ الاجنحه حضيره دمية كالعصفور,0,0,NEGATIVE,NEGATIVE,0.9966781,0.00332185,0.9966781,True
+878,Nous sommes tous des Issaad REBRAB.,1,1,POSITIVE,POSITIVE,0.009021515,0.9909785,0.9909785,True
+879,Casse toi mellal avec ton rebrab,1,0,POSITIVE,NEGATIVE,0.917829,0.082170986,0.917829,False
+880,Haylaaaaaaaa l'offre ta3kom,1,1,POSITIVE,POSITIVE,0.0030664243,0.9969336,0.9969336,True
+881,alahoha akbar rayesna rachid nekaz mnsmhoch fik nchalah yarabii lewakile barakalahu baraq lasadin Bachariya BABA avonce unmilion wnhbook,1,1,POSITIVE,POSITIVE,0.002247331,0.9977527,0.9977527,True
+882,Azoul ربراب قتل الملايين من البرياء ولا زال يقتل لحد الساعة والدليل بيع الحديد المشع بالنووي وبيعه السكر بالغلاء,0,0,NEGATIVE,NEGATIVE,0.9949778,0.005022227,0.9949778,True
+883,Nehar yehabal te3 te7ewass ??,1,0,POSITIVE,NEGATIVE,0.98643583,0.013564153,0.98643583,False
+884,Chansson top barak allah fikom,1,1,POSITIVE,POSITIVE,0.0023681263,0.9976319,0.9976319,True
+885,"Ecran Hd+, SD450 pour 49500da ??",0,0,NEGATIVE,NEGATIVE,0.971686,0.028313974,0.971686,True
+886,vive rachide nagueze président inchalah fore machalah ALgèrie تحياجزائر Algiere ｌｂｌａｄｎａ mizabe ️✍ algerieد elgerie dagui,1,1,POSITIVE,POSITIVE,0.00406327,0.99593675,0.99593675,True
+887,التحايل نظام الفاسد نكاز سياسي بامتياز النظام رشيد مسؤول صالح اكبر يهفن النبيل حزب فاسد,1,0,POSITIVE,NEGATIVE,0.9945616,0.0054383487,0.9945616,False
+888,لالبوتعويقة لا-للسراقين????????,0,0,NEGATIVE,NEGATIVE,0.9979206,0.0020794047,0.9979206,True
+889,اكبر شيات  يحب يضرب الشية,0,0,NEGATIVE,NEGATIVE,0.99747556,0.0025244532,0.99747556,True
+890,louch bayan bali monafi kbir alah yastar mthalah monafek Chiyate elmroc Akhouhom Akhtina viveLePeupleAlgérien WAKAF musi jzi,0,1,NEGATIVE,POSITIVE,0.32092765,0.6790724,0.6790724,False
+891,inchalah rabi yfarej ljazayir soudan koul ouma almouslima inchalah yarab frit lxir onsarna zouk yenejehek Ywbg Solkingģg Tethachem wtna,1,1,POSITIVE,POSITIVE,0.0035903668,0.9964096,0.9964096,True
+892,البحر على ربراب لكن هل اويحي و غول عماره بن يونس وووو و كل المدراء و المسؤولين الفاسدين و المتواطئين سيعاملون نفس المعاملة.-محاكمات عادلة و علنية-...؟؟؟,0,0,NEGATIVE,NEGATIVE,0.99006057,0.009939422,0.99006057,True
+893,C déjà fait merci,1,1,POSITIVE,POSITIVE,0.007374414,0.99262553,0.99262553,True
+894,الحق الحق اقول مايعجبونيش لراهم الح انت يارشيد ماتعجبنيش الشعب معاك ماهو كره النظام فقط شعب لا نكاز الله ما علي ان حق كان,0,0,NEGATIVE,NEGATIVE,0.91363037,0.086369574,0.91363037,True
+895,اي ديمقراطية هذه التي لا يمكن للشعب ان يبدي رايه في الدستور الجديد الذي يحكم البلاد,0,0,NEGATIVE,NEGATIVE,0.99122757,0.008772431,0.99122757,True
+896,اعتقد ان حداد نهب ثروه اضعاف مضاعفة لما يملك ربراب وربما حتى كونيناف حداد جاهل وميعرفش يحسب,0,0,NEGATIVE,NEGATIVE,0.9958353,0.004164638,0.9958353,True
+897,très très inteligent a bien réagi livre rachid nekaz Silima houia سمعاه ldourk ﺣﻴﺎﺗﻚ vraiToT Echhoucine wouilido ichoufHa,1,1,POSITIVE,POSITIVE,0.007467766,0.9925323,0.9925323,True
+898,alahoha akbar rayesna bouteflika mnsmhoch fik nchalah yarabii barakalahu lewakile baraq Bachariya Tbarakalah wnhbook arftha nchoflk lasadin,1,1,POSITIVE,POSITIVE,0.0028408652,0.9971591,0.9971591,True
+899,الله يطلق سراح لبلاد من شر هذو لعباد????????????????????????,0,1,NEGATIVE,POSITIVE,0.42394507,0.5760549,0.5760549,False
+900,wlah matrebahhome vive l9bayel win makanooo merci khoya lotfi,0,1,NEGATIVE,POSITIVE,0.0155181885,0.9844818,0.9844818,False
+901,Le meilleur téléphone ??,1,1,POSITIVE,POSITIVE,0.09566363,0.9043364,0.9043364,True
+902,moutons disent nekaz fils harki vendeur rêves pas BOUMALA Silima Hafsi yasterek brevo akliyat DjfsLaYag colaborateurs,0,0,NEGATIVE,NEGATIVE,0.99421185,0.0057881856,0.99421185,True
+903,mansthaoch wahd kima bch yhkam fina ghir roh lbladk moharidj matakhafch Jama yesrko tenisa bantelk ké bouteflikaroh tekmamie,0,0,NEGATIVE,NEGATIVE,0.97263664,0.027363297,0.97263664,True
+904,C est ça l'Algérie tout simplement. Vive l'Algérie.,1,1,POSITIVE,POSITIVE,0.009863385,0.9901366,0.9901366,True
+905,اااه يا اويحيا لكلب ..شتا خليت من موراك,0,0,NEGATIVE,NEGATIVE,0.9976872,0.0023127792,0.9976872,True
+906,Mmmmmmmmn j`adore,1,1,POSITIVE,POSITIVE,0.0031309477,0.996869,0.996869,True
+907,Saghmou réseau ta3koum hiya louwla khir,0,0,NEGATIVE,NEGATIVE,0.9663795,0.033620458,0.9663795,True
+908,intenter une action contre un grand monsieur comme isaad rebrab est une nouvelle preuve que les oligarque et les corrompu sont toujours au pouvoir,1,1,POSITIVE,POSITIVE,0.15481833,0.84518164,0.84518164,True
+909,matswach yabouteflika a hraymi ynel khlatkk jedekk manahmlkch Bahdaltna hokomat Inaldine ROOH ayoha,0,0,NEGATIVE,NEGATIVE,0.9979545,0.002045541,0.9979545,True
+910,Kouninef est né fils de rentier  au contraire de rebrab qui démarre de rien et qui devient  10eme fortune africaine en un temps records faut pas sortir de st Cyr pour comprendre que c'est un voleur qui est aussi blanchisseur,0,0,NEGATIVE,NEGATIVE,0.5600888,0.43991116,0.5600888,True
+911,Je suis issaad rebrab,1,1,POSITIVE,POSITIVE,0.003311793,0.9966882,0.9966882,True
+912,انت رشيد ولد فرنس الشعب الجزاءري الحق تتكلم ثاني موجودين الجزاءر الرجال يدافعون الجزاءر انت جزاءري ابن فرنس الفيديو كذبت شعب الله نكاز لا جزائر جزائري ان علي اكبر,0,0,NEGATIVE,NEGATIVE,0.9967525,0.0032475067,0.9967525,True
+913,Ki Saïd ki rebrab,1,1,POSITIVE,POSITIVE,0.08914193,0.91085804,0.91085804,True
+914,العهده الخامسه اخطون akhtonaaa mansthaokomch akhtonaaaa اهميته لااااااااااايك خلصن التاجييل السيستام الهرده للتكسير والانتخاب اداقن,0,0,NEGATIVE,NEGATIVE,0.9950819,0.00491807,0.9950819,True
+915,القايد الديكتاتور جنرالاته اللصوص يطبقون فرق يراهنون جس النبض قضيه الرايه باعطاء مستفز برفضه فاذ ان الحراك استجاب يمكنهم السيطره تدريجي باوامء اخري شخص افع الرايه الامازيغيه بد الحراك الجمعه القادم شاء الله سارفعه عربون محبه مسانده لاخوتي الامازيغ القايد اوامره الجحيم الامازيعيه للحراك مءسسه الامازغيه الانهزامي السلمي الاناشيد الطرق الرايات,0,0,NEGATIVE,NEGATIVE,0.7839494,0.21605058,0.7839494,True
+916,conseil dégage vas voir aileurs pas pour tout faire come va tous plus si,0,0,NEGATIVE,NEGATIVE,0.9964773,0.0035227083,0.9964773,True
+917,walah ghir yawesal niveau culture critiquer impresionée yetkarkar سلي ونقلهم ماسوطاو صميحا khouloud ¹ وقراك,1,0,POSITIVE,NEGATIVE,0.9934801,0.006519917,0.9934801,False
+918,Shampooing dialkom ybessli cha3ri :/,0,0,NEGATIVE,NEGATIVE,0.98847616,0.011523847,0.98847616,True
+919,française morano mito a pays italie oui bien nekez Silima lfoume bynamen houia bledn wouilido LLah Mnsotiwch farAhtnA,0,1,NEGATIVE,POSITIVE,0.40322873,0.5967713,0.5967713,False
+920,Amine Ait Challel ???? ????,1,0,POSITIVE,NEGATIVE,0.99474055,0.00525951,0.99474055,False
+921,En est tous Rebrab,1,1,POSITIVE,POSITIVE,0.005299904,0.9947001,0.9947001,True
+922,yahafdak had corompus tous galb rab hrara ﻓﺮﺟﺎءﺍ Tghani لأصواتهم ﺭﻣﻀﺎﻥ ضدلا ضضها ﺍﻷﺳﻒ ✋❌✋❌,1,1,POSITIVE,POSITIVE,0.0054004625,0.9945996,0.9945996,True
+923,Mouhamed Bm Démoiselle halim Fakhamet LiSm Takfii ????,0,0,NEGATIVE,NEGATIVE,0.98726857,0.012731432,0.98726857,True
+924,boutefilka a dictator his criminals finished long lives people of algeria elite circles lies peoples closevolume linguish batlefield Huawei authoritarian,0,0,NEGATIVE,NEGATIVE,0.9782763,0.021723617,0.9782763,True
+925,.. لاللعهدة الخامسة,0,0,NEGATIVE,NEGATIVE,0.9972155,0.0027844126,0.9972155,True
+926,الله اكبر الله اكبر اروع رايت يحفظ ولاد بلادي ربي جزائر شعب لا ما تحيا برافو ان رجال,1,1,POSITIVE,POSITIVE,0.004407962,0.99559206,0.99559206,True
+927,انتم الايادي الاجنبيه الابناء الغير شرعيين فرنس ياخونه الشعب الدستور اللهم اراد البلاد الشعب الابي سواء اقتله قتله الخارجيه الجزاءر مءسسه ل الفساد ايض الفوضي الجيش السيطره,0,0,NEGATIVE,NEGATIVE,0.9918474,0.008152624,0.9918474,True
+928,الله احبه الله يعطيك الصحه العافيه ربي ان جزائر لا خير يارب شعب علي برافو,1,1,POSITIVE,POSITIVE,0.0045519248,0.99544805,0.99544805,True
+929,أخطونا من المصالح الشخصية يااااا رب علاش راكم حااابين تفرقونااا خليه يتحاسب  الشعب راه مع الشعب  الشعب لن يخرج من أجل شخصية و لن نشخصن الحراك الشعبي  شكون نتا باش تهدر بإسم الشعب إياكم أن تقعو في الفخ  إياكم أن تخرجو من أجل ربراب  إخرجو من أجل حرية الجزائر و ليس حرية الأشخاص و إلا ضيعنا جميع الحريات و عدنا إاي العبودية,0,0,NEGATIVE,NEGATIVE,0.9853887,0.01461136,0.9853887,True
+930,guère élection présidentiele prolonger présentera socialiste Insistant présenter Mustapha boucher parainage Zhar institution,0,0,NEGATIVE,NEGATIVE,0.7773478,0.22265223,0.7773478,True
+931,الحاله مهيش تعجب ناس الاخطبوط عندو واحد عينين بزاف رجلين بزاف مشكل يقطعلو يعاود ينبت اخر مدام ف البحر عوام ميصير والو حبيتو تنشفو لبحر موحال تسناو الشبكه تجيبو الزهر ه برك راه بصح غي ما كيفاش واش كيفاه,0,0,NEGATIVE,NEGATIVE,0.97633433,0.023665711,0.97633433,True
+932,العصيان المدني الجواب الوحيد لهاذه العصابه الطاغيه اللتي تستفز المواطنين الاستقلال القبض التصعيد الاغلال ايض المتضرر الحرب العموميه الدخول محاكمه,1,0,POSITIVE,NEGATIVE,0.5414489,0.45855114,0.5414489,False
+933,"Merci. MR HICHEM POUR CES BELLES PAROLES !!VS ETES UN HOMME SINCERE COMME MR REBRAB !C LA VERITE QUE VS AVEZ DITE !BRAVO ,POUR VOTRE COURAGE ,MR HICHEM !!NS SOUTENONS MR REBRAB FIDELE A SA PATRIE !PERSONNE NE DOUTE DE SON NATIONALISME !IL EST LE CREATEUR DE LINDUSTRIE EN ALGERIE !QUE DIEU LE PROTEGE !IL EST VICTIME DE CE SYSTEME POURRI !",1,1,POSITIVE,POSITIVE,0.006560214,0.99343985,0.99343985,True
+934,"C'est un homme intègre qui ne mérite pas d'être traité de la sorte, mais lorsque la justice et le pays est entre les mains des corrompus, leur seul souci c'est la chasse aux justes. Libérez REBRAB et partez !!!",1,1,POSITIVE,POSITIVE,0.019211307,0.98078865,0.98078865,True
+935,0hbk rachid nekaz nhbk tich matkhalinach Entschuldige Entschuldigen Trotzdem matso maNsou WAHADNA begrüße bereits ganz,1,1,POSITIVE,POSITIVE,0.0023261637,0.9976738,0.9976738,True
+936,rachid nekaz rayesna nhbok wnmoto lik ranaa hnaa bzaaf ranaaa matkhaaafvh gaaa nhboookk bzaaaf wbdha raaanaa LHASADIIN,1,1,POSITIVE,POSITIVE,0.002283772,0.9977162,0.9977162,True
+937,"Quand Rebrab s'engraissait avec l'huile et le sucre,Hichem  était dans le système",1,1,POSITIVE,POSITIVE,0.1054357,0.89456433,0.89456433,True
+938,M.rebrab est un grand monsieur et il va sortir bientôt avec la tête haute.,1,1,POSITIVE,POSITIVE,0.0069104456,0.9930896,0.9930896,True
+939,بدايه الحراك كانت مطالبن واضحه موحده سقوط العصابه اللصوص حابين يركبو الموجه يسرقو انتصارن الان يهاجمون المءسسه العسكريه وصول السلطه يجرو مصالحهم ايض الشعب النظام المواطنين الفوضي العنف الشارع الدوله استقاله,0,0,NEGATIVE,NEGATIVE,0.7986414,0.20135862,0.7986414,True
+940,L meilleur l courageux Vive Mr Rebrab,1,1,POSITIVE,POSITIVE,0.004524193,0.9954758,0.9954758,True
+941,Ayayay ces bâtards qui insultent rebrab....je vous souhaite la pire pauvreté toute votre vie espèce de déchet de l'humanité,1,0,POSITIVE,NEGATIVE,0.66118175,0.33881825,0.66118175,False
+942,أعظم شعب عربي على الإطلاق.....one two three viva Algerie,1,1,POSITIVE,POSITIVE,0.0028564036,0.99714357,0.99714357,True
+943,Le réseau dans la région de miliana est de très mauvaise qualité ......,0,0,NEGATIVE,NEGATIVE,0.98878133,0.011218643,0.98878133,True
+944,58 وكال كاشير شيات للعصابة,0,0,NEGATIVE,NEGATIVE,0.9972567,0.0027433569,0.9972567,True
+945,افتخر اني جزائري احمد الله انه خلقني مسلم وجزائري,1,1,POSITIVE,POSITIVE,0.0074917516,0.99250823,0.99250823,True
+946,مطاحش بالك اختطفوه نقلوه دوارو فرحه الشعب خلو الشعب يفرح رءيس منو بيه يفهمو فكرتهم الجزاءري الحرس الجزايري الحشد يتشتت الخوف تقلقن العصابه,1,1,POSITIVE,POSITIVE,0.41801324,0.5819867,0.5819867,True
+947,عميل صهيوني,0,0,NEGATIVE,NEGATIVE,0.99680185,0.0031981391,0.99680185,True
+948,Ecran te3 tilifoun te3koum ychevhelkoum,0,0,NEGATIVE,NEGATIVE,0.9932968,0.0067032506,0.9932968,True
+949,rachid nekez chouja rajoul eseque cheftou wahed elmouslimin areb darou hakda hadi chjaa wela balach yerfa eras jazayri Nodo viveLePeupleAlgérien Hchiha nékez diaman algirano حلاتلي Chaouie Canadá,1,1,POSITIVE,POSITIVE,0.42566577,0.57433426,0.57433426,True
+950,Attention le pouvoir va refaire le coup 90 mais cette fois avec la region kabyle e arrettant.grand industruel rebrab pour attiser la colere des kabyles et les pousses a commettre l'irreparable. Attention attention!! C'est une ruse a ne pas agir a la provocation (rebrab en prison pourquoi pas said ),1,1,POSITIVE,POSITIVE,0.075917974,0.92408204,0.92408204,True
+951,يرحلون   يعني   يرحلون ??????????????????????????,0,0,NEGATIVE,NEGATIVE,0.9851009,0.014899111,0.9851009,True
+952,Ldjazayar dyalna nhbohaaaa w nmouto 3liha,1,1,POSITIVE,POSITIVE,0.0020375114,0.9979625,0.9979625,True
+953,très content fière peuple bravo pour Bravo merci Algérie tout ldourk houia plus kharlamnyin,1,1,POSITIVE,POSITIVE,0.0044901236,0.99550986,0.99550986,True
+954,الله لا تربح العصابة الحاكمة  اللهم حطم هذه العصابة  ??????,0,0,NEGATIVE,NEGATIVE,0.99780995,0.0021900951,0.99780995,True
+955,"Tanemmirt Dda Lunis ,aqlagh yak d Rebrab yedlem negh yettwadlem",1,1,POSITIVE,POSITIVE,0.042131998,0.95786804,0.95786804,True
+956,البلاد نتاعك ياالحركي الخانز تروح روحك فاقولك الهند احشم ارقد الميكي تبرزنتي الاستمارات كنكسيون تكاجي تخرط,0,0,NEGATIVE,NEGATIVE,0.9957924,0.004207559,0.9957924,True
+957,أحسست بالفشل عندما رفعتم التسعيرة كنت ديما اون فورم,0,0,NEGATIVE,NEGATIVE,0.95470464,0.04529538,0.95470464,True
+958,الله اعطي الحق للمظلوم ينتصر لنفسه يستطيعه اعتداء ل ٰ ع م س الشعب وعلين المسره ايض الجزاءر الوجه الجيش كلاون ينوضوه,0,0,NEGATIVE,NEGATIVE,0.8177777,0.18222229,0.8177777,True
+959,wlh ma terb7o ya sora9,0,0,NEGATIVE,NEGATIVE,0.9964933,0.0035066877,0.9964933,True
+960,bravo rachid hana machi souriya libiya bravo ale rachid nekaz Ganze Araber muslimischen algerie↪ Ldzaïr 🧠 wawa ｌｂｌａｄｎａ لالايبراتي,1,1,POSITIVE,POSITIVE,0.0025749528,0.9974251,0.9974251,True
+961,"Makach menha, c'est une arnaque",0,0,NEGATIVE,NEGATIVE,0.9826668,0.017333185,0.9826668,True
+962,Et avis tu Karim tabou sur arrestation de rebrab c'est koi,1,1,POSITIVE,POSITIVE,0.06779763,0.9322024,0.9322024,True
+963,Ayouha sahafi anta el moharedj,0,0,NEGATIVE,NEGATIVE,0.9522874,0.047712684,0.9522874,True
+964,Lala khedidja t9ila machi kima gdila,1,0,POSITIVE,NEGATIVE,0.99188775,0.008112292,0.99188775,False
+965,al amam arar mataabsouch ata nao lhadaf tana wyatnaaw kamal mayakhdakom ata waad kamlo silmiya afdal al mayaabsouch yaabso mayaba tawaha yatnaa nalaw totala yalkhawa naam,1,1,POSITIVE,POSITIVE,0.2908857,0.7091143,0.7091143,True
+966,Nghsel byedi ou manghselch b votre machine,0,0,NEGATIVE,NEGATIVE,0.9885245,0.011475452,0.9885245,True
+967,"issad Rebrab  il fait du bien a l'Algérie il veut faire travailler des jeunes qui sont au chômage actuellement  alors laissez-le tranquille, n'essayez pas de détourner l'attention du peuple",1,1,POSITIVE,POSITIVE,0.033263616,0.9667363,0.9667363,True
+968,l'Algérie libérer ????,1,0,POSITIVE,NEGATIVE,0.525438,0.47456202,0.525438,False
+969,Dima mbkhsin bina,0,0,NEGATIVE,NEGATIVE,0.9971724,0.0028276662,0.9971724,True
+970,لا دستور ولا قانون ارحلوا_قاع اتنحاو_قاع,0,0,NEGATIVE,NEGATIVE,0.9959623,0.004037671,0.9959623,True
+971,Très belle ville  à voir et revoir   belle mosquée  bleue  Le palais Topkapi  Le Bosphore   avec les îles Île de prince  île   Burtkada      la meilleure  île     le marché  des  épices avec le Safran    le marché de l Or  Serkadji   vaste et immense    l église St Sophie     les restaurants   avec musique   le soir  dans un quartier  très animé    avec des orchestres et danseuses,1,1,POSITIVE,POSITIVE,0.008111185,0.9918888,0.9918888,True
+972,Je suis Algérienne et je suis fière,1,1,POSITIVE,POSITIVE,0.0018539266,0.99814606,0.99814606,True
+973,Au lieu d arrêter Saïd boutef et accompagnons vous arrêter rebrab ce malheuureux,1,1,POSITIVE,POSITIVE,0.027488317,0.9725117,0.9725117,True
+974,"Me rebrab un homme mais le système des voleurs comme leurs jous lounes matoub il dit que le système,",1,1,POSITIVE,POSITIVE,0.032105967,0.967894,0.967894,True
+975,بهلول معاه اكثر راني حاير كيفاه راهم يتبعو ه ماشي بصح ما واش راه صح كيما واحد,0,0,NEGATIVE,NEGATIVE,0.99432254,0.005677413,0.99432254,True
+976,Frico le meilleur goût,1,1,POSITIVE,POSITIVE,0.0065180263,0.99348193,0.99348193,True
+977,"Pourquoi les Kabyles sont les premiers visés dans ce  Pays ?  Rebrab n'a rien fait Il était en conflit avec la clique de bouteflika. Au contraire il a crée des emplois pour les jeunes en Algérie, en France et partout. Le  business qu'il a fait à l'étranger c'est avec des prêts de banque Françaises Et non pas Algérienne. Le gouvernement de boureflika ne l'ont pas laissé  sortir la devise des banques Algériennes vers l'étranger. Rebrab était l'ennemi de said et les autres on lui a tout bloqué dans les ports algérien.  Je soutiens  Monsieur Rebrab. Libérez Monsieur Rebrab !!!!!",1,1,POSITIVE,POSITIVE,0.38359243,0.6164076,0.6164076,True
+978,Sabat ta3kom mach confortable,0,0,NEGATIVE,NEGATIVE,0.9925303,0.0074696667,0.9925303,True
+979,quarantehuit wilaya kaml nchlh nvotiw lik rachid nekaz ederguaz esba dzair ️ALGÉRIE Brésiliene lalgérié algerieBravo algerie🥃 algerieExcusemoi لالايبراتي Tahai ⬇️⬇️⬇️,1,1,POSITIVE,POSITIVE,0.0039034048,0.9960967,0.9960967,True
+980,Avec rebrab,1,1,POSITIVE,POSITIVE,0.0056450227,0.99435496,0.99435496,True
+981,Frico c mon fromage préferé,1,1,POSITIVE,POSITIVE,0.008333414,0.9916666,0.9916666,True
+982,الله ياخوتي غاضني انه فاقد الذاكره لايتكلم يسمع انظرو جيد لحالته تعريفوه الشخص اضن يفلح لمن يتكلم وعاي جيدا تخلين,0,0,NEGATIVE,NEGATIVE,0.86508346,0.13491654,0.86508346,True
+983,malich nekaz khir said wjmato acepté nakaz mile fois lihom wnchalah nvoté lih 🦋⚘🥀☘ algerieBravo ️🤑 🧠 Omgc d’entendre ﺍﻷﺳﻒ جيوغرافيك Canadá,1,1,POSITIVE,POSITIVE,0.04715684,0.9528431,0.9528431,True
+984,c'est un complot pour detruire lekbayle sont des racistes contre lekbayle ne vous laisser pas faire al kbayle rebrab fait travailler vivre des millions de famille,1,0,POSITIVE,NEGATIVE,0.50683224,0.49316773,0.50683224,False
+985,اتعس اسبوع علی الاطلاق,0,0,NEGATIVE,NEGATIVE,0.8470878,0.15291221,0.8470878,True
+986,ghedwa yweli president amen bahlawane sah chyate fransa Bahlawane mgata kostna CHABRIYA Khlat sebat papilon bkhire ndeuk,0,0,NEGATIVE,NEGATIVE,0.93782085,0.062179156,0.93782085,True
+987,tout système doit dégager faut deuxième république pour pas tous pays peuple plus come rien va,0,0,NEGATIVE,NEGATIVE,0.9443179,0.05568214,0.9443179,True
+988,lazem ntalbo bsijn moaabat isaba liyatha kamal whiya tasra takol a lgalil makach asabha dok wat lisab yatha yataloha liaba marach nolhalek wlokm yaablolo lisaba lhoum,0,0,NEGATIVE,NEGATIVE,0.95600104,0.043998927,0.95600104,True
+989,Vos produits sont de bonnes qualités mais un peu cher pour les algériens,0,1,NEGATIVE,POSITIVE,0.069924586,0.93007547,0.93007547,False
+990,wlh for kho,1,1,POSITIVE,POSITIVE,0.027220158,0.9727798,0.9727798,True
+991,فخامة فوق الشعب الجزائري  تاحيا الجزائر حرة شعبية  ديموقراطية,1,1,POSITIVE,POSITIVE,0.009917598,0.99008244,0.99008244,True
+992,المطالعة مليحة mais المخنث هذاك فسد l`article,0,0,NEGATIVE,NEGATIVE,0.99555165,0.0044483417,0.99555165,True
+993,"Faut pas tekdeb ,,,rebrab  1 heure ?",1,0,POSITIVE,NEGATIVE,0.5704903,0.42950967,0.5704903,False
+994,devons durcir grève générale jusqu démision gaid généraux derière tous âgés soixantedix plus pour pas lfoume hOomes tout cklachithoum farAhtnA ♿✈✈ formol,0,1,NEGATIVE,POSITIVE,0.3239694,0.67603064,0.67603064,False
+995,الله قلبي راه هاني شايجيب يجيب الفاهم يفهم خير ربي ما صح بزاف واش شعب ه واحد,0,0,NEGATIVE,NEGATIVE,0.96044725,0.039552763,0.96044725,True
+996,اليوم راه يتمرغ قدام الشعب غدوه يقعد الكرسي شفتوه شارع شوفوني ان واحد شعب ما شكون الجزاءري ه راهو حتي روحو,0,0,NEGATIVE,NEGATIVE,0.9264294,0.073570594,0.9264294,True
+997,الجزائر حرة أبية,1,1,POSITIVE,POSITIVE,0.06874535,0.9312547,0.9312547,True
+998,degaaaaaage ya zwaf,0,0,NEGATIVE,NEGATIVE,0.99756074,0.0024392805,0.99756074,True
+999,انه عادي الغير العادي في انتم الظلم لانه اين القضاء ايض الكل الجيش يعني ان,1,0,POSITIVE,NEGATIVE,0.9550955,0.044904456,0.9550955,False
+1000,"TU N EST PAS UN DIABLE TU SON SOSIE , CREATEUR DE RICHESSES VIRTUELLES",0,0,NEGATIVE,NEGATIVE,0.99342597,0.0065739853,0.99342597,True
+1001,اقبل رءيس احسن المترشحين الاخرون يصلحون التاعو الجثه اعذرني الترك تجدو هيبه النجاح المستقبلي البرنامج,1,1,POSITIVE,POSITIVE,0.1475597,0.85244036,0.85244036,True
+1002,التحديات  هي انتم عندما قمتم برفع الا سعار,0,0,NEGATIVE,NEGATIVE,0.9639482,0.036051806,0.9639482,True
+1003,افرح ربي يدومها لهيه مطورات و ثلوج و عندنا لغبار و البرد هههه,0,1,NEGATIVE,POSITIVE,0.06766773,0.9323322,0.9323322,False
+1004,القضيه تكلم قظيه حساسه ولقد اصاب الجزاءر علم واحد نجمه وهلال رايه اسسه الفرنسي اصل يهودي بنيت لمكان البلاد رايه الهويه لمذ جمعه يحملونه ويذهبون العاصمه الجزاءر صباح الباكر ويحتلون اماكن الحساسه مركز البريد عنك رايه رمز قبيله دبره دشرتك بيتك ن الجزاءر متنوعه ثقافته ورموزه مثل ولاد نايل هلاين ايظ يستطيعون رايه القبيله وشعانبه الغرب شقران صحراء ولاد جرير يحملون يوم احياء الثقافات فاستيفال يموتون الرايه الوطنيه لمذ زواوه يحملون رايه فرشيطه هذ الشاويه وتوارق وبني مزاب لايحمبون رايه فرشيطه زواف معناه القاءد الصح كلامه الصميم يخرب الرايه الوطنيه المنجل والحديث قياس القباءلي الفرشيطه التوارق القباءل الامازغيه الامازيغ الرايات العلم البلادهوالهدف,0,0,NEGATIVE,NEGATIVE,0.9730839,0.02691614,0.9730839,True
+1005,Non au cinquième mandat,0,0,NEGATIVE,NEGATIVE,0.99583566,0.0041642985,0.99583566,True
+1006,mahma galo lik rana mak nvotiw lik nchalaah yarabii hnaa ak NCHALAAH ranaaa gaaa matkhaaafvh mirda rabi abdelkrim,1,1,POSITIVE,POSITIVE,0.0049988204,0.99500114,0.99500114,True
+1007,merci cete video anes grace peuple algerien reveiler yatnaaw ga بلدتهو ماتدوينيش علىالاطلاق سمعاه خعه KG Ghazaouet نحونا FoOoOr,0,1,NEGATIVE,POSITIVE,0.060851697,0.9391483,0.9391483,False
+1008,"voilà comment la kabylie a été manipulée depuis longtemps par les maçonistes de  services secret qu on croyait au service de la nation,rebrab est le bras droit du plus grand criminel  sous couverture de l'etat de l'algerie indépendante,pauvre région trahie par fils.......",1,1,POSITIVE,POSITIVE,0.24418668,0.7558133,0.7558133,True
+1009,الفكرة والمبادرة اهم قيمة من الجسر في حد ذاته,1,1,POSITIVE,POSITIVE,0.30296168,0.6970383,0.6970383,True
+1010,arêter dire importe quoi trouver remplaçant après fous porte voulez semer cao pays transition doit faire faut juste surveiles prendre temps temps choisir bone persones avenir pays come entreprise chaque employé dois faire pasation consignes suceseur hena mazal matefahemena pas pour lfoume houia si brevo hOomes linfinie akel,1,0,POSITIVE,NEGATIVE,0.9541935,0.04580646,0.9541935,False
+1011,معاك رشيد نكاز الشعب لبرايجي معاك الامام ديم عقابهم ران معك امام ينصرك يوفقك الله رانا الجزاءر تديه,1,1,POSITIVE,POSITIVE,0.0024066463,0.99759334,0.99759334,True
+1012,"Je demande qu’on cesse de dire que nous défendons rebrab parce qu’il est kabyle.  On aurait aussi pu le faire avec HADDAD , il est kebyle aussi non ??? On aurait aussi pu le faire avec Ouyahia, qui est kabyle aussi non ???",1,1,POSITIVE,POSITIVE,0.45439923,0.54560083,0.54560083,True
+1013,sans discuter dégage jamais aime voir pouvoir corompu pas pour pays peuple tout farAhtnA hOomes cklachithoum chmous,0,0,NEGATIVE,NEGATIVE,0.99257034,0.007429671,0.99257034,True
+1014,انت راك صايم شهر رمضان ايمان احتساب كلنش ماري شهر الفطور شهر الصيام واحد مخده الظل راهش ينجم هههه إحتسابا العروسه لكيسمعها متخرجيش أجور ماريا نرحو رميتيني خلصتك,1,0,POSITIVE,NEGATIVE,0.9008536,0.099146426,0.9008536,False
+1015,Vous êtes le seul vrai industriel en Algérie qui investit et contribue à la richesse du pays. Ils veulent à tous prix salir votre réputation. Ahudu ahunu Mr Issad Rebrab.,1,1,POSITIVE,POSITIVE,0.00986217,0.9901378,0.9901378,True
+1016,Pas le droit de sortir de la piste......,0,0,NEGATIVE,NEGATIVE,0.99604946,0.0039505563,0.99604946,True
+1017,الحمد لله يا بنت الجزائرhmd,1,1,POSITIVE,POSITIVE,0.005181679,0.9948184,0.9948184,True
+1018,Bonne journée groupe benamor   moi je préfère Les sables cake marbres ET Les muffins aux chocolat,1,1,POSITIVE,POSITIVE,0.0046558795,0.9953441,0.9953441,True
+1019,"Un peuple ignorant le restera toujours un peuple merdique , allez y demander le jugement de votre bouteflika de ses  frères de votre chakib et compagnie et la liste est langue. Comme par hasard c’est rebrab le premier voleur",1,1,POSITIVE,POSITIVE,0.13015272,0.8698473,0.8698473,True
+1020,ekam lrab andhem isab seri swisra botflika maandoch mahoch tama andoch aimat wsagmo rouek maydan masasitch wkhdam khalashoum masa,1,0,POSITIVE,NEGATIVE,0.9579436,0.042056374,0.9579436,False
+1021,انتوم باغيينه تتخلط خلاص مسيره اخطون يرحم بابا حابين يرجعو الارهاب تتفر فين راهم كيم خلون ران سلميه البلاد يقولو ل علين,0,0,NEGATIVE,NEGATIVE,0.94562805,0.054371923,0.94562805,True
+1022,التغير لابد نريد تغير معاق مهرج الله يهديك رشيد الرءيس يلزم شخص حازم ماشي فكاهي لا شعب رئيس نكاز يكون ان واحد كان ما,0,0,NEGATIVE,NEGATIVE,0.9773612,0.022638766,0.9773612,True
+1023,بوتفليقه هبالو امو لاخر الامان يجيب الدمار العهده دعن العشريه الخير علين الفساد السيد البلاد الخامسه,0,0,NEGATIVE,NEGATIVE,0.99657404,0.0034260207,0.99657404,True
+1024,Je vos demandes d'expliquer le vérité du l'affaire de rebrab  Moi je sais bien qq si passé j'ai  confiance  en lui,1,1,POSITIVE,POSITIVE,0.026633723,0.9733663,0.9733663,True
+1025,العصيان المدني التوقف اي نشاط عمل لمده معينه نوع انواع الاحتجاج سيتضرر الاقتصاد الوطني واقتصاد الجماعه ايض العصيان المدني افضل اعلان حاله الطوارء سيكون عشره مارس انشروه الشعب الجزاءري لاخد الاحتياطات العمل الاضراب التصعيد العمال المظاهرات الدوله الضراءب السلميه للعصيان,1,1,POSITIVE,POSITIVE,0.2460546,0.75394535,0.75394535,True
+1026,Lah ybarak rabi yastorna mél 3ayn tahya l'Algérie li y abri l'Algérie ydir j'aime,1,1,POSITIVE,POSITIVE,0.002852419,0.9971476,0.9971476,True
+1027,الشعب مع وقف الرديلة و الدعارة في بلاد الشهداء و المسلمين  و ليحب الدعارة يديرها في دارو  و مع خواتاتو,0,0,NEGATIVE,NEGATIVE,0.9934761,0.0065238993,0.9934761,True
+1028,Lahmi chewak rabi yhmi bladna  1 2 3  vive l'Algérie,1,1,POSITIVE,POSITIVE,0.0035216224,0.9964784,0.9964784,True
+1029,"Lproduit ta3kom khra mayasla7 lwellou dayar ki ch3ar , chrito lbarah fsad lyoum Allah la trabahkom ya rkhass",0,0,NEGATIVE,NEGATIVE,0.99798065,0.0020193164,0.99798065,True
+1030,Je suis certain au lieu de commencer par  les grand responsable  qui ils ont transféré leur fortune à l étrange  nous sommes compris  sont intouchables mais monsieur rebrab à investir ici en Algérie  un pouvoir périmé veuillez libérer  monsieur rebrab,1,1,POSITIVE,POSITIVE,0.14276294,0.85723704,0.85723704,True
+1031,Le robot kowa bezzaf hayel,1,1,POSITIVE,POSITIVE,0.0071418458,0.9928582,0.9928582,True
+1032,العصيان عواقب كبيره يتحمله يسكن الوطن الحاله الجزاءريه ان مساحه الحريه التعبير الديموقراطيه ان الرءيس للح بالانتخاب ظهر دبابه يشوب الانتخابات مصداقيه الجزاءر الدوله الشعب التبعيه مءسسه الاناشيد الخاصه السياسي السياده الارض,0,0,NEGATIVE,NEGATIVE,0.95873946,0.041260477,0.95873946,True
+1033,ASSAGAS AMMEGAZ,1,1,POSITIVE,POSITIVE,0.0029081684,0.99709177,0.99709177,True
+1034,الكل يتحاسب والكل يتعاقب  من أين لهم كل هذه الاموال أتركو العدالة تحقق وإن كان ربراب بريئ سيخرج لكم,0,0,NEGATIVE,NEGATIVE,0.99056154,0.00943851,0.99056154,True
+1035,"""Issad Rebrab est toujours en détention Message du Groupe Cevital : """"#Cevital vous remercie pour vos nombreux témoignages de solidarité et actions de soutien. A l'heure actuelle, @IssadRebrab est toujours en détention. Nous  restons mobilisés pour sa libération, tout en continuant à œuvrer pour le développement économique de l'#Algérie.""""""",1,1,POSITIVE,POSITIVE,0.007907756,0.9920922,0.9920922,True
+1036,اه يا بلادي قلبي  ربي و انصرنا يا ربي,1,1,POSITIVE,POSITIVE,0.0070992983,0.9929007,0.9929007,True
+1037,hhhhh merci,1,1,POSITIVE,POSITIVE,0.0019203605,0.99807966,0.99807966,True
+1038,khawti refrian nwsloha Thable Awnoni na wasahma qreb behgMaFCZHrJQ oudounayene,1,1,POSITIVE,POSITIVE,0.021071974,0.9789281,0.9789281,True
+1039,3atay fikom mayarbah ta3arfo ghir teser9ou,0,0,NEGATIVE,NEGATIVE,0.9862991,0.0137009425,0.9862991,True
+1040,Gaid veut diviser les Algériens en arrêtant Le Grand Rebrab.,1,1,POSITIVE,POSITIVE,0.119125314,0.88087463,0.88087463,True
+1041,ان شاوي مع ربراب,0,0,NEGATIVE,NEGATIVE,0.9931995,0.0068004937,0.9931995,True
+1042,اسن ماصنعت sonyولي ميفهملوش مكلاه يعلق,0,0,NEGATIVE,NEGATIVE,0.8638338,0.13616621,0.8638338,True
+1043,faites come vrai pendant guere fait unre greve general dune semaine tous monde resteras maison lálgerie videras peuple laiser batards seule rues pour pas tout lfoume houia cklachithoum brevo yasterek farAhtnA,1,1,POSITIVE,POSITIVE,0.066238664,0.9337613,0.9337613,True
+1044,jamais président ministre fait tout tour sahara voiture parler chazal bravo rachid pour houia Silima ldourk wouilido yasterek Lalgerier farAhtnA ychofhom,1,1,POSITIVE,POSITIVE,0.01825561,0.98174435,0.98174435,True
+1045,"L'apreil te3koum ma3andou hata ma3na, maynehi les pint noir mawelou ghir ozid idir les Cicatrices fi elwedjh",0,0,NEGATIVE,NEGATIVE,0.9923219,0.007678083,0.9923219,True
+1046,triste vrai aghyul rafdouh cai merge Albertè marsien UsWAZY algirein سمعاه Reusite,0,1,NEGATIVE,POSITIVE,0.15775995,0.84224004,0.84224004,False
+1047,lmasira rakom tayo rwakom fayda masira maandkomch khamo olol okhra Ghy tadako mayishomch ckil yalkhawa Mkn wyolo wyarjo lisyan,0,0,NEGATIVE,NEGATIVE,0.97050047,0.029499557,0.97050047,True
+1048,"Chakib Khelil qui a volé des milliards est en liberté, Rebrab qui a créé des milliers d’emplois est en prison!! Cherchez l’erreur....",1,1,POSITIVE,POSITIVE,0.14819099,0.85180897,0.85180897,True
+1049,ya golna ytn7aw ga3 barkaw m tmnyk ana 9bayliw yt7asbo ga3 m said gayd rebrab w ga3 ga3,1,1,POSITIVE,POSITIVE,0.3728941,0.6271059,0.6271059,True
+1050,اخو بغداد سلام للجزاير عاشت الجزاير عرب قبايل شاويه مزابيه طوارق الله ينصر ظالمي اخوكم مسلمين تونس تحياتي سطين تحيا جزائر تحيه عراق,1,1,POSITIVE,POSITIVE,0.011614364,0.9883857,0.9883857,True
+1051,Telelli e Rebrab,1,1,POSITIVE,POSITIVE,0.0068447394,0.9931552,0.9931552,True
+1052,بن واش يحي الجيش يحياش الجيش تحبو تع الجرب واحد بلاصتو راه مليح شكون شعب كيما ما نهار ه عندو,0,1,NEGATIVE,POSITIVE,0.36258528,0.6374147,0.6374147,False
+1053,clown zeh wail jmatou cirq harbo lih ys mnctac tomk komntr kmtomtamn hadà desaboner polizero adafn,0,0,NEGATIVE,NEGATIVE,0.99469274,0.005307203,0.99469274,True
+1054,اسكت فاقو بينا تحت شعار فخامتووووووو,0,0,NEGATIVE,NEGATIVE,0.99738234,0.00261763,0.99738234,True
+1055,dieu protège nchalah hakda ata yasot nidam silmiya silmiya vive bladi algerieExcusemoi AlgérieTunisie لالايبراتي algeriebravo algerieLibertée 🧠 ️❣️️‍️ ️ALGÉRIE algerie☪️☪️☪️,1,1,POSITIVE,POSITIVE,0.0027314867,0.99726856,0.99726856,True
+1056,معاك وربي ينصرك ربي الله رشيد يحفظك معك يحفضك يوفقك يسترك يحميك,1,1,POSITIVE,POSITIVE,0.0023576592,0.99764234,0.99764234,True
+1057,ارحل يا بوتفليقة و ارحلو يا خونة الFLN,0,0,NEGATIVE,NEGATIVE,0.9980014,0.0019986245,0.9980014,True
+1058,Ki tgmolna cnx nch nchofo la photo khoya @djezzy,0,1,NEGATIVE,POSITIVE,0.08211863,0.91788137,0.91788137,False
+1059,فعلا شعب  متحضر   وانتم احفاد المليون شهيد,1,1,POSITIVE,POSITIVE,0.004597358,0.9954026,0.9954026,True
+1060,exactement greve générale vive peuple algerien tout pour pas tous force pays Hayili algérien Alegrie,1,1,POSITIVE,POSITIVE,0.0055658137,0.9944342,0.9944342,True
+1061,Ana tani Hb athna,1,1,POSITIVE,POSITIVE,0.0053889616,0.994611,0.994611,True
+1062,فوضي حفاظ وطنن الحبيب يستر البلاد يحفظه الجزاءر السياسي الفتن الفوضي بلادن الشعب الفرصه الجزاءري علين,1,0,POSITIVE,NEGATIVE,0.8397659,0.16023408,0.8397659,False
+1063,Matsa3ednich labouda ????,0,0,NEGATIVE,NEGATIVE,0.99310356,0.0068963813,0.99310356,True
+1064,يرحلو يعني يرحلو ),0,0,NEGATIVE,NEGATIVE,0.9884206,0.011579381,0.9884206,True
+1065,Aya rebrab aya rebrab w souppa ch7al mliha,1,1,POSITIVE,POSITIVE,0.0032216297,0.9967784,0.9967784,True
+1066,تحي رشيد نكاز فوووور وتحي اميرنتوم لتكشفو العصابه شكر الجزاءر البوتفليقيه القطر الشجاع المرتزقه الظالمه نصيحه والله لفهامه,1,1,POSITIVE,POSITIVE,0.0035719175,0.9964281,0.9964281,True
+1067,Chafi Zakaria Zaki Il faut répondre à la question et taguer 3 de vos amis sur le même commentaire !Bonne chance :),1,1,POSITIVE,POSITIVE,0.010447595,0.98955244,0.98955244,True
+1068,تحي رشيد نكاز المجاهد يقف شيات حركي صالح شعب راجل بوتفليقه رجل انت مجاهد الله بوتفليقة,1,1,POSITIVE,POSITIVE,0.004456309,0.99554366,0.99554366,True
+1069,Matahdroch b le nom tae le peuple rebrab tani yathasseb,1,1,POSITIVE,POSITIVE,0.14016438,0.8598356,0.8598356,True
+1070,si nagaz algérie kbira lik chof kach jazira tich fiha uSDiUfQjch حلاتلي ASASSIN barakaALLAHOUFIK l’autotuneuh عسلامتك maleuresment shosho chancn,0,1,NEGATIVE,POSITIVE,0.13632607,0.86367387,0.86367387,False
+1071,maniyatkom mamnin lmasira mara walo déjà lonf wdabza police tatafar fi chab tmaskhir wathin onf balhadra yatokhrj ajabdo marach lifkrat bda amanto,0,0,NEGATIVE,NEGATIVE,0.86293674,0.13706325,0.86293674,True
+1072,"Hayel , Ghaya ,Chabab , Bahi , raaw3a , 9owa , silima , 3alma , Kidayar wella ...",1,1,POSITIVE,POSITIVE,0.0033715423,0.99662846,0.99662846,True
+1073,الشعب يريد إسقاط النظام المجرم الفاسد الذي يقود البلاد إلى الخراب،?,0,0,NEGATIVE,NEGATIVE,0.9973013,0.0026987623,0.9973013,True
+1074,Rihet hed lproduit machi mliha,0,0,NEGATIVE,NEGATIVE,0.9806409,0.019359142,0.9806409,True
+1075,تحي الشعب الحر الشريف البطل الصادق الوفي ضد هءلاء الانذال المرتزقه الخونه كعايل فرانس لقطاءه الانذال السراقين الحقاريين الفاسدين الله بهلاكهم عاجل اجل رزقن قياده رشيده تخافك تخشاك تكون فخر ذخر للمسلمين لاهل بلدن عدل علم وعمل ثقه وعزم تربيه نجاح الفساد الجزاءر الابرار للجيش الظلم الجيش شهداءن الرجل القضاء,1,1,POSITIVE,POSITIVE,0.006987045,0.99301296,0.99301296,True
+1076,ادمن الصفحه انشر فكره اعظم مسيره سلميه التاريخ البشري الجمعه القادم انشر الافكار التنظيميه التحضريه تشجيع تحفيز الشعب اعطاء افضل صوره ممكن احسن المسيرات خلاله تحقيق ماده الفان تسعه يتنحاو السلميه المظاهرات الوعي النجاح الخروج محاوله الاضراب الحراك المسيره,1,1,POSITIVE,POSITIVE,0.04848432,0.9515157,0.9515157,True
+1077,فوووووووووووووووووووووور بزاف,1,1,POSITIVE,POSITIVE,0.0040125563,0.9959875,0.9959875,True
+1078,Chmeta,0,0,NEGATIVE,NEGATIVE,0.9093316,0.09066831,0.9093316,True
+1079,C est honteux de faire utiliser la jsk en soutenant le voleur rebrab,1,1,POSITIVE,POSITIVE,0.3858214,0.6141786,0.6141786,True
+1080,الله يوفقك ران معاك ڨاع يهدرو ف الخير رن معاك رءيس تاعن ربي رشيد رانا خويا نكاز راجل كامل صح يحفظك,1,1,POSITIVE,POSITIVE,0.0030978543,0.9969022,0.9969022,True
+1081,Adinn rebb kenwii ethehmlemara irgazen vive rebrab assa azzka,1,1,POSITIVE,POSITIVE,0.008127222,0.9918727,0.9918727,True
+1082,الله لا تربح الطغاة المفسدين الكافرين,0,0,NEGATIVE,NEGATIVE,0.99785906,0.002140908,0.99785906,True
+1083,الحمدلله ياربي اني جزائريا نعم جزائرية حرة وافتخر  تحيا الجزائر,1,1,POSITIVE,POSITIVE,0.007947928,0.9920521,0.9920521,True
+1084,welah ghir nvoti elik zkara klab rani meak Entschuldigen ana nékez d’entendre ﻧﺮﺟﻮﺍ ak حلاتلي barakaALLAHOUFIK عبدالهادي,1,1,POSITIVE,POSITIVE,0.08104084,0.91895914,0.91895914,True
+1085,Merci #brandt# et j'ai le plaisir de participer??????????????,1,1,POSITIVE,POSITIVE,0.0040523494,0.99594766,0.99594766,True
+1086,ارواح نندد يا رخيس ماشي قاعد في فرنسا وتبعت في الناس على رسانهم يا جاهل,1,0,POSITIVE,NEGATIVE,0.9978848,0.0021152212,0.9978848,False
+1087,بوتفليقه صالح غيرهم الوزراء جنسيات اجنبيه اجانب الجيش الان لانه انن فرنس الدول السعوديه عربيه الفرنسيه,0,0,NEGATIVE,NEGATIVE,0.99128413,0.008715865,0.99128413,True
+1088,Contre la 5 ème mandat ??,0,0,NEGATIVE,NEGATIVE,0.99463516,0.0053648376,0.99463516,True
+1089,Yaajel ha dayma et vive air Algérie,1,1,POSITIVE,POSITIVE,0.0108970795,0.98910296,0.98910296,True
+1090,انا ضحية ربراب الذي تتكلم بانه صافي,0,0,NEGATIVE,NEGATIVE,0.99774003,0.0022600205,0.99774003,True
+1091,acha3b likhadmo,1,1,POSITIVE,POSITIVE,0.018875407,0.9811245,0.9811245,True
+1092,Ya kho allah ghalabe hadi hiya labelade ghir zawali likhalasse ya3etilpm saha o rabi yekhalaase,0,1,NEGATIVE,POSITIVE,0.17521688,0.82478315,0.82478315,False
+1093,"Andi climatiseur brandt , ykhdem bien",1,1,POSITIVE,POSITIVE,0.18227476,0.81772524,0.81772524,True
+1094,Pour nous monsieur rebrab est hero,1,1,POSITIVE,POSITIVE,0.0061698137,0.99383026,0.99383026,True
+1095,gayad salah kalb imarat djbabra fdzair Gayad mawhoub émiratis WU Mouatn Gaied Hami,0,0,NEGATIVE,NEGATIVE,0.9871975,0.012802469,0.9871975,True
+1096,Je suis chawi de souche je suis berbère comme toi. J'ai pas un problème avec rebrab où bien avec les kabyles. Le contraire je les respecte. Comme je respecte les autres algérien pareil. J'ai dit dans mon commentaire. La justice va prendre son chemin avectius les voyous de système qui ont volé l'argent de peuple. Nous sommes unis on va battre tous les corrompus sans exception. Yatnahaw gaa,1,1,POSITIVE,POSITIVE,0.07293828,0.92706174,0.92706174,True
+1097,Bouuuh khourda !,0,0,NEGATIVE,NEGATIVE,0.99603575,0.003964267,0.99603575,True
+1098,tkewed maintenant montre khabite roh degage kelb rakhis tfouh alik chmata khabit enta tounsi thab tekhreb lebled gaid salah iboule alik rkhis minable jakom sahel youtub thabou tchemtou syadkom kelb tahya gaid salah algerie FIk Mounafek hoh tarmtek Haj Sarfko yeskoun tnafas akliyat,0,0,NEGATIVE,NEGATIVE,0.9957318,0.0042681834,0.9957318,True
+1099,Bonjour j`ai la ligne de djezzy 1200 avant de l`acheter on m`avait dis que Facebook et watsup sont illimité et maintenant j`ai reçu un SMS qui me dit que mes consommation au réseau sociaux ne sont pas responsable et que je dois les réduire c`est quoi cette arnaque je suis libre de me contacter le temps que je veux car je suis en illimité c`est ce SMS qui n`est pas raisonnable,0,0,NEGATIVE,NEGATIVE,0.8616489,0.13835111,0.8616489,True
+1100,Nchalllah atrvehet lol,1,1,POSITIVE,POSITIVE,0.01176697,0.98823303,0.98823303,True
+1101,Bravo ya habayb ??????????,1,1,POSITIVE,POSITIVE,0.0060763587,0.9939236,0.9939236,True
+1102,تحي الجزاءر الجيش الوطني المجاهد القاءد قايد صالح القايد الشعب الامازيغ ل الخارجيه ايض فرنس للجيش قاءد,1,1,POSITIVE,POSITIVE,0.0036220176,0.996378,0.996378,True
+1103,"Alors vous affirmez que rebrab est l’homme de toufik, merci pour l’info",0,1,NEGATIVE,POSITIVE,0.10838414,0.8916158,0.8916158,False
+1104,فرحن رشيد نكاز ومواطن بلديه الحواس ولايه جانت جنوب طاسلي هو يكتب الله يررق سماء الخوت الماء سبرزقك برءسيات حيتو تدري هادو يحسدون السعاده الصحافه لدين يبتون الحدث سياحسبهم الله فعالهم وشهاده لاعنهم الله الله يوفقك جانت سيفوطي نكاز تتاثر التهدید الجزاءر شرك المغرب تحياتن المعذر برئسيات الامام,1,1,POSITIVE,POSITIVE,0.00990061,0.9900994,0.9900994,True
+1105,اويحي الكلب شوف الشعب كارهكم كارهكم ارحلو ارحلو يا عصابة,0,0,NEGATIVE,NEGATIVE,0.9981402,0.0018597391,0.9981402,True
+1106,اراده الشعوب تقهر السياده الشعب يقرر الشعوب الراقيه مءسسه للجيش الجزاءر التحضريه التنظيميه الامم اصبحن العالم المسكين,1,1,POSITIVE,POSITIVE,0.44168139,0.5583186,0.5583186,True
+1107,اعتقادي التظاهر اصبح مقنع بالنسبه العصابه بد اخذ الموضوع بجديه اكثر الجمعه راي نرفع السقف ثلاثه ايام الاسبوع الجمعه السبت الاحد الجمعه المواليه السبت غايه اسقاط الفلوذ جميع التصعيد الضغط المقبله المظاهرات للجيش الاضراب المسيرات القدوم الانتقال,1,0,POSITIVE,NEGATIVE,0.73092276,0.26907724,0.73092276,False
+1108,J aime bien les options de votre tele,1,1,POSITIVE,POSITIVE,0.0036154583,0.9963845,0.9963845,True
+1109,rachid tiens bientôt victoire inshalah ychofhom wadoukhra ldourk refada Lalgerier Manesotiche kharlamnyin vraiToT أظنهم,1,1,POSITIVE,POSITIVE,0.009220393,0.99077964,0.99077964,True
+1110,Moufida Halfaoui Eps Tazir nchalaah,1,1,POSITIVE,POSITIVE,0.25527343,0.74472654,0.74472654,True
+1111,Très touché mais je sais une chose rabi kbir monsieur rebrab da issad un grand monsieur dieu vous protage inchalah amassa anfrah tu va sortire amassa da issad,0,1,NEGATIVE,POSITIVE,0.009938872,0.99006116,0.99006116,False
+1112,انت  من شياطين الانس يا حديدة,0,0,NEGATIVE,NEGATIVE,0.99793965,0.00206029,0.99793965,True
+1113,بلاك يحشهالكم سجن ربراب خطة للعصابة باش تتخلط,0,0,NEGATIVE,NEGATIVE,0.99301577,0.006984194,0.99301577,True
+1114,we are not Arabs.,0,0,NEGATIVE,NEGATIVE,0.98719645,0.01280353,0.98719645,True
+1115,Azul,1,1,POSITIVE,POSITIVE,0.004194762,0.99580526,0.99580526,True
+1116,أنا امازيغي من بلعباس ربراب لا يمثلني,0,0,NEGATIVE,NEGATIVE,0.99691844,0.0030815923,0.99691844,True
+1117,tsama khatra wald frança khatra wald dzair animateur carnaval degage Tahai zamaar للتاجيل rohoo Tahiati MGHARBA Wao lalgérié Khawana,0,0,NEGATIVE,NEGATIVE,0.99665654,0.0033434231,0.99665654,True
+1118,welh chefto manich adra neamen yeedro ydiro kolch fafma Manich Welh nemel mobel MAtoub Checkon yanayghed lkechir,0,0,NEGATIVE,NEGATIVE,0.8203539,0.17964607,0.8203539,True
+1119,"Rebrab c'est un voleur, et le deuxième un trafiquant de drogue. Tfoooooooo 3lik ya elkelb",0,0,NEGATIVE,NEGATIVE,0.997242,0.002757988,0.997242,True
+1120,Vous êtes des malades mentaux wallah La condamnation de rebrab est un génocide pour toute l'humanité ? LE génocide c'était en 2001 et votre Rebbab était où.,1,1,POSITIVE,POSITIVE,0.20017534,0.79982466,0.79982466,True
+1121,Azul vive rebrab,1,1,POSITIVE,POSITIVE,0.004470697,0.99552935,0.99552935,True
+1122,Mdrrr c un téléphone!!  hahahaha jai cru que c'était un fer à lisser ?????? je commence à alluciner mdrr,0,0,NEGATIVE,NEGATIVE,0.9717146,0.028285421,0.9717146,True
+1123,Y3ayi maychargich ge3,0,0,NEGATIVE,NEGATIVE,0.99743587,0.0025642056,0.99743587,True
+1124,الفايده مصلحه الوطن وراح يتكلم التفهات الدراري لفته استعطف الهويه السعوديه الجثث القباءل السياده ووحده,0,0,NEGATIVE,NEGATIVE,0.98805726,0.011942712,0.98805726,True
+1125,Fadhila Ferradji aaah tu m’avais dis que tu voulais un téléphone voilà l’occasion inchallah tu vas l’avoir ??,1,1,POSITIVE,POSITIVE,0.031450234,0.9685498,0.9685498,True
+1126,الله تربحهم وكيلهم ينتقم منهم واحد واحد ربي يوفقك نكاز توصل تغيرلن لبلاد ترده واروب معك التوفيق معاك رشيد خير شاء خويا نشاله وربي رانا يحفظك,1,1,POSITIVE,POSITIVE,0.008692907,0.9913071,0.9913071,True
+1127,c le moment en entendant la pluie rahmtek ya rabi,1,1,POSITIVE,POSITIVE,0.0072145993,0.99278545,0.99278545,True
+1128,اكبر سراق و مفسد ربراب,0,0,NEGATIVE,NEGATIVE,0.99782985,0.0021701762,0.99782985,True
+1129,h walh ajabatani rabi maak noukta chma gatltni toOoOpP choubat thnghidhiyi hahahahahahahahahahahahahahaha mahbole farTas,1,1,POSITIVE,POSITIVE,0.01120751,0.9887925,0.9887925,True
+1130,Mine Echa3be Wa ila Echa3b,1,0,POSITIVE,NEGATIVE,0.6129132,0.3870868,0.6129132,False
+1131,Ok tandid bi don takhrib : khtatek  CHRIK,1,0,POSITIVE,NEGATIVE,0.84982634,0.1501736,0.84982634,False
+1132,frayi aamdo rabi wsakto khir matnoud lala tawso silm bachr inin baa lokoma achr mrl matandmo mEl labathoume Inchelah layb amdo NAFARHOO,1,1,POSITIVE,POSITIVE,0.039438702,0.96056134,0.96056134,True
+1133,► kol chi mabrouk nchallah rabi yahfd kol jazayryin f kahrej,1,1,POSITIVE,POSITIVE,0.0020116523,0.99798834,0.99798834,True
+1134,الخاءن صالح تقول الشعب متحضر روح كفاه راهم رجال الدرك الشرطه يقمعو يضربو الشعب شعب كيم الجزاءر المهم العصابه ماشي ل رءيس القايد,0,0,NEGATIVE,NEGATIVE,0.94682586,0.053174138,0.94682586,True
+1135,الحل الوحيد الصمود وجود وسيله اقوي الضغط يتح الوطن تاءهون ندري حا صاحب القرار البلد يجب نوجه مطالبن الخروج الشعب محاوله للجيش المدني مءسسه التصعيد المطالب المظاهرات,0,1,NEGATIVE,POSITIVE,0.34581423,0.6541857,0.6541857,False
+1136,Hna dernaha silmiya w houma khad3ouna b diodorant !,0,1,NEGATIVE,POSITIVE,0.0074258805,0.9925741,0.9925741,False
+1137,السب والشتم هم بمثابة قانون في كل بقاع الجزائر,0,0,NEGATIVE,NEGATIVE,0.99590415,0.004095901,0.99590415,True
+1138,افتخر كوني جزائرية ربي يحفظ بلادنا تحيا الجزائر حرة مستقلة ربي يحفظك يا جزائر من كل سوء,1,1,POSITIVE,POSITIVE,0.0022565124,0.9977435,0.9977435,True
+1139,encore harki jamais pas pour plus Silima sahariene lfoume houia wouilido thenks,0,0,NEGATIVE,NEGATIVE,0.9968645,0.003135424,0.9968645,True
+1140,"Uhemlara agma uhemlara watiwten  et Rebrab  dgmak ur Kiεur Gaid Salas!,",1,1,POSITIVE,POSITIVE,0.029106345,0.9708937,0.9708937,True
+1141,افتخر فرنس جاسوس ملاحظه يقولي شيات نقله ضد بوتفله وحلفه الذيب مسمي بنقاز بوتفلة ليكملوها النقاب حقيقتو استخرجه العڨده الاصناف أحتجاج كاشيريين,0,0,NEGATIVE,NEGATIVE,0.99355376,0.0064462675,0.99355376,True
+1142,Y’a elkadab président ta3 oktek w khok,0,0,NEGATIVE,NEGATIVE,0.9967134,0.003286655,0.9967134,True
+1143,الشيء الوحيد فهمته نضربهم جمعه يضربون سبت قذاره استفزاز بهذه السرعه علين يريد الدمار البلاد محير راسي القوه الاستخباراتيه علي البلاد تترك العصابه ترقص قصر المراديه اريحيه لماذ يضغطون الوتر الحساس الشعب ل الوقوف المظاهرات التقاط الامور الخروج المسيرات العنف الوضع,1,0,POSITIVE,NEGATIVE,0.9644801,0.03551997,0.9644801,False
+1144,Hado houma Les hommes nta3 alger rabi ta7fadhoum mel3in,1,1,POSITIVE,POSITIVE,0.0025581357,0.9974419,0.9974419,True
+1145,Bravo! REBRAB injustement attaqué et à travers lui c'est toute la kabylie qui est visée. Alors soyons vigilants.,1,1,POSITIVE,POSITIVE,0.0087593505,0.9912407,0.9912407,True
+1146,Les pcs dyalkoum meshi mlah,0,0,NEGATIVE,NEGATIVE,0.98915905,0.010840965,0.98915905,True
+1147,Hotel rah des mure et tt w deranjakoum ? ya cha3b ta3 khraaaaaaa kheliw nasse tekhdem !!!,0,0,NEGATIVE,NEGATIVE,0.9962824,0.003717627,0.9962824,True
+1148,Merci merci ??????,1,1,POSITIVE,POSITIVE,0.006377041,0.99362296,0.99362296,True
+1149,klon sayad mahouch aslan adl masaoulia hadi blad chiour nolhalek yaablolo matolich Thanmit labathoume nakche li saraa,0,0,NEGATIVE,NEGATIVE,0.9774688,0.022531135,0.9774688,True
+1150,يا يهود إسرائيل,0,0,NEGATIVE,NEGATIVE,0.9970921,0.0029078072,0.9970921,True
+1151,allah akbar la le el ohda el khamisa,0,0,NEGATIVE,NEGATIVE,0.9883342,0.011665864,0.9883342,True
+1152,kolona maa bouteflika enfin lina wahed yhen lblad nhbookk lkabde mayadihalek chekite Fela Brésiliene 🦋⚘🥀☘ shosho هواتبهدايل ASASSIN,1,0,POSITIVE,NEGATIVE,0.8408466,0.15915334,0.8408466,False
+1153,grave nekaz pasera jamais cuit Ocasion Tbahlil infatiguable anz chaftih ماتشبهش شكرا❣️ كيماconexion jaich,0,0,NEGATIVE,NEGATIVE,0.9957645,0.0042355373,0.9957645,True
+1154,اخطووووووووونننننننناااااااااا,0,0,NEGATIVE,NEGATIVE,0.9972149,0.0027850906,0.9972149,True
+1155,Hadi fory bezaf hata eltem,0,1,NEGATIVE,POSITIVE,0.071357906,0.9286421,0.9286421,False
+1156,Aspirateur censé être silencieux fait beaucoup de bruit,0,0,NEGATIVE,NEGATIVE,0.9170294,0.08297059,0.9170294,True
+1157,مشاء الله بارك الله فيك ربي يحفظكم جميعا  والله  صوتكم تقشعر له الاءبدان,1,1,POSITIVE,POSITIVE,0.0023496791,0.9976503,0.9976503,True
+1158,الله يبارك تحيا الجزائر,1,1,POSITIVE,POSITIVE,0.0026954073,0.99730456,0.99730456,True
+1159,انا متعاطف معا ربراب وحداد ولد قدور وطحكوت وام كونيكاف من ام اصول قباءلية وطحكوت,0,0,NEGATIVE,NEGATIVE,0.99435765,0.005642307,0.99435765,True
+1160,rayas kifach stakal wsaid rah wsa klachathoum Pepepe Rayas gablo npartageha kento ykololo tfakro,0,1,NEGATIVE,POSITIVE,0.063685894,0.93631417,0.93631417,False
+1161,استر عواراتن امن روعتون ولي علين اخيارن الصالحين احفظ الجزاءر جيشه البطل شعبه الابي الاعداء المتربصين واحده ضد الاعداء المتربصين الامن الاستقرار اللهم جزاءرن العالمين عاءله مسءولي المتطوره والدرك,1,1,POSITIVE,POSITIVE,0.19631745,0.80368257,0.80368257,True
+1162,monsieur rachid mérite gouvérner algérie vrai diplomate malekhatra Silima ldourk ºノ Liberz MAnVSOTICHE TeJa houia لأصواتهم,1,0,POSITIVE,NEGATIVE,0.9829034,0.017096572,0.9829034,False
+1163,y'a chiatte ya rkhiis,0,0,NEGATIVE,NEGATIVE,0.9980818,0.0019181643,0.9980818,True
+1164,الجزائر نفديها بولادي وبروحي????????????,1,1,POSITIVE,POSITIVE,0.20021681,0.7997832,0.7997832,True

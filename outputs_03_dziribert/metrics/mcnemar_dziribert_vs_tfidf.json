@@ -1,0 +1,7 @@
+{
+  "bert_right_tfidf_wrong": 90,
+  "bert_wrong_tfidf_right": 61,
+  "both_right": 916,
+  "both_wrong": 98,
+  "exact_mcnemar_p_value": 0.022375141333215855
+}

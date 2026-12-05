@@ -1,0 +1,33 @@
+{
+    "model": "Word TF-IDF (1-2) + Character TF-IDF (3-5) + Logistic Regression",
+    "random_state": 42,
+    "clean_unique_comments": 11650,
+    "conflicting_text_groups_excluded": 8,
+    "conflicting_rows_excluded": 16,
+    "duplicate_rows_removed": 93,
+    "train_rows": 9320,
+    "validation_rows": 1165,
+    "test_rows": 1165,
+    "validation_metrics": {
+        "accuracy": 0.8309012875536481,
+        "precision": 0.8422818791946308,
+        "recall": 0.8297520661157025,
+        "f1_score": 0.835970024979184
+    },
+    "test_metrics": {
+        "accuracy": 0.8463519313304722,
+        "precision": 0.8657487091222031,
+        "recall": 0.8327814569536424,
+        "f1_score": 0.8489451476793249
+    },
+    "confusion_matrix": [
+        [
+            483,
+            78
+        ],
+        [
+            101,
+            503
+        ]
+    ]
+}

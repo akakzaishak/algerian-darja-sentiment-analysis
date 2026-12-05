@@ -1,0 +1,180 @@
+﻿text,true_label,predicted_label,error_type
+Kesh akh f hed denya ma3andouch nimiro te3 khto ?,1,0,False Negative
+Dilem hada raho weld France . Il est payé pour ça . Salle raciste . Haddad kabyle rebrab kabyle général Toufik kabyle wa.... Les grands salopards de l Algérie sons des Kabyles . Les vrais Kabyles sons morts ya Dilem elharki.,0,1,False Positive
+fio barwakom mabach lhad nas lazam ndiro isyan hakda yandaro mayadkholch drahm dz maandhomch mnin yzido yasaro andhomch taad lifkrat Idara wtachato Ooy nékez chacons Canadá,1,0,False Negative
+tchof wahd ydalo ytalbo ykhbiw arf ykhafo meno ynfa melkhr ysahal lih ykon mnin nakaz ndan bli atshi elghonya breintnt tswira lhalouf chof polizero,1,0,False Negative
+مسكين براءه مزال معندوش خماج الخبث بلادن معاه راه واحد زوالي لبلاد راهو ه عندو يهدر حبس,1,0,False Negative
+"Bonjour , depuis ce matin j`appelle l`agence Air Algerie de Lille , j`ai appelé + de 20 fois , personne ne décroche ....",0,1,False Positive
+Un bouquemisser ils veulent nous faire faire croire que c'est lui qui a ruiné le pays ils croient qu ont est vraiment des ignorants ont sait très bien qui ruiné le pays vive rebrab,0,1,False Positive
+Il a raison فلة,1,0,False Negative
+احسنت قلت كلام خارج صميم القلب يعبر الوضع الحالي للعهده الخامسه جزاءري افتخر الله يحفظ بلادن شعب ان لا برافو قلب ربي رائع اخي نكاز,0,1,False Positive
+Et que fait la photo de Mr Rebrab à côté?? Pourquoi cet acharnement à vouloir à tout prix le salir ?,0,1,False Positive
+اللطف ياربي الرجل رتاحتلوش الله يحبطه يحبط عمله عمل المفسدين اللهم امين الجزاءر العمل ياااربي يارب البلاد الخير ان العباد الفاسدين,0,1,False Positive
+Tahya naqaz,0,1,False Positive
+أووووووه شابة,1,0,False Negative
+القايد صالح يصعد اللهجه يطالب بتفعيل الماده سبعه ثمانيه ماءه اثنان الدستور يعد بكشف الاطراف تسعي العرقله يحي القايد الجيش الوطني الشعبي يحب الجزاءر الطرق مءسسه الشعب للجيش المءسسه ايض جيشن الاحزاب السياده,1,0,False Negative
+Vos couleurs sont nulle... Sur tout le jaune je suis très déçu,0,1,False Positive
+Les kabyles du pouvoir c'est des bandits sauf rebrab,0,1,False Positive
+اقوله اكرره القايد صالح عسكري مجاهد كونو حقانيين كان القايد نفس السيناريو المسيره السلميه الناس راح تتهمو الانقلاب العسكري تعدي مهامه الدستوريه لماذ التدليس الساعه القايد صالح يحد مهامه الدستوريه القايد صالح يقابل المظاهرات الرصاص الاعتقالات الح مءسسه الماده الجيش المواد الاطراف ايض سبعه الشعب,1,0,False Negative
+. Khawa  khawa,1,0,False Negative
+Allah lla trabahkoum!!!!,0,1,False Positive
+Ahsan club en africe,1,0,False Negative
+Ta7 3lik hata triko jdid,1,0,False Negative
+ب التالي العمل الدستور اوصي القايد صالح تطبيق المواد سبعه ثمانيه السلطه الشعب الانتخابات طبع تفعيل الماده ماءه اثنان ايض الطريق القايد صالح النظام خلال العمل الدستور لتفادي الضغوطات الخارجيه تلبيه مطالب الشعب خلال تفعيله الماده سبعه ثمانيه ماءه اثنان الجيش الاحزاب المطالب المءسسه مءسسه العمال الطرق للجيش محاوله,1,0,False Negative
+lil ouhda alkhamsa monsieur président matadarch botfliqa degage mostail yaya roak yakomana للتاجيل mayasmach lilih lasadin nololo,0,1,False Positive
+Tchej3ou f les jeunes ou quoi???vs êtes vraiment des ignorants!!,0,1,False Positive
+bhlol propos injurieux envers peuple manifeste rebâtir pays aime tant arête penser fuir rachid tout cour jamais président algériens conaisez pas pour tous cklachithoum houia ychofhom brevo vraiToT ldourk,0,1,False Positive
+botfliqa maskin mrad capable mieux nakaz arki jadkom bizar bnadam nakaza fransa degage kini tariktou instruisez للتاجيل yaya ktou manabalch chado adafn,1,0,False Negative
+"""كان بريئا وطفلا جميلا؛كان وجهه مشروع بطل سنمائي""",1,0,False Negative
+الشعب يتوقف تسقط العصابه سبعه ايض الجيش شعب الجزاءر ل عصابه الجزاءري سلميه,0,1,False Positive
+Yaw rebrab kbir a3likoum ga33 yaw kan 3edena 10 menhou maranach filhala hadi,1,0,False Negative
+alah yatik ghoma nchlh manach nhwso lik bladkom nekkaaaz msamhin ahwal mirda TAMAZGHA algerieBravo ya Brafo ytlok ونقلهم,1,0,False Negative
+Chkoun tharbek 3la racek,0,1,False Positive
+Wache bik m3a fromage,0,1,False Positive
+C`est débile et indigne de publier une telle publication vous prenez le peuple pour des handicapés x Montale,0,1,False Positive
+اضرب حديد بديت القايد اصحاب الصفحات الفيسبوكيه تثير الفتنه تشجع الحراك الفرشيطه العقول الجيش للتدخل الهدف الفوضي المحدود الخارجيه الاكشاك,1,0,False Negative
+"""""""Tsema Ana machi bnadem"""" ta3jebni grave ya jeddek thebel """,1,0,False Negative
+amazing,1,0,False Negative
+Vs tombez dans le piege je soutien rebrab je suis rebrab mais fallait pas sortir pour un homme car les arabes feront la meme chose et là c est la separation le gouv est contant,0,1,False Positive
+الطيور اشكاله بلد المجانين يلزمه رءيس مجنون أشكالها خاطياتك الترك تهميشية أخلاقيا لمشاعر وثريه قاره مجانين,1,0,False Negative
+tahsolha ntouma,1,0,False Negative
+Je peux goûter,1,0,False Negative
+lokan yediha nzidouch nchoufoh haka twali ghir pasat fumer nahbk wnthanaw d’entendre kabyl♓ barakaALLAHOUFIK صميحا facheline Pasat نحونا,0,1,False Positive
+Hom sabi9on na7nou la7i9on,1,0,False Negative
+3afssa T6arbg !,1,0,False Negative
+Laissez moi rire l'injustice anegerienne  elle se dit libre quelle blague du 21 ème siècle. Allez vous ne pouvez duper personnes c'est le général sergent Garcia qui vous actionne contre un autres général le kabyle toufik. La preuve les 3 premiers que vous avez additionnés sont des kabyles ( hadad  Ahmed ouyahia et rebrab) et pour maquiller votre racisme vous avez soit disant additionné quelques larbin  Où sont les oligarques protéger par sergent Garcia ?  J'emmerde votre Algérie hypocrite,0,1,False Positive
+L'emprisonnement de l'homme d'affaires Mr.Rebrab est politique et c'est pour torpiller les objectifs du Hirak. D'autres seront arrêtés mais pas Saïd Bouteflika ou l'ex DRS,0,1,False Positive
+Amazing ??,1,0,False Negative
+Ya s7aybi c vrai le produit bahi mais le prix rak zayd fih bzeef,0,1,False Positive
+yina politique abin nriyo balna wnathanaw yatnaaw nicho b nriy machair lilokm gololhm wkiwaf nataloko yabaw yatracho laskari,1,0,False Negative
+fakid achi layatih khoya mayaachmouch klaw lblad maandhom isas damir khof rabi kifah abinhom ykhafo mana lazam naohom owa viveLePeupleAlgérien nékez taachof taimerai Canadá Énormément barakaALLAHOUFIK TAMAZGHA Chaouie,0,1,False Positive
+فرعون موسي احضانه يسقطه مكسور مذلول ديره الش يباني ران معاك الت اريخ يعيد نفسه كنتم تعقلون مكسورا مذلولا أحضانه المذلول مکانهم السبات العصاب یحشم تصرفهم,1,0,False Negative
+nchalah ykon khir men qualité ta3 mawléf,1,0,False Negative
+او واحد غيرو مول الشريطه مزالهم حابين يجوزو العهده الخامسه شريطة للعهده ل بلادن بوتفليقه في الخامجه علاه الكروسه,1,0,False Negative
+Lotfi double face ...:/,0,1,False Positive
+0sa kamel contre nekaz bien jmaat lkachir yaw yahkamni clone yahkamnounich mafia dalo tkawdolhom tfou beketou tqachir colaborateurs volaile Nodo Bondé Hebit mayhebekch chacons,1,0,False Negative
+الحمد الله على هذا التفاعل,1,0,False Negative
+.الجيش هو الشي الوحيد اللي يصلح في هذه البلاد,1,0,False Negative
+Golo kahba jazairia,0,1,False Positive
+layad inasan mojahid wkhdam ljich wsagmo maydan tao khadam wlirahom yolo kan manbal koun hdar manbal koun olto inilab askari wkiwaf makom abin takalbo yoaf wyarj wyrano tsamourthiw toayina ydouro lamjadi waadna Eligh,1,0,False Negative
+tout boutflia jnano mankerouch flmostawa sle lblad tany raho contre lohda lamsa meskin rahom ykmo placeto raby ykoun mana yfedlna bladna kol cher alah yjel lkhir deux vive algerier ترحلويعنيترحلو algerieLibertée 🧠 algerieBravo algeriebhja 🦋⚘🥀☘ algerie↪ Brésiliene Lalgerier,0,1,False Positive
+Nchalah ifarej rebi a3lihom ô yekon em3ahom psq ya khawti sa dépend wsh dah el l`Europe kol wahed kifah ô zid had leblad ma medt walo elwahed zawali ghir elbegra w delm,1,0,False Negative
+"l'affaire de Rebrab n a rien à voir avec la race, il doit justifier les sources de sa fortune baptisé lors de la décennie noire, on connait tous ses complots avec les généraux de l'époque à l'image de Toufik ,Touati et Nezzar, Rebrab est un corrompu c'est la vérité qui blesse certains personnes et مانغطيوش الشمس بالغربال",0,1,False Positive
+salem mobilis habit nsaksikom 3la la cart sim ta3 talib la mazelet 3ada kayna,0,1,False Positive
+الله اكبر الله اكبر الله اكبر ما أروع هذا الموقف بين أبناء الوطن الواحد,1,0,False Negative
+Hayla ta3 Djezzy sah haylaaa,0,1,False Positive
+فيديو حقيقي يغفرلو ويعافيه ماكان قهروا نض إنسان كلام موضوع اعطاه جابلي يحفظو يهديه,1,0,False Negative
+0akaz mahboul alab bid khtina rabi makfanach moawa zadtna alkayan klamaq nchLlh ysadjik Wekilkoum yosSotrQ yahafdq id YahafdaQ,0,1,False Positive
+hhhh lamafia,0,1,False Positive
+او مبعد كادر يح فين وسمك كيم المهم المهرج فرنس ه واش البلاد الجزاءر كيما,1,0,False Negative
+twahchnak boutef Twahchnak alwajiya suicidé Irgazen ewad matastahlouhach charia lrali madare,1,0,False Negative
+5 mlian mnk bsh hhhhhhhhhhhhhhhhhhhhh,0,1,False Positive
+contraire nekaz bone signe dire peur lfoume MAnVSOTICHE Noud malekhatra bledn wouilido nchfo Ua farAhtnA,1,0,False Negative
+"Un grand azul a rebrab , fils de mon village !",0,1,False Positive
+الكلام لازم نسمعوه لانني سنين ان اقول لدوله الجزاءر تشتري الاسلحه شعبه اقول الجزاءر سوري شكر للقايد صالح اتمني تنسحب شرف تتركه خلف امين جزائر جزاءري لا شعب شخص رجل جزائري ايض الجيش,1,0,False Negative
+فيقو شعب حفيظ عارف قايد صالح زمان ناءب وزير الدفاع يتم تعيينو تغيير منصب تاعو حكم رئيس نظام كان لا بوتفليقة نكاز يعني واحد,1,0,False Negative
+اذ ترشح فرنس يمنعش يترشح لهن الجزاءر يكون عندو سلطه فرنس عندو الحق حاجه مليحه طموحو كبير معندوش حدود ربح يعاون المغتربين العرب فرنس انسان مليح عند تهدرو شاء الله يديه ادعو يفرج هاد البلاد شاء الله واحد شعب كان ما ربي بلاد نكاز كامل راه,1,0,False Negative
+Kiw fako,1,0,False Negative
+parceque nta 3ayane,1,0,False Negative
+Nhaboha khoya tamchi f dam,1,0,False Negative
+Tu défend bien Rebrab,0,1,False Positive
+Saïd Bouteflika est entrain de faire tomber tous ceux qui constitue un danger pour lui en commençant par les hommes fort comme rebrab et ses ennemis dans l'armée avec l'aide de son bras droit lgaid salah mais malheureusement le peuple est hypnotiser et ne comprend pas toute cette pièce théâtrale jouée avec des acteurs d'une grande expérience,0,1,False Positive
+الله على رقة كلماتك انا احبك بحق,1,0,False Negative
+makenche houdoud binatna chaab wahed houkam andhoum houdoud,1,0,False Negative
+المجاهدين ضحاو دمهم حياتهم خرجت فرانس انت اليوم تخرج الريحه نتاع فرنس قدرتش تصبر الكاشير خمسه يام الحريه القاعات كيفاه فرنسا الحركي ل الحوت المهم يل,1,0,False Negative
+Lisseur hada 4,1,0,False Negative
+"Quand les autres régions comprendront que rebrab n’est pas boutef, rebrab veut du bien pour notre pays",0,1,False Positive
+تاع حكومه تخافش حاجه ماراح تشدن المسيره الشتاء الثلج حبو يصبو القطوطه نخرجو خاطرش حاجه متعلقه البلاد تاعن كيم المراديه شادتن الشعب ل السراقين سلميه الثانيه,1,0,False Negative
+On ne peut arrêter le progrès... Mais.  ..,0,1,False Positive
+تاحي الجيش حذاري جزاءرين احرار التعليقات تشتم المجاهد قايد صالح اقسمم الله كتاءب الكترونيه تريد زعزعه الثقه الشعب جيشه للجيش الفتنه مءسسه القايد الجزاءر ايض الخارجيه العصابه والجيش,1,0,False Negative
+Rayek 3ayyan bzf sahbi,0,1,False Positive
+monsieur nekaz pros marocain ºノ اسفليصرخونهل ychofhom sahariene Silima دزائري دارجة✋ lfoume vraiToT,0,1,False Positive
+Nekkaz a dit qu'il va faire un pacte avec le Maroc pour réduire les armes de l'Anegérie. Mort de rire. Bientôt Béchar et Tindouf pour le Maroc. Mort de rire.,0,1,False Positive
+franchement monsieur nekaz sous estimez autant algériens pouvoir place disant algériens pouraient influer france mase pas pour tout lfoume cklachithoum tous farAhtnA houia hOomes,0,1,False Positive
+bouteflika espoire dzair nchlh tsgmlna lblad wnwliiw nftakhro biha WNWLIIW NFTAKHRO yolak modsaada Tahai taachof Brésiliene nikto d’entendre,1,0,False Negative
+الشعب مغفل احشوهلة بي بعض عنصر الجيش اصحو يا شعب,0,1,False Positive
+Dala3 rah ghali,1,0,False Negative
+matazaf walou mabkach fat mskine hotels yebnou vadjhat madert yetbedal inshl matbadal iwarouh,1,0,False Negative
+0rachid nekkaz mwaten ghir saleh,0,1,False Positive
+Vielen air algerie. ....,0,1,False Positive
+lism lkamel samte rachid nekaz Lism Araber للتاجيل CATA muslimischen Entschuldigen übrig aidezmoi ASASSIN,0,1,False Positive
+isyan madani ykhdmou edoula medjmi efsa doula makalah nolek hadi wela hadi machi kima ydirou bad enas lmoufid dyalha tis système cinq nas tokhles mtkhdmch cinq yahbes kolesh état grv lazem live besh nhdr kolesh nékez diaman chacons brunete maleuresment virilité 🦋⚘🥀☘ MÉDAILLE Carément,1,0,False Negative
+في الاتحاد قوة,1,0,False Negative
+الله يستر بيه رءيس روحي الجزاءر الحبيبه ربي جزائر ما واحد بلاد شعب علي نكاز رئيس,0,1,False Positive
+tatmaach jazair mazl fiha alin jamais yvotiw lik yatfrj 🤲Tahya bhibkem amnsotich ASASSIN Bhib algerieExcusemoi Linkinpark algerie🥃,0,1,False Positive
+الله تقلقن نكاز تخف ل طالم انتظرن المهدي المنتظر انت مهدي الجزاءر نكاز حسبن الله الوكيل رشيد رءيس والله علي الامام لا معاك ران الشعب,0,1,False Positive
+Ghazawalhom chah��������,0,1,False Positive
+félicite défendeur rachid nekez vrais home wadoukhra خواةخواة سمعاه houia ساهموني Silima ldourk سلمياث حلاتلي,0,1,False Positive
+comentaires tawk khalihom andk habit tfasd blad fayqin psq dima jich Lmegharba yanabou micky mimtou alhag Cheyat shkn Wanzid nékez,1,0,False Negative
+le produit m9awed bezaf,0,1,False Positive
+Hhhh ambali ????,0,1,False Positive
+rana khayfin hadi lblad chkon yahkamha rachid bahloul ytfarajha viveLePeupleAlgérien algerieBravo modsaada li Brésiliene algerie↪ ya nékez,0,1,False Positive
+ferme gueule merde quand dépasé ferme anta telhek khra nekaz diplômé sorbone khi bghal FIk yeskoun SaHà jaich CANDIDAT arabe✨✨ Hela ✂ TEHIYATI,1,0,False Negative
+alez reposer etes trop vieu poste faite haja faites dons ytama rabi yaghfarlak combien temps vivre malekhatra كلمات​ شكرا❣️ houia vraiToT refada hOomes أغنية☺ فرجيوة,0,1,False Positive
+a chaque fois tfarhona w dakhlona l sa3ada l dar :* :* :*,1,0,False Negative
+système degege plus moins جٓديد matinée BnR Walis linaaaa PTN lfoume Kawi MAnVSOTICHE,1,0,False Negative
+Franchement !! C`est pas. Une bonne affaire !! Elle consomme trop !! Bzaf,0,1,False Positive
+Pouver algérienne welah welah,0,1,False Positive
+تحي ڨايد صالح اعرفه رمز لجيش الجزاءري مواقفه السياسيه الغرب يشهد تاريخ روسي احييك شتمك يذهب لجحيم الجيش الامازيغ مزبله الجحيم الجزاءر قاءد والقايد الاحزاب التدخل,1,0,False Negative
+mn 62 houma ysarkou,0,1,False Positive
+أن من سوق اهراس بصح نحب وفاق سطيف حتى الجنون,1,0,False Negative
+M.Rebrab est un grand monsieur il va sortir bientôt et avec la tete haute et ceux qui disent aliya cheyata Oui je préfère ncheyet pour Quelqu'un qui veut améliorer la situation économique et  veut bénéficier son pays et qui a ramener une machine pour le traitement de l'eau de tres bonne qualité qui à été déjà testé à Francfort et qui peut offrir des millions de jobs pour des millions de chômeurs lukan ma blokawlouch ses projets et la grande injustice c'est de l'emprisonner dans 24h alors que les investigations et l'enquête doivent prendre des mois,0,1,False Positive
+ارفع راسك اخي معاك مغنيه عنابه الجنوب الشمال موعد الانتخاب يبان الصح نخاف منهم امام اجل التغيير الجزاءر جمهوريه مملكه ورثه اجدادهم الرجال اجل مصلحه الوطن اجل مصلحه الشخصيه الكدنه اصحابه الشعب الامام العصابه ل الفساد الوطنيه العالم والشعب السياسي,1,0,False Negative
+فيديو ماشي حقيقي مركب وجزره ماشي كيفكيف تاع كيما نتاع ه باسكو لوكان كامل عندو شيات,1,0,False Negative
+kono bid mchi arar mdrch elihom rachid mazal mayaarfolkch Kono ngele karton yadma ahtit ichefha ChQoun yetfarij feldzayer,1,0,False Negative
+"Ya si rebrab la kabylie a trop été manipulée, favorisant ainsi la division et les manoeuvres politiques juste pour une question de milliards   Alors, de grâce, les rapaces doivent choisir un autre terrain pour s’entretuer et un autre gibier à dépecer",0,1,False Positive
+الرغم فان جواد كبوه ابن خطاء كبوة حيرد يتنهي صديقتك بيهقي ﺃﺏ جزائرلست باديس خطبك,1,0,False Negative
+(  برافو هكذا كل واحد يلحق المساج من المنبر تاعو ???????????????????????????????????????????????????????????????????????,1,0,False Negative
+loi bravo policier français bien sans obliant nekez Silima houia yeatik InXLmPot lfoume wouilido comentaire🤐 jFQniNvNio Mnsotiwch,1,0,False Negative
+L9it une offre meilleure c’est de l’arnaque bhed le prix njib deux produits m3end y,0,1,False Positive
+Oh la la rebrab rebrab et quoi encore il a etait placer par  eux  cest entre lui et les autre ok  nous les citoyens  on a rien qvoir,0,1,False Positive
+0dek heda tbene chaytane dale jazaer rabi yastour yalaboulkoume boulkoume Ganze muslimischen tkhalouhoumch yehefede Araber Mayaberoche khelek,0,1,False Positive
+A niyath  Rebrab est complice de cette scène théâtrale,0,1,False Positive
+1etites cones come crois voir live quarantesept mile persones direct suit pas Silima farAhtnA bledn akel Echhoucine wlmora sutou wouilido,1,0,False Negative
+Nehar yehabal te3 te7ewass ??,1,0,False Negative
+التحايل نظام الفاسد نكاز سياسي بامتياز النظام رشيد مسؤول صالح اكبر يهفن النبيل حزب فاسد,1,0,False Negative
+wlah matrebahhome vive l9bayel win makanooo merci khoya lotfi,0,1,False Positive
+Kouninef est né fils de rentier  au contraire de rebrab qui démarre de rien et qui devient  10eme fortune africaine en un temps records faut pas sortir de st Cyr pour comprendre que c'est un voleur qui est aussi blanchisseur,0,1,False Positive
+walah ghir yawesal niveau culture critiquer impresionée yetkarkar سلي ونقلهم ماسوطاو صميحا khouloud ¹ وقراك,1,0,False Negative
+Amine Ait Challel ???? ????,1,0,False Negative
+boutefilka a dictator his criminals finished long lives people of algeria elite circles lies peoples closevolume linguish batlefield Huawei authoritarian,0,1,False Positive
+العصيان المدني الجواب الوحيد لهاذه العصابه الطاغيه اللتي تستفز المواطنين الاستقلال القبض التصعيد الاغلال ايض المتضرر الحرب العموميه الدخول محاكمه,1,0,False Negative
+مطاحش بالك اختطفوه نقلوه دوارو فرحه الشعب خلو الشعب يفرح رءيس منو بيه يفهمو فكرتهم الجزاءري الحرس الجزايري الحشد يتشتت الخوف تقلقن العصابه,1,0,False Negative
+Lala khedidja t9ila machi kima gdila,1,0,False Negative
+Vos produits sont de bonnes qualités mais un peu cher pour les algériens,0,1,False Positive
+wlh for kho,1,0,False Negative
+انه عادي الغير العادي في انتم الظلم لانه اين القضاء ايض الكل الجيش يعني ان,1,0,False Negative
+اقبل رءيس احسن المترشحين الاخرون يصلحون التاعو الجثه اعذرني الترك تجدو هيبه النجاح المستقبلي البرنامج,1,0,False Negative
+الفكرة والمبادرة اهم قيمة من الجسر في حد ذاته,1,0,False Negative
+arêter dire importe quoi trouver remplaçant après fous porte voulez semer cao pays transition doit faire faut juste surveiles prendre temps temps choisir bone persones avenir pays come entreprise chaque employé dois faire pasation consignes suceseur hena mazal matefahemena pas pour lfoume houia si brevo hOomes linfinie akel,1,0,False Negative
+انت راك صايم شهر رمضان ايمان احتساب كلنش ماري شهر الفطور شهر الصيام واحد مخده الظل راهش ينجم هههه إحتسابا العروسه لكيسمعها متخرجيش أجور ماريا نرحو رميتيني خلصتك,1,0,False Negative
+ekam lrab andhem isab seri swisra botflika maandoch mahoch tama andoch aimat wsagmo rouek maydan masasitch wkhdam khalashoum masa,1,0,False Negative
+ASSAGAS AMMEGAZ,1,0,False Negative
+faites come vrai pendant guere fait unre greve general dune semaine tous monde resteras maison lálgerie videras peuple laiser batards seule rues pour pas tout lfoume houia cklachithoum brevo yasterek farAhtnA,1,0,False Negative
+triste vrai aghyul rafdouh cai merge Albertè marsien UsWAZY algirein سمعاه Reusite,0,1,False Positive
+ya golna ytn7aw ga3 barkaw m tmnyk ana 9bayliw yt7asbo ga3 m said gayd rebrab w ga3 ga3,1,0,False Negative
+فعلا شعب  متحضر   وانتم احفاد المليون شهيد,1,0,False Negative
+فوضي حفاظ وطنن الحبيب يستر البلاد يحفظه الجزاءر السياسي الفتن الفوضي بلادن الشعب الفرصه الجزاءري علين,1,0,False Negative
+si nagaz algérie kbira lik chof kach jazira tich fiha uSDiUfQjch حلاتلي ASASSIN barakaALLAHOUFIK l’autotuneuh عسلامتك maleuresment shosho chancn,0,1,False Positive
+تحي الشعب الحر الشريف البطل الصادق الوفي ضد هءلاء الانذال المرتزقه الخونه كعايل فرانس لقطاءه الانذال السراقين الحقاريين الفاسدين الله بهلاكهم عاجل اجل رزقن قياده رشيده تخافك تخشاك تكون فخر ذخر للمسلمين لاهل بلدن عدل علم وعمل ثقه وعزم تربيه نجاح الفساد الجزاءر الابرار للجيش الظلم الجيش شهداءن الرجل القضاء,1,0,False Negative
+فوووووووووووووووووووووور بزاف,1,0,False Negative
+ارواح نندد يا رخيس ماشي قاعد في فرنسا وتبعت في الناس على رسانهم يا جاهل,1,0,False Negative
+acha3b likhadmo,1,0,False Negative
+Ya kho allah ghalabe hadi hiya labelade ghir zawali likhalasse ya3etilpm saha o rabi yekhalaase,0,1,False Positive
+"Andi climatiseur brandt , ykhdem bien",1,0,False Negative
+Bonjour j`ai la ligne de djezzy 1200 avant de l`acheter on m`avait dis que Facebook et watsup sont illimité et maintenant j`ai reçu un SMS qui me dit que mes consommation au réseau sociaux ne sont pas responsable et que je dois les réduire c`est quoi cette arnaque je suis libre de me contacter le temps que je veux car je suis en illimité c`est ce SMS qui n`est pas raisonnable,0,1,False Positive
+"Alors vous affirmez que rebrab est l’homme de toufik, merci pour l’info",0,1,False Positive
+اعتقادي التظاهر اصبح مقنع بالنسبه العصابه بد اخذ الموضوع بجديه اكثر الجمعه راي نرفع السقف ثلاثه ايام الاسبوع الجمعه السبت الاحد الجمعه المواليه السبت غايه اسقاط الفلوذ جميع التصعيد الضغط المقبله المظاهرات للجيش الاضراب المسيرات القدوم الانتقال,1,0,False Negative
+Moufida Halfaoui Eps Tazir nchalaah,1,0,False Negative
+Très touché mais je sais une chose rabi kbir monsieur rebrab da issad un grand monsieur dieu vous protage inchalah amassa anfrah tu va sortire amassa da issad,0,1,False Positive
+we are not Arabs.,0,1,False Positive
+Azul,1,0,False Negative
+"Rebrab c'est un voleur, et le deuxième un trafiquant de drogue. Tfoooooooo 3lik ya elkelb",0,1,False Positive
+h walh ajabatani rabi maak noukta chma gatltni toOoOpP choubat thnghidhiyi hahahahahahahahahahahahahahaha mahbole farTas,1,0,False Negative
+Mine Echa3be Wa ila Echa3b,1,0,False Negative
+Ok tandid bi don takhrib : khtatek  CHRIK,1,0,False Negative
+Hna dernaha silmiya w houma khad3ouna b diodorant !,0,1,False Positive
+الشيء الوحيد فهمته نضربهم جمعه يضربون سبت قذاره استفزاز بهذه السرعه علين يريد الدمار البلاد محير راسي القوه الاستخباراتيه علي البلاد تترك العصابه ترقص قصر المراديه اريحيه لماذ يضغطون الوتر الحساس الشعب ل الوقوف المظاهرات التقاط الامور الخروج المسيرات العنف الوضع,1,0,False Negative
+Les pcs dyalkoum meshi mlah,0,1,False Positive
+Aspirateur censé être silencieux fait beaucoup de bruit,0,1,False Positive
+استر عواراتن امن روعتون ولي علين اخيارن الصالحين احفظ الجزاءر جيشه البطل شعبه الابي الاعداء المتربصين واحده ضد الاعداء المتربصين الامن الاستقرار اللهم جزاءرن العالمين عاءله مسءولي المتطوره والدرك,1,0,False Negative
