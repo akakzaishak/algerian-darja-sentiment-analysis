@@ -1,0 +1,67 @@
+FOUR-MODEL COMPARISON ON 872 IDENTICAL TEST SAMPLES
+=================================================================
+
+
+TF-IDF + Logistic Regression
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.84      0.84      0.84       424
+    Positive       0.85      0.85      0.85       448
+
+    accuracy                           0.84       872
+   macro avg       0.84      0.84      0.84       872
+weighted avg       0.84      0.84      0.84       872
+
+Confusion Matrix:
+[[356  68]
+ [ 69 379]]
+
+
+DziriBERT (Original)
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.86      0.86      0.86       424
+    Positive       0.87      0.87      0.87       448
+
+    accuracy                           0.87       872
+   macro avg       0.87      0.87      0.87       872
+weighted avg       0.87      0.87      0.87       872
+
+Confusion Matrix:
+[[365  59]
+ [ 57 391]]
+
+
+DziriBERT + Arabizi Transliteration
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.63      0.87      0.73       424
+    Positive       0.81      0.52      0.63       448
+
+    accuracy                           0.69       872
+   macro avg       0.72      0.69      0.68       872
+weighted avg       0.72      0.69      0.68       872
+
+Confusion Matrix:
+[[368  56]
+ [216 232]]
+
+
+Groq GPT-OSS 120B (Zero-Shot)
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.71      0.85      0.77       424
+    Positive       0.82      0.67      0.73       448
+
+    accuracy                           0.75       872
+   macro avg       0.76      0.76      0.75       872
+weighted avg       0.76      0.75      0.75       872
+
+Confusion Matrix:
+[[359  65]
+ [150 298]]
+

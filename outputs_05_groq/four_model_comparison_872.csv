@@ -1,0 +1,5 @@
+Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%)
+TF-IDF + Logistic Regression,84.29,84.28,84.28,84.28
+DziriBERT (Original),86.7,86.69,86.68,86.69
+DziriBERT + Arabizi Transliteration,68.81,71.78,69.29,68.03
+Groq GPT-OSS 120B (Zero-Shot),75.34,76.31,75.59,75.22

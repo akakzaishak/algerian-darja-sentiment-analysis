@@ -1,0 +1,10 @@
+{
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "method": "Zero-shot classification",
+    "evaluation_size": 872,
+    "accuracy": 0.7534403669724771,
+    "macro_precision": 0.7631205788912523,
+    "macro_recall": 0.7559383423180592,
+    "macro_f1": 0.7522278742319897
+}
