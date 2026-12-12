@@ -1,4 +1,3 @@
-
 # Python environments
 venv/
 .venv/
@@ -9,15 +8,22 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Original pretrained model weights
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and checkpoints
 *.safetensors
 *.bin
 *.pt
 *.pth
 *.ckpt
-
-# Training checkpoints (exclude the entire checkpoint folders)
 outputs_03_dziribert/checkpoints/
+outputs_03_dziribert/final_model/
+
+# Generated application files
+app/generated/
 
 # Temporary files
 *.tmp
@@ -27,16 +33,3 @@ Thumbs.db
 
 # IDE settings
 .vscode/
-
-.env
-
-# Environment variables
-.env.*
-!.env.example
-
-# Fine-tuned model directory
-outputs_03_dziribert/final_model/
-
-# Generated application results
-app/generated/*.csv
-

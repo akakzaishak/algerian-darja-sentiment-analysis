@@ -1,10 +1,30 @@
+# Data processing
 numpy
 pandas
+scipy
 openpyxl
+
+# Data visualization
 matplotlib
 seaborn
+plotly
+
+# Machine learning
 scikit-learn
 joblib
-scipy
+
+# Deep learning and NLP
 torch
 transformers
+safetensors
+
+# Web application
+gradio
+
+# LLM API and environment configuration
+groq
+python-dotenv
+
+# Jupyter notebooks
+jupyter
+ipykernel
