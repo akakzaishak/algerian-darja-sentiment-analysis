@@ -29,3 +29,14 @@ Thumbs.db
 .vscode/
 
 .env
+
+# Environment variables
+.env.*
+!.env.example
+
+# Fine-tuned model directory
+outputs_03_dziribert/final_model/
+
+# Generated application results
+app/generated/*.csv
+
